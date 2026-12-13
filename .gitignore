@@ -1,0 +1,36 @@
+# Unreal Engine build & local cache
+Magic_City/Binaries/
+Magic_City/Build/
+Magic_City/DerivedDataCache/
+Magic_City/Intermediate/
+Magic_City/Saved/
+Magic_City/.vs/
+Magic_City/.vsconfig
+Magic_City/*.sln
+Magic_City/*.slnx
+Build/
+*.log
+*.tmp
+
+# Visual Studio / IDE files
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.slnx
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Blender temp/autosave files
+*.blend1
+*.blend2
+
+# OS
+Thumbs.db
+.DS_Store
