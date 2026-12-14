@@ -1,0 +1,386 @@
+{
+  "parking_folder": "/Game/IronCore/Meshes/Props/Parking",
+  "total_assets_in_folder": 63,
+  "all_saved": true,
+  "static_meshes": [
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/concrete_wall_protection/StaticMeshes/01_01_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "1",
+      "vertex_count": 371,
+      "triangle_count": 252,
+      "material_slot_count": 1,
+      "size_cm": [
+        1315.71,
+        58.57,
+        404.53
+      ],
+      "min_z": -2.64,
+      "max_z": 401.88,
+      "pivot": "offset(min_z=-2.64, max_z=401.88)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/concrete_wall_protection/StaticMeshes/01_02_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 13881,
+      "triangle_count": 8722,
+      "material_slot_count": 1,
+      "size_cm": [
+        545.46,
+        125.59,
+        122.2
+      ],
+      "min_z": 395.97,
+      "max_z": 518.17,
+      "pivot": "offset(min_z=395.97, max_z=518.17)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/concrete_wall_protection/StaticMeshes/01_02_0_420b764c573629ad2216cd6847231ebf",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 3259,
+      "triangle_count": 2208,
+      "material_slot_count": 1,
+      "size_cm": [
+        1298.96,
+        115.28,
+        112.43
+      ],
+      "min_z": 397.24,
+      "max_z": 509.66,
+      "pivot": "offset(min_z=397.24, max_z=509.66)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/concrete_wall_protection/StaticMeshes/01_02_0_6cd8a9a166ca3f37df84003312b4ebaf",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 13733,
+      "triangle_count": 8546,
+      "material_slot_count": 1,
+      "size_cm": [
+        526.45,
+        125.59,
+        122.2
+      ],
+      "min_z": 398.97,
+      "max_z": 521.17,
+      "pivot": "offset(min_z=398.97, max_z=521.17)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/concrete_wall_protection/StaticMeshes/01_02_0_a44e544a0cb6e839c1014d49833e1524",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 7466,
+      "triangle_count": 3719,
+      "material_slot_count": 1,
+      "size_cm": [
+        689.01,
+        122.67,
+        124.52
+      ],
+      "min_z": 395.33,
+      "max_z": 519.85,
+      "pivot": "offset(min_z=395.33, max_z=519.85)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/concrete_wall_protection/StaticMeshes/01_02_0_f810c925b3949c0e64a50197a9e4fad0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 13561,
+      "triangle_count": 8006,
+      "material_slot_count": 1,
+      "size_cm": [
+        792.0,
+        122.67,
+        122.32
+      ],
+      "min_z": 394.53,
+      "max_z": 516.85,
+      "pivot": "offset(min_z=394.53, max_z=516.85)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/modern_parking_area/StaticMeshes/Parking_Area_Parking_Area_Tex_0_Parking_Area_Tex_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "0",
+      "vertex_count": 16,
+      "triangle_count": 8,
+      "material_slot_count": 1,
+      "size_cm": [
+        97.82,
+        58.08,
+        0.0
+      ],
+      "min_z": -0.0,
+      "max_z": -0.0,
+      "pivot": "bottom"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/modern_parking_area/StaticMeshes/Parking_Area_Props_Atlas_0_Props_Atlas_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 8577,
+      "triangle_count": 3157,
+      "material_slot_count": 1,
+      "size_cm": [
+        96.92,
+        57.04,
+        6.64
+      ],
+      "min_z": -0.07,
+      "max_z": 6.57,
+      "pivot": "bottom"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/modern_parking_area/StaticMeshes/Vegetation_Vegetation_Atlas_0_Vegetation_Atlas_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 803,
+      "triangle_count": 391,
+      "material_slot_count": 1,
+      "size_cm": [
+        97.88,
+        62.21,
+        8.51
+      ],
+      "min_z": -0.21,
+      "max_z": 8.29,
+      "pivot": "bottom"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/security_room__parking/StaticMeshes/Base_01_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 893,
+      "triangle_count": 548,
+      "material_slot_count": 1,
+      "size_cm": [
+        347.94,
+        950.46,
+        341.18
+      ],
+      "min_z": -11.94,
+      "max_z": 329.24,
+      "pivot": "offset(min_z=-11.94, max_z=329.24)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/security_room__parking/StaticMeshes/Base_02_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 1024,
+      "triangle_count": 818,
+      "material_slot_count": 1,
+      "size_cm": [
+        465.8,
+        1023.81,
+        412.82
+      ],
+      "min_z": -7.55,
+      "max_z": 405.27,
+      "pivot": "offset(min_z=-7.55, max_z=405.27)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/security_room__parking/StaticMeshes/Base_Glass_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 362,
+      "triangle_count": 256,
+      "material_slot_count": 1,
+      "size_cm": [
+        285.1,
+        750.51,
+        151.05
+      ],
+      "min_z": 142.13,
+      "max_z": 293.18,
+      "pivot": "offset(min_z=142.13, max_z=293.18)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/security_room__parking/StaticMeshes/_1_3__0_2_Door_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 312,
+      "triangle_count": 220,
+      "material_slot_count": 1,
+      "size_cm": [
+        10.77,
+        94.16,
+        234.63
+      ],
+      "min_z": 2.21,
+      "max_z": 236.84,
+      "pivot": "offset(min_z=2.21, max_z=236.84)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/security_room__parking/StaticMeshes/_1_3__0_Door_0",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 303,
+      "triangle_count": 264,
+      "material_slot_count": 1,
+      "size_cm": [
+        52.73,
+        75.27,
+        226.1
+      ],
+      "min_z": 5.83,
+      "max_z": 231.93,
+      "pivot": "offset(min_z=5.83, max_z=231.93)"
+    }
+  ],
+  "gate_skeletal_meshes": [
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Block",
+      "size_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z": 0.0,
+      "max_z": 0.0,
+      "pivot": "bottom",
+      "bones": [
+        "Block",
+        "Logo",
+        "Plank_thing"
+      ]
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Block_001",
+      "size_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_z": 0.0,
+      "max_z": 0.0,
+      "pivot": "bottom",
+      "bones": [
+        "Block_001",
+        "Logo_001",
+        "Plank_thing_001"
+      ]
+    }
+  ],
+  "gate_anim_sequences": [
+    "/Game/IronCore/Meshes/Props/Parking/Gate/Parking_Garage_Entry_Anim"
+  ],
+  "gate_static_parts": [
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Static/Block",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "1",
+      "vertex_count": 566,
+      "triangle_count": 280,
+      "material_slot_count": 1,
+      "size_cm": [
+        26.41,
+        33.79,
+        64.89
+      ],
+      "min_z": 0.8,
+      "max_z": 65.69,
+      "pivot": "offset(min_z=0.8, max_z=65.69)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Static/Block_001",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "1",
+      "vertex_count": 566,
+      "triangle_count": 280,
+      "material_slot_count": 1,
+      "size_cm": [
+        26.41,
+        33.79,
+        64.89
+      ],
+      "min_z": 0.8,
+      "max_z": 65.69,
+      "pivot": "offset(min_z=0.8, max_z=65.69)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Static/Logo",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "1",
+      "vertex_count": 320,
+      "triangle_count": 266,
+      "material_slot_count": 3,
+      "size_cm": [
+        19.92,
+        1.18,
+        19.92
+      ],
+      "min_z": 41.55,
+      "max_z": 61.47,
+      "pivot": "offset(min_z=41.55, max_z=61.47)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Static/Logo_001",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "1",
+      "vertex_count": 318,
+      "triangle_count": 264,
+      "material_slot_count": 3,
+      "size_cm": [
+        19.92,
+        1.18,
+        19.92
+      ],
+      "min_z": 41.55,
+      "max_z": 61.47,
+      "pivot": "offset(min_z=41.55, max_z=61.47)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Static/Plank_thing",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "2",
+      "vertex_count": 1034,
+      "triangle_count": 474,
+      "material_slot_count": 4,
+      "size_cm": [
+        52.78,
+        6.76,
+        95.47
+      ],
+      "min_z": 45.21,
+      "max_z": 140.67,
+      "pivot": "offset(min_z=45.21, max_z=140.67)"
+    },
+    {
+      "asset_path": "/Game/IronCore/Meshes/Props/Parking/Gate/Static/Plank_thing_001",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "2",
+      "vertex_count": 1034,
+      "triangle_count": 474,
+      "material_slot_count": 4,
+      "size_cm": [
+        52.78,
+        6.76,
+        95.47
+      ],
+      "min_z": 45.21,
+      "max_z": 140.67,
+      "pivot": "offset(min_z=45.21, max_z=140.67)"
+    }
+  ]
+}

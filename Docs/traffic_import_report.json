@@ -1,0 +1,93 @@
+{
+  "all_saved": true,
+  "imported_assets": [
+    "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Materials/01_-_Default",
+    "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Materials/M_PedestrianLight_Glow",
+    "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/StaticMeshes/pedestrian_traffic_light",
+    "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_0",
+    "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_1",
+    "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_2",
+    "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Materials/M_TrafficLight_GreenGlow",
+    "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Materials/TrafficLight_001",
+    "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/StaticMeshes/traffic_light",
+    "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_0",
+    "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_1",
+    "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_2"
+  ],
+  "static_meshes": {
+    "pedestrian_traffic_light": {
+      "asset_path": "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/StaticMeshes/pedestrian_traffic_light",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "8",
+      "vertex_count": 577,
+      "triangle_count": 381,
+      "bounds": {
+        "min": {
+          "x": -4731.47998046875,
+          "y": -4064.984375,
+          "z": -0.0012186497915536165
+        },
+        "max": {
+          "x": 3471.134521484375,
+          "y": 1350.2718505859375,
+          "z": 40176.18359375
+        },
+        "isValid": true
+      },
+      "size_cm": [
+        8202.61,
+        5415.26,
+        40176.18
+      ],
+      "front_axis": "+Y",
+      "emissive_setup": "Walk/Don't-Walk screen emissive BaseColor * 4.0 via ChromaMask on pedestrian_traffic_light_texture_0",
+      "material_slots": [
+        {
+          "index": 0,
+          "slot_name": "01_-_Default",
+          "material": {
+            "refPath": "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Materials/M_PedestrianLight_Glow.M_PedestrianLight_Glow"
+          }
+        }
+      ]
+    },
+    "traffic_light": {
+      "asset_path": "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/StaticMeshes/traffic_light",
+      "nanite_enabled": true,
+      "convex_collision_generated": true,
+      "collision_prims": "6",
+      "vertex_count": 1532,
+      "triangle_count": 953,
+      "bounds": {
+        "min": {
+          "x": -430.20086669921875,
+          "y": -948.6829833984375,
+          "z": 0.0040389858186244965
+        },
+        "max": {
+          "x": 3273.515869140625,
+          "y": 950.6620483398438,
+          "z": 32258.431640625
+        },
+        "isValid": true
+      },
+      "size_cm": [
+        3703.72,
+        1899.35,
+        32258.43
+      ],
+      "front_axis": "+X",
+      "emissive_setup": "Green lens emissive (0.0, 1.0, 0.25) * 8.0 via GreenMask on traffic_light_texture_0",
+      "material_slots": [
+        {
+          "index": 0,
+          "slot_name": "TrafficLight_001",
+          "material": {
+            "refPath": "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Materials/M_TrafficLight_GreenGlow.M_TrafficLight_GreenGlow"
+          }
+        }
+      ]
+    }
+  }
+}

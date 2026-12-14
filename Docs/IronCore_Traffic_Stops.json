@@ -1,0 +1,2603 @@
+{
+  "map": "/Game/IronCore/Maps/L_IronCore_Main",
+  "stop_line_count": 144,
+  "dimensions_cm": {
+    "width": 1600.0,
+    "depth": 50.0,
+    "height": 0.3
+  },
+  "stops": [
+    {
+      "id": "StopLine_-16500_-16500_N",
+      "intersection": [
+        -16500,
+        -16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": -16500.0,
+        "y": -14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-16500_S",
+      "intersection": [
+        -16500,
+        -16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": -16500.0,
+        "y": -18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-16500_E",
+      "intersection": [
+        -16500,
+        -16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": -14693.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-16500_W",
+      "intersection": [
+        -16500,
+        -16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": -18307.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-9900_N",
+      "intersection": [
+        -16500,
+        -9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": -16500.0,
+        "y": -8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-9900_S",
+      "intersection": [
+        -16500,
+        -9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": -16500.0,
+        "y": -11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-9900_E",
+      "intersection": [
+        -16500,
+        -9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": -14693.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-9900_W",
+      "intersection": [
+        -16500,
+        -9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": -18307.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-3300_N",
+      "intersection": [
+        -16500,
+        -3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": -16500.0,
+        "y": -1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-3300_S",
+      "intersection": [
+        -16500,
+        -3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": -16500.0,
+        "y": -5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-3300_E",
+      "intersection": [
+        -16500,
+        -3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": -14693.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_-3300_W",
+      "intersection": [
+        -16500,
+        -3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": -18307.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_3300_N",
+      "intersection": [
+        -16500,
+        3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": -16500.0,
+        "y": 5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_3300_S",
+      "intersection": [
+        -16500,
+        3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": -16500.0,
+        "y": 1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_3300_E",
+      "intersection": [
+        -16500,
+        3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": -14693.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_3300_W",
+      "intersection": [
+        -16500,
+        3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": -18307.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_9900_N",
+      "intersection": [
+        -16500,
+        9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": -16500.0,
+        "y": 11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_9900_S",
+      "intersection": [
+        -16500,
+        9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": -16500.0,
+        "y": 8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_9900_E",
+      "intersection": [
+        -16500,
+        9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": -14693.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_9900_W",
+      "intersection": [
+        -16500,
+        9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": -18307.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_16500_N",
+      "intersection": [
+        -16500,
+        16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": -16500.0,
+        "y": 18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_16500_S",
+      "intersection": [
+        -16500,
+        16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": -16500.0,
+        "y": 14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_16500_E",
+      "intersection": [
+        -16500,
+        16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": -14693.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-16500_16500_W",
+      "intersection": [
+        -16500,
+        16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": -18307.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-16500_N",
+      "intersection": [
+        -9900,
+        -16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": -9900.0,
+        "y": -14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-16500_S",
+      "intersection": [
+        -9900,
+        -16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": -9900.0,
+        "y": -18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-16500_E",
+      "intersection": [
+        -9900,
+        -16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": -8093.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-16500_W",
+      "intersection": [
+        -9900,
+        -16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": -11707.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-9900_N",
+      "intersection": [
+        -9900,
+        -9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": -9900.0,
+        "y": -8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-9900_S",
+      "intersection": [
+        -9900,
+        -9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": -9900.0,
+        "y": -11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-9900_E",
+      "intersection": [
+        -9900,
+        -9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": -8093.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-9900_W",
+      "intersection": [
+        -9900,
+        -9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": -11707.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-3300_N",
+      "intersection": [
+        -9900,
+        -3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": -9900.0,
+        "y": -1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-3300_S",
+      "intersection": [
+        -9900,
+        -3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": -9900.0,
+        "y": -5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-3300_E",
+      "intersection": [
+        -9900,
+        -3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": -8093.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_-3300_W",
+      "intersection": [
+        -9900,
+        -3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": -11707.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_3300_N",
+      "intersection": [
+        -9900,
+        3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": -9900.0,
+        "y": 5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_3300_S",
+      "intersection": [
+        -9900,
+        3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": -9900.0,
+        "y": 1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_3300_E",
+      "intersection": [
+        -9900,
+        3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": -8093.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_3300_W",
+      "intersection": [
+        -9900,
+        3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": -11707.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_9900_N",
+      "intersection": [
+        -9900,
+        9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": -9900.0,
+        "y": 11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_9900_S",
+      "intersection": [
+        -9900,
+        9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": -9900.0,
+        "y": 8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_9900_E",
+      "intersection": [
+        -9900,
+        9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": -8093.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_9900_W",
+      "intersection": [
+        -9900,
+        9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": -11707.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_16500_N",
+      "intersection": [
+        -9900,
+        16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": -9900.0,
+        "y": 18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_16500_S",
+      "intersection": [
+        -9900,
+        16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": -9900.0,
+        "y": 14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_16500_E",
+      "intersection": [
+        -9900,
+        16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": -8093.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-9900_16500_W",
+      "intersection": [
+        -9900,
+        16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": -11707.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-16500_N",
+      "intersection": [
+        -3300,
+        -16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": -3300.0,
+        "y": -14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-16500_S",
+      "intersection": [
+        -3300,
+        -16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": -3300.0,
+        "y": -18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-16500_E",
+      "intersection": [
+        -3300,
+        -16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": -1493.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-16500_W",
+      "intersection": [
+        -3300,
+        -16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": -5107.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-9900_N",
+      "intersection": [
+        -3300,
+        -9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": -3300.0,
+        "y": -8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-9900_S",
+      "intersection": [
+        -3300,
+        -9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": -3300.0,
+        "y": -11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-9900_E",
+      "intersection": [
+        -3300,
+        -9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": -1493.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-9900_W",
+      "intersection": [
+        -3300,
+        -9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": -5107.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-3300_N",
+      "intersection": [
+        -3300,
+        -3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": -3300.0,
+        "y": -1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-3300_S",
+      "intersection": [
+        -3300,
+        -3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": -3300.0,
+        "y": -5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-3300_E",
+      "intersection": [
+        -3300,
+        -3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": -1493.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_-3300_W",
+      "intersection": [
+        -3300,
+        -3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": -5107.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_3300_N",
+      "intersection": [
+        -3300,
+        3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": -3300.0,
+        "y": 5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_3300_S",
+      "intersection": [
+        -3300,
+        3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": -3300.0,
+        "y": 1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_3300_E",
+      "intersection": [
+        -3300,
+        3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": -1493.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_3300_W",
+      "intersection": [
+        -3300,
+        3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": -5107.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_9900_N",
+      "intersection": [
+        -3300,
+        9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": -3300.0,
+        "y": 11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_9900_S",
+      "intersection": [
+        -3300,
+        9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": -3300.0,
+        "y": 8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_9900_E",
+      "intersection": [
+        -3300,
+        9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": -1493.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_9900_W",
+      "intersection": [
+        -3300,
+        9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": -5107.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_16500_N",
+      "intersection": [
+        -3300,
+        16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": -3300.0,
+        "y": 18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_16500_S",
+      "intersection": [
+        -3300,
+        16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": -3300.0,
+        "y": 14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_16500_E",
+      "intersection": [
+        -3300,
+        16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": -1493.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_-3300_16500_W",
+      "intersection": [
+        -3300,
+        16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": -5107.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-16500_N",
+      "intersection": [
+        3300,
+        -16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": 3300.0,
+        "y": -14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-16500_S",
+      "intersection": [
+        3300,
+        -16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": 3300.0,
+        "y": -18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-16500_E",
+      "intersection": [
+        3300,
+        -16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": 5107.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-16500_W",
+      "intersection": [
+        3300,
+        -16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": 1493.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-9900_N",
+      "intersection": [
+        3300,
+        -9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": 3300.0,
+        "y": -8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-9900_S",
+      "intersection": [
+        3300,
+        -9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": 3300.0,
+        "y": -11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-9900_E",
+      "intersection": [
+        3300,
+        -9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": 5107.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-9900_W",
+      "intersection": [
+        3300,
+        -9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": 1493.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-3300_N",
+      "intersection": [
+        3300,
+        -3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": 3300.0,
+        "y": -1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-3300_S",
+      "intersection": [
+        3300,
+        -3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": 3300.0,
+        "y": -5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-3300_E",
+      "intersection": [
+        3300,
+        -3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": 5107.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_-3300_W",
+      "intersection": [
+        3300,
+        -3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": 1493.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_3300_N",
+      "intersection": [
+        3300,
+        3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": 3300.0,
+        "y": 5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_3300_S",
+      "intersection": [
+        3300,
+        3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": 3300.0,
+        "y": 1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_3300_E",
+      "intersection": [
+        3300,
+        3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": 5107.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_3300_W",
+      "intersection": [
+        3300,
+        3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": 1493.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_9900_N",
+      "intersection": [
+        3300,
+        9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": 3300.0,
+        "y": 11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_9900_S",
+      "intersection": [
+        3300,
+        9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": 3300.0,
+        "y": 8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_9900_E",
+      "intersection": [
+        3300,
+        9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": 5107.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_9900_W",
+      "intersection": [
+        3300,
+        9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": 1493.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_16500_N",
+      "intersection": [
+        3300,
+        16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": 3300.0,
+        "y": 18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_16500_S",
+      "intersection": [
+        3300,
+        16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": 3300.0,
+        "y": 14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_16500_E",
+      "intersection": [
+        3300,
+        16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": 5107.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_3300_16500_W",
+      "intersection": [
+        3300,
+        16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": 1493.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-16500_N",
+      "intersection": [
+        9900,
+        -16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": 9900.0,
+        "y": -14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-16500_S",
+      "intersection": [
+        9900,
+        -16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": 9900.0,
+        "y": -18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-16500_E",
+      "intersection": [
+        9900,
+        -16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": 11707.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-16500_W",
+      "intersection": [
+        9900,
+        -16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": 8093.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-9900_N",
+      "intersection": [
+        9900,
+        -9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": 9900.0,
+        "y": -8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-9900_S",
+      "intersection": [
+        9900,
+        -9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": 9900.0,
+        "y": -11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-9900_E",
+      "intersection": [
+        9900,
+        -9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": 11707.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-9900_W",
+      "intersection": [
+        9900,
+        -9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": 8093.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-3300_N",
+      "intersection": [
+        9900,
+        -3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": 9900.0,
+        "y": -1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-3300_S",
+      "intersection": [
+        9900,
+        -3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": 9900.0,
+        "y": -5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-3300_E",
+      "intersection": [
+        9900,
+        -3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": 11707.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_-3300_W",
+      "intersection": [
+        9900,
+        -3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": 8093.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_3300_N",
+      "intersection": [
+        9900,
+        3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": 9900.0,
+        "y": 5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_3300_S",
+      "intersection": [
+        9900,
+        3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": 9900.0,
+        "y": 1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_3300_E",
+      "intersection": [
+        9900,
+        3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": 11707.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_3300_W",
+      "intersection": [
+        9900,
+        3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": 8093.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_9900_N",
+      "intersection": [
+        9900,
+        9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": 9900.0,
+        "y": 11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_9900_S",
+      "intersection": [
+        9900,
+        9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": 9900.0,
+        "y": 8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_9900_E",
+      "intersection": [
+        9900,
+        9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": 11707.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_9900_W",
+      "intersection": [
+        9900,
+        9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": 8093.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_16500_N",
+      "intersection": [
+        9900,
+        16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": 9900.0,
+        "y": 18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_16500_S",
+      "intersection": [
+        9900,
+        16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": 9900.0,
+        "y": 14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_16500_E",
+      "intersection": [
+        9900,
+        16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": 11707.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_9900_16500_W",
+      "intersection": [
+        9900,
+        16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": 8093.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-16500_N",
+      "intersection": [
+        16500,
+        -16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": 16500.0,
+        "y": -14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-16500_S",
+      "intersection": [
+        16500,
+        -16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": 16500.0,
+        "y": -18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-16500_E",
+      "intersection": [
+        16500,
+        -16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": 18307.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-16500_W",
+      "intersection": [
+        16500,
+        -16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": 14693.0,
+        "y": -16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-9900_N",
+      "intersection": [
+        16500,
+        -9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": 16500.0,
+        "y": -8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-9900_S",
+      "intersection": [
+        16500,
+        -9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": 16500.0,
+        "y": -11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-9900_E",
+      "intersection": [
+        16500,
+        -9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": 18307.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-9900_W",
+      "intersection": [
+        16500,
+        -9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": 14693.0,
+        "y": -9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-3300_N",
+      "intersection": [
+        16500,
+        -3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": 16500.0,
+        "y": -1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-3300_S",
+      "intersection": [
+        16500,
+        -3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": 16500.0,
+        "y": -5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-3300_E",
+      "intersection": [
+        16500,
+        -3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": 18307.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_-3300_W",
+      "intersection": [
+        16500,
+        -3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": 14693.0,
+        "y": -3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_3300_N",
+      "intersection": [
+        16500,
+        3300
+      ],
+      "approach": "N",
+      "location": {
+        "x": 16500.0,
+        "y": 5107.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_3300_S",
+      "intersection": [
+        16500,
+        3300
+      ],
+      "approach": "S",
+      "location": {
+        "x": 16500.0,
+        "y": 1493.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_3300_E",
+      "intersection": [
+        16500,
+        3300
+      ],
+      "approach": "E",
+      "location": {
+        "x": 18307.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_3300_W",
+      "intersection": [
+        16500,
+        3300
+      ],
+      "approach": "W",
+      "location": {
+        "x": 14693.0,
+        "y": 3300.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_9900_N",
+      "intersection": [
+        16500,
+        9900
+      ],
+      "approach": "N",
+      "location": {
+        "x": 16500.0,
+        "y": 11707.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_9900_S",
+      "intersection": [
+        16500,
+        9900
+      ],
+      "approach": "S",
+      "location": {
+        "x": 16500.0,
+        "y": 8093.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_9900_E",
+      "intersection": [
+        16500,
+        9900
+      ],
+      "approach": "E",
+      "location": {
+        "x": 18307.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_9900_W",
+      "intersection": [
+        16500,
+        9900
+      ],
+      "approach": "W",
+      "location": {
+        "x": 14693.0,
+        "y": 9900.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_16500_N",
+      "intersection": [
+        16500,
+        16500
+      ],
+      "approach": "N",
+      "location": {
+        "x": 16500.0,
+        "y": 18307.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_16500_S",
+      "intersection": [
+        16500,
+        16500
+      ],
+      "approach": "S",
+      "location": {
+        "x": 16500.0,
+        "y": 14693.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 180.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_16500_E",
+      "intersection": [
+        16500,
+        16500
+      ],
+      "approach": "E",
+      "location": {
+        "x": 18307.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 90.0,
+        "roll": 0.0
+      }
+    },
+    {
+      "id": "StopLine_16500_16500_W",
+      "intersection": [
+        16500,
+        16500
+      ],
+      "approach": "W",
+      "location": {
+        "x": 14693.0,
+        "y": 16500.0,
+        "z": 0.05
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 270.0,
+        "roll": 0.0
+      }
+    }
+  ]
+}

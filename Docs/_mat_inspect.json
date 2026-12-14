@@ -1,0 +1,76 @@
+{
+  "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Materials/TrafficLight_001": {
+    "class": "MaterialInstanceConstant",
+    "parent": "/InterchangeAssets/gltf/Substrate/M_GLTF.M_GLTF",
+    "tex": [
+      [
+        "NormalTexture",
+        "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_2.traffic_light_texture_2"
+      ],
+      [
+        "OcclusionTexture",
+        "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_1.traffic_light_texture_1"
+      ],
+      [
+        "BaseColorTexture",
+        "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_0.traffic_light_texture_0"
+      ],
+      [
+        "MetallicRoughnessTexture",
+        "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_1.traffic_light_texture_1"
+      ]
+    ],
+    "vec": [],
+    "sca": []
+  },
+  "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Materials/01_-_Default": {
+    "class": "MaterialInstanceConstant",
+    "parent": "/InterchangeAssets/gltf/Substrate/M_GLTF.M_GLTF",
+    "tex": [
+      [
+        "NormalTexture",
+        "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_2.pedestrian_traffic_light_texture_2"
+      ],
+      [
+        "BaseColorTexture",
+        "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_0.pedestrian_traffic_light_texture_0"
+      ],
+      [
+        "MetallicRoughnessTexture",
+        "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_1.pedestrian_traffic_light_texture_1"
+      ]
+    ],
+    "vec": [],
+    "sca": []
+  },
+  "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_0": {
+    "class": "Texture2D",
+    "srgb": true,
+    "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_1": {
+    "class": "Texture2D",
+    "srgb": false,
+    "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  "/Game/IronCore/Meshes/Props/Traffic/traffic_light/traffic_light/Textures/traffic_light_texture_2": {
+    "class": "Texture2D",
+    "srgb": false,
+    "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_0": {
+    "class": "Texture2D",
+    "srgb": true,
+    "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_1": {
+    "class": "Texture2D",
+    "srgb": false,
+    "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light/pedestrian_traffic_light/Textures/pedestrian_traffic_light_texture_2": {
+    "class": "Texture2D",
+    "srgb": false,
+    "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  }
+}

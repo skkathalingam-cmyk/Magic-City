@@ -1,0 +1,82 @@
+{
+  "buildings": [
+    {
+      "label": "Bldg_10_Bank",
+      "folder_path": "/Game/IronCore/Meshes/Buildings/Bldg_10_Bank",
+      "imported_count": 1,
+      "total_assets_in_folder": 11,
+      "saved": true,
+      "static_meshes": [
+        {
+          "asset_path": "/Game/IronCore/Meshes/Buildings/Bldg_10_Bank/Bldg_10_Bank",
+          "nanite_enabled": true,
+          "convex_collision_generated": true,
+          "collision_prims": "8",
+          "vertex_count": 1020,
+          "triangle_count": 630,
+          "material_slot_count": 5,
+          "size_cm": [
+            6197.2,
+            6197.21,
+            31030.01
+          ],
+          "min_z": -0.0,
+          "max_z": 31030.01,
+          "pivot": "bottom"
+        }
+      ]
+    },
+    {
+      "label": "Bldg_11_Bank",
+      "folder_path": "/Game/IronCore/Meshes/Buildings/Bldg_11_Bank",
+      "imported_count": 1,
+      "total_assets_in_folder": 35,
+      "saved": true,
+      "static_meshes": [
+        {
+          "asset_path": "/Game/IronCore/Meshes/Buildings/Bldg_11_Bank/Bldg_11_Bank",
+          "nanite_enabled": true,
+          "convex_collision_generated": true,
+          "collision_prims": "1",
+          "vertex_count": 76100,
+          "triangle_count": 35021,
+          "material_slot_count": 18,
+          "size_cm": [
+            4140.89,
+            2555.15,
+            9460.0
+          ],
+          "min_z": -1120.0,
+          "max_z": 8340.0,
+          "pivot": "offset(min_z=-1120.0, max_z=8340.0)"
+        }
+      ]
+    },
+    {
+      "label": "Bldg_12_Apartments",
+      "folder_path": "/Game/IronCore/Meshes/Buildings/Bldg_12_Apartments",
+      "imported_count": 1,
+      "total_assets_in_folder": 20,
+      "saved": true,
+      "static_meshes": [
+        {
+          "asset_path": "/Game/IronCore/Meshes/Buildings/Bldg_12_Apartments/Bldg_12_Apartments",
+          "nanite_enabled": true,
+          "convex_collision_generated": true,
+          "collision_prims": "4",
+          "vertex_count": 1959,
+          "triangle_count": 988,
+          "material_slot_count": 7,
+          "size_cm": [
+            2430.0,
+            2430.0,
+            2522.4
+          ],
+          "min_z": -8.5,
+          "max_z": 2513.9,
+          "pivot": "offset(min_z=-8.5, max_z=2513.9)"
+        }
+      ]
+    }
+  ]
+}
