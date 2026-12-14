@@ -1,0 +1,2777 @@
+{
+  "coordinate_system": {
+    "unit": "1 m = 100 cm",
+    "north": "+X (Up on top-down view)",
+    "south": "-X (Down on top-down view)",
+    "east": "+Y (Right on top-down view)",
+    "west": "-Y (Left on top-down view)",
+    "z_plane_cm": 5.0,
+    "grid": "A1-E5 Multi-Zone 1:1 Scale (1600m x 1500m, X in [-800, 800], Y in [-750, 750])"
+  },
+  "verification": {
+    "sw_arc_west_gap_m": 0.0,
+    "sw_arc_south_gap_m": 0.0,
+    "se_arc_south_gap_m": 0.0,
+    "se_arc_east_gap_m": 0.0,
+    "plot_vs_corridor_overlaps": []
+  },
+  "roads": [
+    {
+      "id": "Hwy_GrandCrossing",
+      "name": "The Grand Crossing (West Approach)",
+      "class": "highway_42m",
+      "width_m": 42.0,
+      "points_xy": [
+        [
+          0.0,
+          -950.0
+        ],
+        [
+          0.0,
+          -680.0
+        ]
+      ],
+      "start_xy": [
+        0.0,
+        -950.0
+      ],
+      "end_xy": [
+        0.0,
+        -680.0
+      ],
+      "is_external_approach": true,
+      "is_elevated_overpass": true
+    },
+    {
+      "id": "Hwy_WestPerim",
+      "name": "West Perimeter Highway",
+      "class": "highway_42m",
+      "width_m": 42.0,
+      "points_xy": [
+        [
+          -480.0,
+          -680.0
+        ],
+        [
+          740.0,
+          -680.0
+        ]
+      ],
+      "start_xy": [
+        -480.0,
+        -680.0
+      ],
+      "end_xy": [
+        740.0,
+        -680.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Hwy_SW_Curve",
+      "name": "East Highway Loop SW Curve",
+      "class": "highway_42m",
+      "width_m": 42.0,
+      "points_xy": [
+        [
+          -480.0,
+          -680.0
+        ],
+        [
+          -502.39,
+          -678.74
+        ],
+        [
+          -524.5,
+          -674.99
+        ],
+        [
+          -546.06,
+          -668.78
+        ],
+        [
+          -566.78,
+          -660.19
+        ],
+        [
+          -586.41,
+          -649.34
+        ],
+        [
+          -604.7,
+          -636.37
+        ],
+        [
+          -621.42,
+          -621.42
+        ],
+        [
+          -636.37,
+          -604.7
+        ],
+        [
+          -649.34,
+          -586.41
+        ],
+        [
+          -660.19,
+          -566.78
+        ],
+        [
+          -668.78,
+          -546.06
+        ],
+        [
+          -674.99,
+          -524.5
+        ],
+        [
+          -678.74,
+          -502.39
+        ],
+        [
+          -680.0,
+          -480.0
+        ]
+      ],
+      "start_xy": [
+        -480.0,
+        -680.0
+      ],
+      "end_xy": [
+        -680.0,
+        -480.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false,
+      "curve_radius_m": 200.0
+    },
+    {
+      "id": "Hwy_SouthLoop",
+      "name": "East Highway Loop (South E-W)",
+      "class": "highway_42m",
+      "width_m": 42.0,
+      "points_xy": [
+        [
+          -680.0,
+          -480.0
+        ],
+        [
+          -680.0,
+          380.0
+        ]
+      ],
+      "start_xy": [
+        -680.0,
+        -480.0
+      ],
+      "end_xy": [
+        -680.0,
+        380.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Hwy_SE_Curve",
+      "name": "East Highway Loop SE Curve",
+      "class": "highway_42m",
+      "width_m": 42.0,
+      "points_xy": [
+        [
+          -680.0,
+          380.0
+        ],
+        [
+          -678.74,
+          402.39
+        ],
+        [
+          -674.99,
+          424.5
+        ],
+        [
+          -668.78,
+          446.06
+        ],
+        [
+          -660.19,
+          466.78
+        ],
+        [
+          -649.34,
+          486.41
+        ],
+        [
+          -636.37,
+          504.7
+        ],
+        [
+          -621.42,
+          521.42
+        ],
+        [
+          -604.7,
+          536.37
+        ],
+        [
+          -586.41,
+          549.34
+        ],
+        [
+          -566.78,
+          560.19
+        ],
+        [
+          -546.06,
+          568.78
+        ],
+        [
+          -524.5,
+          574.99
+        ],
+        [
+          -502.39,
+          578.74
+        ],
+        [
+          -480.0,
+          580.0
+        ]
+      ],
+      "start_xy": [
+        -680.0,
+        380.0
+      ],
+      "end_xy": [
+        -480.0,
+        580.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false,
+      "curve_radius_m": 200.0
+    },
+    {
+      "id": "Hwy_EastLoop",
+      "name": "East Highway Loop (East N-S Flyover)",
+      "class": "highway_42m",
+      "width_m": 42.0,
+      "points_xy": [
+        [
+          -480.0,
+          580.0
+        ],
+        [
+          740.0,
+          580.0
+        ]
+      ],
+      "start_xy": [
+        -480.0,
+        580.0
+      ],
+      "end_xy": [
+        740.0,
+        580.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": true
+    },
+    {
+      "id": "Art_CommerceNorth",
+      "name": "Commerce Street (North)",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          680.0,
+          -580.0
+        ],
+        [
+          680.0,
+          520.0
+        ]
+      ],
+      "start_xy": [
+        680.0,
+        -580.0
+      ],
+      "end_xy": [
+        680.0,
+        520.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_ExchangeBlvd",
+      "name": "Exchange Boulevard",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          440.0,
+          -580.0
+        ],
+        [
+          440.0,
+          520.0
+        ]
+      ],
+      "start_xy": [
+        440.0,
+        -580.0
+      ],
+      "end_xy": [
+        440.0,
+        520.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_FederalWayMid",
+      "name": "Federal Way (Mid E-W)",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          150.0,
+          -580.0
+        ],
+        [
+          150.0,
+          520.0
+        ]
+      ],
+      "start_xy": [
+        150.0,
+        -580.0
+      ],
+      "end_xy": [
+        150.0,
+        520.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_42ndMidtown",
+      "name": "42nd Street / Midtown Boulevard",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -140.0,
+          -580.0
+        ],
+        [
+          -140.0,
+          520.0
+        ]
+      ],
+      "start_xy": [
+        -140.0,
+        -580.0
+      ],
+      "end_xy": [
+        -140.0,
+        520.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_PolicePlazaJustice",
+      "name": "Police Plaza Blvd / Justice Ave",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -430.0,
+          -580.0
+        ],
+        [
+          -430.0,
+          520.0
+        ]
+      ],
+      "start_xy": [
+        -430.0,
+        -580.0
+      ],
+      "end_xy": [
+        -430.0,
+        520.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_SouthBroadwayWest",
+      "name": "South Broadway (West N-S)",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -430.0,
+          -580.0
+        ],
+        [
+          680.0,
+          -580.0
+        ]
+      ],
+      "start_xy": [
+        -430.0,
+        -580.0
+      ],
+      "end_xy": [
+        680.0,
+        -580.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_42ndWestSpine",
+      "name": "42nd Street (West Spine)",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -430.0,
+          -315.0
+        ],
+        [
+          680.0,
+          -315.0
+        ]
+      ],
+      "start_xy": [
+        -430.0,
+        -315.0
+      ],
+      "end_xy": [
+        680.0,
+        -315.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_BroadAvenue",
+      "name": "Broad Avenue (Center Spine)",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -430.0,
+          -50.0
+        ],
+        [
+          680.0,
+          -50.0
+        ]
+      ],
+      "start_xy": [
+        -430.0,
+        -50.0
+      ],
+      "end_xy": [
+        680.0,
+        -50.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_FederalWayEast",
+      "name": "Federal Way (East Spine)",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -430.0,
+          235.0
+        ],
+        [
+          680.0,
+          235.0
+        ]
+      ],
+      "start_xy": [
+        -430.0,
+        235.0
+      ],
+      "end_xy": [
+        680.0,
+        235.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_EastLocal",
+      "name": "East Channel West Arterial",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -430.0,
+          520.0
+        ],
+        [
+          680.0,
+          520.0
+        ]
+      ],
+      "start_xy": [
+        -430.0,
+        520.0
+      ],
+      "end_xy": [
+        680.0,
+        520.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Art_EastChannel",
+      "name": "East Channel Arterial",
+      "class": "arterial_24m",
+      "width_m": 24.0,
+      "points_xy": [
+        [
+          -430.0,
+          720.0
+        ],
+        [
+          680.0,
+          720.0
+        ]
+      ],
+      "start_xy": [
+        -430.0,
+        720.0
+      ],
+      "end_xy": [
+        680.0,
+        720.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Local_BankersRow",
+      "name": "Bankers Row",
+      "class": "local_16m",
+      "width_m": 16.0,
+      "points_xy": [
+        [
+          162.0,
+          -510.0
+        ],
+        [
+          428.0,
+          -510.0
+        ]
+      ],
+      "start_xy": [
+        162.0,
+        -510.0
+      ],
+      "end_xy": [
+        428.0,
+        -510.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Local_TimesBlvd",
+      "name": "Times Boulevard / Broadway",
+      "class": "local_16m",
+      "width_m": 16.0,
+      "points_xy": [
+        [
+          -128.0,
+          -410.0
+        ],
+        [
+          138.0,
+          -410.0
+        ]
+      ],
+      "start_xy": [
+        -128.0,
+        -410.0
+      ],
+      "end_xy": [
+        138.0,
+        -410.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Local_CivicPlazaWay",
+      "name": "Civic Plaza Way",
+      "class": "local_16m",
+      "width_m": 16.0,
+      "points_xy": [
+        [
+          -418.0,
+          -410.0
+        ],
+        [
+          -152.0,
+          -410.0
+        ]
+      ],
+      "start_xy": [
+        -418.0,
+        -410.0
+      ],
+      "end_xy": [
+        -152.0,
+        -410.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Local_TowerWay",
+      "name": "Tower Way",
+      "class": "local_16m",
+      "width_m": 16.0,
+      "points_xy": [
+        [
+          -128.0,
+          100.0
+        ],
+        [
+          138.0,
+          100.0
+        ]
+      ],
+      "start_xy": [
+        -128.0,
+        100.0
+      ],
+      "end_xy": [
+        138.0,
+        100.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Local_SouthBroadwayD",
+      "name": "South Broadway (Zone D)",
+      "class": "local_16m",
+      "width_m": 16.0,
+      "points_xy": [
+        [
+          -418.0,
+          100.0
+        ],
+        [
+          -152.0,
+          100.0
+        ]
+      ],
+      "start_xy": [
+        -418.0,
+        100.0
+      ],
+      "end_xy": [
+        -152.0,
+        100.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_TickerAlley",
+      "name": "Ticker Alley",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          162.0,
+          -185.0
+        ],
+        [
+          428.0,
+          -185.0
+        ]
+      ],
+      "start_xy": [
+        162.0,
+        -185.0
+      ],
+      "end_xy": [
+        428.0,
+        -185.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_BrokersCut",
+      "name": "Broker's Cut",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          162.0,
+          -115.0
+        ],
+        [
+          428.0,
+          -115.0
+        ]
+      ],
+      "start_xy": [
+        162.0,
+        -115.0
+      ],
+      "end_xy": [
+        428.0,
+        -115.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_VaultLane",
+      "name": "Vault Lane",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          295.0,
+          -303.0
+        ],
+        [
+          295.0,
+          -62.0
+        ]
+      ],
+      "start_xy": [
+        295.0,
+        -303.0
+      ],
+      "end_xy": [
+        295.0,
+        -62.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_PrecinctAlley",
+      "name": "Precinct Alley",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          -418.0,
+          -490.0
+        ],
+        [
+          -152.0,
+          -490.0
+        ]
+      ],
+      "start_xy": [
+        -418.0,
+        -490.0
+      ],
+      "end_xy": [
+        -152.0,
+        -490.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_CourtCut",
+      "name": "Court Cut",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          -418.0,
+          -185.0
+        ],
+        [
+          -152.0,
+          -185.0
+        ]
+      ],
+      "start_xy": [
+        -418.0,
+        -185.0
+      ],
+      "end_xy": [
+        -152.0,
+        -185.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_PrisonerTransport",
+      "name": "Prisoner Transport Lane",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          -285.0,
+          -181.0
+        ],
+        [
+          -285.0,
+          -62.0
+        ]
+      ],
+      "start_xy": [
+        -285.0,
+        -181.0
+      ],
+      "end_xy": [
+        -285.0,
+        -62.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_SteamVentAlley",
+      "name": "Steam Vent Alley",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          -285.0,
+          108.0
+        ],
+        [
+          -285.0,
+          223.0
+        ]
+      ],
+      "start_xy": [
+        -285.0,
+        108.0
+      ],
+      "end_xy": [
+        -285.0,
+        223.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Alley_DiamondCut",
+      "name": "Diamond Cut",
+      "class": "alley_8m",
+      "width_m": 8.0,
+      "points_xy": [
+        [
+          -418.0,
+          375.0
+        ],
+        [
+          -152.0,
+          375.0
+        ]
+      ],
+      "start_xy": [
+        -418.0,
+        375.0
+      ],
+      "end_xy": [
+        -152.0,
+        375.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Rail_Track_0",
+      "name": "Bay Rail Tunnel Track 1",
+      "class": "rail",
+      "width_m": 6.0,
+      "points_xy": [
+        [
+          260.0,
+          180.0
+        ],
+        [
+          260.0,
+          750.0
+        ]
+      ],
+      "start_xy": [
+        260.0,
+        180.0
+      ],
+      "end_xy": [
+        260.0,
+        750.0
+      ],
+      "is_external_approach": true,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Rail_Track_1",
+      "name": "Bay Rail Tunnel Track 2",
+      "class": "rail",
+      "width_m": 6.0,
+      "points_xy": [
+        [
+          280.0,
+          180.0
+        ],
+        [
+          280.0,
+          750.0
+        ]
+      ],
+      "start_xy": [
+        280.0,
+        180.0
+      ],
+      "end_xy": [
+        280.0,
+        750.0
+      ],
+      "is_external_approach": true,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Rail_Track_2",
+      "name": "Bay Rail Tunnel Track 3",
+      "class": "rail",
+      "width_m": 6.0,
+      "points_xy": [
+        [
+          300.0,
+          180.0
+        ],
+        [
+          300.0,
+          750.0
+        ]
+      ],
+      "start_xy": [
+        300.0,
+        180.0
+      ],
+      "end_xy": [
+        300.0,
+        750.0
+      ],
+      "is_external_approach": true,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Rail_Track_3",
+      "name": "Bay Rail Tunnel Track 4",
+      "class": "rail",
+      "width_m": 6.0,
+      "points_xy": [
+        [
+          320.0,
+          180.0
+        ],
+        [
+          320.0,
+          750.0
+        ]
+      ],
+      "start_xy": [
+        320.0,
+        180.0
+      ],
+      "end_xy": [
+        320.0,
+        750.0
+      ],
+      "is_external_approach": true,
+      "is_elevated_overpass": false
+    }
+  ],
+  "plots": [
+    {
+      "id": "ZoneA_BankersRow_Block",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          166,
+          -566
+        ],
+        [
+          424,
+          -566
+        ],
+        [
+          424,
+          -520
+        ],
+        [
+          166,
+          -520
+        ]
+      ],
+      "centroid_xy": [
+        295.0,
+        -543.0
+      ],
+      "bounds_m": {
+        "x_min": 166,
+        "x_max": 424,
+        "y_min": -566,
+        "y_max": -520
+      }
+    },
+    {
+      "id": "ZoneA_CentralPlaza",
+      "zone": "A",
+      "type": "plaza",
+      "vertices_xy": [
+        [
+          235,
+          -498
+        ],
+        [
+          345,
+          -498
+        ],
+        [
+          345,
+          -330
+        ],
+        [
+          235,
+          -330
+        ]
+      ],
+      "centroid_xy": [
+        290.0,
+        -414.0
+      ],
+      "bounds_m": {
+        "x_min": 235,
+        "x_max": 345,
+        "y_min": -498,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "ZoneA_StockExchange_U",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          352,
+          -498
+        ],
+        [
+          424,
+          -498
+        ],
+        [
+          424,
+          -330
+        ],
+        [
+          385,
+          -330
+        ],
+        [
+          385,
+          -445
+        ],
+        [
+          372,
+          -445
+        ],
+        [
+          372,
+          -330
+        ],
+        [
+          352,
+          -330
+        ]
+      ],
+      "centroid_xy": [
+        383.25,
+        -400.75
+      ],
+      "bounds_m": {
+        "x_min": 352,
+        "x_max": 424,
+        "y_min": -498,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "ZoneA_ExchangePlazaWest",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          166,
+          -498
+        ],
+        [
+          228,
+          -498
+        ],
+        [
+          228,
+          -380
+        ],
+        [
+          205,
+          -330
+        ],
+        [
+          166,
+          -330
+        ]
+      ],
+      "centroid_xy": [
+        198.6,
+        -407.2
+      ],
+      "bounds_m": {
+        "x_min": 166,
+        "x_max": 228,
+        "y_min": -498,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "ZoneA_ExchangePlazaEast",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          166,
+          -298
+        ],
+        [
+          240,
+          -298
+        ],
+        [
+          240,
+          -220
+        ],
+        [
+          210,
+          -192
+        ],
+        [
+          166,
+          -192
+        ]
+      ],
+      "centroid_xy": [
+        204.4,
+        -240.0
+      ],
+      "bounds_m": {
+        "x_min": 166,
+        "x_max": 240,
+        "y_min": -298,
+        "y_max": -192
+      }
+    },
+    {
+      "id": "ZoneA_ApexCapital_Octagon",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          335,
+          -298
+        ],
+        [
+          405,
+          -298
+        ],
+        [
+          424,
+          -278
+        ],
+        [
+          424,
+          -212
+        ],
+        [
+          405,
+          -192
+        ],
+        [
+          335,
+          -192
+        ],
+        [
+          312,
+          -212
+        ],
+        [
+          312,
+          -278
+        ]
+      ],
+      "centroid_xy": [
+        369.0,
+        -245.0
+      ],
+      "bounds_m": {
+        "x_min": 312,
+        "x_max": 424,
+        "y_min": -298,
+        "y_max": -192
+      }
+    },
+    {
+      "id": "ZoneA_AtriumArcade_Crescent",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          255,
+          -298
+        ],
+        [
+          290,
+          -298
+        ],
+        [
+          290,
+          -192
+        ],
+        [
+          255,
+          -192
+        ]
+      ],
+      "centroid_xy": [
+        272.5,
+        -245.0
+      ],
+      "bounds_m": {
+        "x_min": 255,
+        "x_max": 290,
+        "y_min": -298,
+        "y_max": -192
+      }
+    },
+    {
+      "id": "ZoneA_VanguardFinancial",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          166,
+          -178
+        ],
+        [
+          290,
+          -178
+        ],
+        [
+          290,
+          -122
+        ],
+        [
+          166,
+          -122
+        ]
+      ],
+      "centroid_xy": [
+        228.0,
+        -150.0
+      ],
+      "bounds_m": {
+        "x_min": 166,
+        "x_max": 290,
+        "y_min": -178,
+        "y_max": -122
+      }
+    },
+    {
+      "id": "ZoneA_NW_ParkingGarage",
+      "zone": "A",
+      "type": "parking",
+      "vertices_xy": [
+        [
+          302,
+          -178
+        ],
+        [
+          424,
+          -178
+        ],
+        [
+          424,
+          -122
+        ],
+        [
+          302,
+          -122
+        ]
+      ],
+      "centroid_xy": [
+        363.0,
+        -150.0
+      ],
+      "bounds_m": {
+        "x_min": 302,
+        "x_max": 424,
+        "y_min": -178,
+        "y_max": -122
+      }
+    },
+    {
+      "id": "ZoneA_FederalReserve_Vault",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          302,
+          -108
+        ],
+        [
+          424,
+          -108
+        ],
+        [
+          424,
+          -64
+        ],
+        [
+          302,
+          -64
+        ]
+      ],
+      "centroid_xy": [
+        363.0,
+        -86.0
+      ],
+      "bounds_m": {
+        "x_min": 302,
+        "x_max": 424,
+        "y_min": -108,
+        "y_max": -64
+      }
+    },
+    {
+      "id": "ZoneA_FirstNationalBankHQ",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          225,
+          -108
+        ],
+        [
+          290,
+          -108
+        ],
+        [
+          290,
+          -64
+        ],
+        [
+          225,
+          -64
+        ]
+      ],
+      "centroid_xy": [
+        257.5,
+        -86.0
+      ],
+      "bounds_m": {
+        "x_min": 225,
+        "x_max": 290,
+        "y_min": -108,
+        "y_max": -64
+      }
+    },
+    {
+      "id": "ZoneA_MetropolisTrust",
+      "zone": "A",
+      "type": "building",
+      "vertices_xy": [
+        [
+          166,
+          -108
+        ],
+        [
+          218,
+          -108
+        ],
+        [
+          218,
+          -64
+        ],
+        [
+          166,
+          -64
+        ]
+      ],
+      "centroid_xy": [
+        192.0,
+        -86.0
+      ],
+      "bounds_m": {
+        "x_min": 166,
+        "x_max": 218,
+        "y_min": -108,
+        "y_max": -64
+      }
+    },
+    {
+      "id": "ZoneB_B1_TheaterDistrict",
+      "zone": "B",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -124,
+          -566
+        ],
+        [
+          134,
+          -566
+        ],
+        [
+          134,
+          -422
+        ],
+        [
+          -124,
+          -422
+        ]
+      ],
+      "centroid_xy": [
+        5.0,
+        -494.0
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 134,
+        "y_min": -566,
+        "y_max": -422
+      }
+    },
+    {
+      "id": "ZoneB_B2_TimesSquareBowtie",
+      "zone": "B",
+      "type": "plaza",
+      "vertices_xy": [
+        [
+          -120,
+          -398
+        ],
+        [
+          130,
+          -398
+        ],
+        [
+          60,
+          -365
+        ],
+        [
+          130,
+          -330
+        ],
+        [
+          -120,
+          -330
+        ],
+        [
+          -50,
+          -365
+        ]
+      ],
+      "centroid_xy": [
+        5.0,
+        -364.33
+      ],
+      "bounds_m": {
+        "x_min": -120,
+        "x_max": 130,
+        "y_min": -398,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "ZoneB_B3_MidtownCommercial",
+      "zone": "B",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -124,
+          -298
+        ],
+        [
+          134,
+          -298
+        ],
+        [
+          134,
+          -190
+        ],
+        [
+          -124,
+          -190
+        ]
+      ],
+      "centroid_xy": [
+        5.0,
+        -244.0
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 134,
+        "y_min": -298,
+        "y_max": -190
+      }
+    },
+    {
+      "id": "ZoneB_B4_GrandTowerPlaza",
+      "zone": "B",
+      "type": "plaza",
+      "vertices_xy": [
+        [
+          -124,
+          -182
+        ],
+        [
+          134,
+          -182
+        ],
+        [
+          134,
+          -64
+        ],
+        [
+          -124,
+          -64
+        ]
+      ],
+      "centroid_xy": [
+        5.0,
+        -123.0
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 134,
+        "y_min": -182,
+        "y_max": -64
+      }
+    },
+    {
+      "id": "GT1_GrandTower_Octagon",
+      "zone": "GrandTower",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -75,
+          -34
+        ],
+        [
+          85,
+          -34
+        ],
+        [
+          128,
+          10
+        ],
+        [
+          128,
+          52
+        ],
+        [
+          85,
+          90
+        ],
+        [
+          -75,
+          90
+        ],
+        [
+          -120,
+          52
+        ],
+        [
+          -120,
+          10
+        ]
+      ],
+      "centroid_xy": [
+        4.5,
+        29.5
+      ],
+      "bounds_m": {
+        "x_min": -120,
+        "x_max": 128,
+        "y_min": -34,
+        "y_max": 90
+      }
+    },
+    {
+      "id": "GT2_Plaza",
+      "zone": "GrandTower",
+      "type": "plaza",
+      "vertices_xy": [
+        [
+          -124,
+          110
+        ],
+        [
+          134,
+          110
+        ],
+        [
+          134,
+          220
+        ],
+        [
+          -124,
+          220
+        ]
+      ],
+      "centroid_xy": [
+        5.0,
+        165.0
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 134,
+        "y_min": 110,
+        "y_max": 220
+      }
+    },
+    {
+      "id": "GT3_Galleria",
+      "zone": "GrandTower",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -124,
+          248
+        ],
+        [
+          134,
+          248
+        ],
+        [
+          134,
+          375
+        ],
+        [
+          -124,
+          375
+        ]
+      ],
+      "centroid_xy": [
+        5.0,
+        311.5
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 134,
+        "y_min": 248,
+        "y_max": 375
+      }
+    },
+    {
+      "id": "GT4_HotelMedia_Parking",
+      "zone": "GrandTower",
+      "type": "parking",
+      "vertices_xy": [
+        [
+          -124,
+          385
+        ],
+        [
+          134,
+          385
+        ],
+        [
+          134,
+          505
+        ],
+        [
+          -124,
+          505
+        ]
+      ],
+      "centroid_xy": [
+        5.0,
+        445.0
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 134,
+        "y_min": 385,
+        "y_max": 505
+      }
+    },
+    {
+      "id": "Civic_D1_PoliceHQ",
+      "zone": "Civic",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -415,
+          -566
+        ],
+        [
+          -156,
+          -566
+        ],
+        [
+          -156,
+          -496
+        ],
+        [
+          -230,
+          -496
+        ],
+        [
+          -230,
+          -530
+        ],
+        [
+          -340,
+          -530
+        ],
+        [
+          -340,
+          -496
+        ],
+        [
+          -415,
+          -496
+        ]
+      ],
+      "centroid_xy": [
+        -285.25,
+        -522.0
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -156,
+        "y_min": -566,
+        "y_max": -496
+      }
+    },
+    {
+      "id": "Civic_D2_CivicPlaza",
+      "zone": "Civic",
+      "type": "plaza",
+      "vertices_xy": [
+        [
+          -415,
+          -400
+        ],
+        [
+          -245,
+          -400
+        ],
+        [
+          -245,
+          -330
+        ],
+        [
+          -415,
+          -330
+        ]
+      ],
+      "centroid_xy": [
+        -330.0,
+        -365.0
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -245,
+        "y_min": -400,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "Civic_D2_CityHall",
+      "zone": "Civic",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -235,
+          -400
+        ],
+        [
+          -156,
+          -400
+        ],
+        [
+          -156,
+          -330
+        ],
+        [
+          -235,
+          -330
+        ]
+      ],
+      "centroid_xy": [
+        -195.5,
+        -365.0
+      ],
+      "bounds_m": {
+        "x_min": -235,
+        "x_max": -156,
+        "y_min": -400,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "Civic_D3_Courthouse",
+      "zone": "Civic",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -278,
+          -300
+        ],
+        [
+          -156,
+          -300
+        ],
+        [
+          -156,
+          -192
+        ],
+        [
+          -278,
+          -192
+        ]
+      ],
+      "centroid_xy": [
+        -217.0,
+        -246.0
+      ],
+      "bounds_m": {
+        "x_min": -278,
+        "x_max": -156,
+        "y_min": -300,
+        "y_max": -192
+      }
+    },
+    {
+      "id": "Civic_D3_JailAnnex",
+      "zone": "Civic",
+      "type": "transit",
+      "vertices_xy": [
+        [
+          -415,
+          -300
+        ],
+        [
+          -292,
+          -300
+        ],
+        [
+          -292,
+          -192
+        ],
+        [
+          -415,
+          -192
+        ]
+      ],
+      "centroid_xy": [
+        -353.5,
+        -246.0
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -292,
+        "y_min": -300,
+        "y_max": -192
+      }
+    },
+    {
+      "id": "Civic_D4_LegalRow",
+      "zone": "Civic",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -278,
+          -178
+        ],
+        [
+          -156,
+          -178
+        ],
+        [
+          -156,
+          -64
+        ],
+        [
+          -278,
+          -64
+        ]
+      ],
+      "centroid_xy": [
+        -217.0,
+        -121.0
+      ],
+      "bounds_m": {
+        "x_min": -278,
+        "x_max": -156,
+        "y_min": -178,
+        "y_max": -64
+      }
+    },
+    {
+      "id": "Civic_D4_CivicGarage",
+      "zone": "Civic",
+      "type": "parking",
+      "vertices_xy": [
+        [
+          -415,
+          -178
+        ],
+        [
+          -292,
+          -178
+        ],
+        [
+          -292,
+          -64
+        ],
+        [
+          -415,
+          -64
+        ]
+      ],
+      "centroid_xy": [
+        -353.5,
+        -121.0
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -292,
+        "y_min": -178,
+        "y_max": -64
+      }
+    },
+    {
+      "id": "ZoneD_D1_DiamondExchange",
+      "zone": "D",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -415,
+          -34
+        ],
+        [
+          -156,
+          -34
+        ],
+        [
+          -156,
+          90
+        ],
+        [
+          -415,
+          90
+        ]
+      ],
+      "centroid_xy": [
+        -285.5,
+        28.0
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -156,
+        "y_min": -34,
+        "y_max": 90
+      }
+    },
+    {
+      "id": "ZoneD_D2_SteamPlant",
+      "zone": "D",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -278,
+          110
+        ],
+        [
+          -156,
+          110
+        ],
+        [
+          -156,
+          220
+        ],
+        [
+          -278,
+          220
+        ]
+      ],
+      "centroid_xy": [
+        -217.0,
+        165.0
+      ],
+      "bounds_m": {
+        "x_min": -278,
+        "x_max": -156,
+        "y_min": 110,
+        "y_max": 220
+      }
+    },
+    {
+      "id": "ZoneD_D2_SteamWarehouse",
+      "zone": "D",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -415,
+          110
+        ],
+        [
+          -292,
+          110
+        ],
+        [
+          -292,
+          220
+        ],
+        [
+          -415,
+          220
+        ]
+      ],
+      "centroid_xy": [
+        -353.5,
+        165.0
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -292,
+        "y_min": 110,
+        "y_max": 220
+      }
+    },
+    {
+      "id": "ZoneD_D3_PostalHub",
+      "zone": "D",
+      "type": "building",
+      "vertices_xy": [
+        [
+          -278,
+          248
+        ],
+        [
+          -156,
+          248
+        ],
+        [
+          -156,
+          368
+        ],
+        [
+          -278,
+          368
+        ]
+      ],
+      "centroid_xy": [
+        -217.0,
+        308.0
+      ],
+      "bounds_m": {
+        "x_min": -278,
+        "x_max": -156,
+        "y_min": 248,
+        "y_max": 368
+      }
+    },
+    {
+      "id": "ZoneD_D3_Substation",
+      "zone": "D",
+      "type": "transit",
+      "vertices_xy": [
+        [
+          -415,
+          248
+        ],
+        [
+          -292,
+          248
+        ],
+        [
+          -292,
+          368
+        ],
+        [
+          -415,
+          368
+        ]
+      ],
+      "centroid_xy": [
+        -353.5,
+        308.0
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -292,
+        "y_min": 248,
+        "y_max": 368
+      }
+    },
+    {
+      "id": "ZoneD_D4_MetroPortal",
+      "zone": "D",
+      "type": "transit",
+      "vertices_xy": [
+        [
+          -415,
+          382
+        ],
+        [
+          -156,
+          382
+        ],
+        [
+          -156,
+          505
+        ],
+        [
+          -415,
+          505
+        ]
+      ],
+      "centroid_xy": [
+        -285.5,
+        443.5
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -156,
+        "y_min": 382,
+        "y_max": 505
+      }
+    },
+    {
+      "id": "ZoneD_D4_DistrictGarage",
+      "zone": "D",
+      "type": "parking",
+      "vertices_xy": [
+        [
+          -415,
+          610
+        ],
+        [
+          -156,
+          610
+        ],
+        [
+          -156,
+          705
+        ],
+        [
+          -415,
+          705
+        ]
+      ],
+      "centroid_xy": [
+        -285.5,
+        657.5
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -156,
+        "y_min": 610,
+        "y_max": 705
+      }
+    },
+    {
+      "id": "ZoneC_GrandCentral_100x80",
+      "zone": "C",
+      "type": "transit",
+      "vertices_xy": [
+        [
+          210,
+          20
+        ],
+        [
+          370,
+          20
+        ],
+        [
+          370,
+          200
+        ],
+        [
+          210,
+          200
+        ]
+      ],
+      "centroid_xy": [
+        290.0,
+        110.0
+      ],
+      "bounds_m": {
+        "x_min": 210,
+        "x_max": 370,
+        "y_min": 20,
+        "y_max": 200
+      }
+    },
+    {
+      "id": "Parking_ModernLot_50x50",
+      "zone": "Parking",
+      "type": "parking",
+      "vertices_xy": [
+        [
+          460,
+          -115
+        ],
+        [
+          510,
+          -115
+        ],
+        [
+          510,
+          -65
+        ],
+        [
+          460,
+          -65
+        ]
+      ],
+      "centroid_xy": [
+        485.0,
+        -90.0
+      ],
+      "bounds_m": {
+        "x_min": 460,
+        "x_max": 510,
+        "y_min": -115,
+        "y_max": -65
+      }
+    },
+    {
+      "id": "Vacant_A1",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          460,
+          -566
+        ],
+        [
+          650,
+          -566
+        ],
+        [
+          650,
+          -330
+        ],
+        [
+          460,
+          -330
+        ]
+      ],
+      "centroid_xy": [
+        555.0,
+        -448.0
+      ],
+      "bounds_m": {
+        "x_min": 460,
+        "x_max": 650,
+        "y_min": -566,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "Vacant_A2_100x80",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          460,
+          -298
+        ],
+        [
+          650,
+          -298
+        ],
+        [
+          650,
+          -120
+        ],
+        [
+          460,
+          -120
+        ]
+      ],
+      "centroid_xy": [
+        555.0,
+        -209.0
+      ],
+      "bounds_m": {
+        "x_min": 460,
+        "x_max": 650,
+        "y_min": -298,
+        "y_max": -120
+      }
+    },
+    {
+      "id": "Vacant_B3",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          460,
+          -34
+        ],
+        [
+          650,
+          -34
+        ],
+        [
+          650,
+          210
+        ],
+        [
+          460,
+          210
+        ]
+      ],
+      "centroid_xy": [
+        555.0,
+        88.0
+      ],
+      "bounds_m": {
+        "x_min": 460,
+        "x_max": 650,
+        "y_min": -34,
+        "y_max": 210
+      }
+    },
+    {
+      "id": "Vacant_B4",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          460,
+          250
+        ],
+        [
+          650,
+          250
+        ],
+        [
+          650,
+          505
+        ],
+        [
+          460,
+          505
+        ]
+      ],
+      "centroid_xy": [
+        555.0,
+        377.5
+      ],
+      "bounds_m": {
+        "x_min": 460,
+        "x_max": 650,
+        "y_min": 250,
+        "y_max": 505
+      }
+    },
+    {
+      "id": "Vacant_C5",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          460,
+          610
+        ],
+        [
+          650,
+          610
+        ],
+        [
+          650,
+          705
+        ],
+        [
+          460,
+          705
+        ]
+      ],
+      "centroid_xy": [
+        555.0,
+        657.5
+      ],
+      "bounds_m": {
+        "x_min": 460,
+        "x_max": 650,
+        "y_min": 610,
+        "y_max": 705
+      }
+    },
+    {
+      "id": "Vacant_C7",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          170,
+          610
+        ],
+        [
+          390,
+          610
+        ],
+        [
+          390,
+          705
+        ],
+        [
+          170,
+          705
+        ]
+      ],
+      "centroid_xy": [
+        280.0,
+        657.5
+      ],
+      "bounds_m": {
+        "x_min": 170,
+        "x_max": 390,
+        "y_min": 610,
+        "y_max": 705
+      }
+    },
+    {
+      "id": "Vacant_D9",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          -124,
+          610
+        ],
+        [
+          130,
+          610
+        ],
+        [
+          130,
+          705
+        ],
+        [
+          -124,
+          705
+        ]
+      ],
+      "centroid_xy": [
+        3.0,
+        657.5
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 130,
+        "y_min": 610,
+        "y_max": 705
+      }
+    },
+    {
+      "id": "Vacant_D12",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          -415,
+          610
+        ],
+        [
+          -160,
+          610
+        ],
+        [
+          -160,
+          705
+        ],
+        [
+          -415,
+          705
+        ]
+      ],
+      "centroid_xy": [
+        -287.5,
+        657.5
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -160,
+        "y_min": 610,
+        "y_max": 705
+      }
+    },
+    {
+      "id": "Vacant_C2",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          -124,
+          -650
+        ],
+        [
+          130,
+          -650
+        ],
+        [
+          130,
+          -595
+        ],
+        [
+          -124,
+          -595
+        ]
+      ],
+      "centroid_xy": [
+        3.0,
+        -622.5
+      ],
+      "bounds_m": {
+        "x_min": -124,
+        "x_max": 130,
+        "y_min": -650,
+        "y_max": -595
+      }
+    },
+    {
+      "id": "Vacant_D1_W",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          -415,
+          -650
+        ],
+        [
+          -160,
+          -650
+        ],
+        [
+          -160,
+          -595
+        ],
+        [
+          -415,
+          -595
+        ]
+      ],
+      "centroid_xy": [
+        -287.5,
+        -622.5
+      ],
+      "bounds_m": {
+        "x_min": -415,
+        "x_max": -160,
+        "y_min": -650,
+        "y_max": -595
+      }
+    },
+    {
+      "id": "Vacant_E1",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          -645,
+          -300
+        ],
+        [
+          -455,
+          -300
+        ],
+        [
+          -455,
+          -70
+        ],
+        [
+          -645,
+          -70
+        ]
+      ],
+      "centroid_xy": [
+        -550.0,
+        -185.0
+      ],
+      "bounds_m": {
+        "x_min": -645,
+        "x_max": -455,
+        "y_min": -300,
+        "y_max": -70
+      }
+    },
+    {
+      "id": "Vacant_Southpoint",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          -645,
+          20
+        ],
+        [
+          -455,
+          20
+        ],
+        [
+          -455,
+          220
+        ],
+        [
+          -645,
+          220
+        ]
+      ],
+      "centroid_xy": [
+        -550.0,
+        120.0
+      ],
+      "bounds_m": {
+        "x_min": -645,
+        "x_max": -455,
+        "y_min": 20,
+        "y_max": 220
+      }
+    }
+  ],
+  "fountains_and_curves": [
+    {
+      "id": "ZoneA_CentralFountain",
+      "kind": "fountain",
+      "center_xy": [
+        290.0,
+        -414.0
+      ],
+      "radius_m": 25.0
+    },
+    {
+      "id": "ZoneB_TimesSquareMonument",
+      "kind": "fountain",
+      "center_xy": [
+        5.0,
+        -364.0
+      ],
+      "radius_m": 20.0
+    },
+    {
+      "id": "ZoneB_GrandTowerFountain",
+      "kind": "fountain",
+      "center_xy": [
+        5.0,
+        -123.0
+      ],
+      "radius_m": 22.0
+    },
+    {
+      "id": "GT1_Helipad",
+      "kind": "helipad",
+      "center_xy": [
+        -85.0,
+        20.0
+      ],
+      "radius_m": 16.0
+    },
+    {
+      "id": "GT2_PlazaFountain",
+      "kind": "fountain",
+      "center_xy": [
+        5.0,
+        165.0
+      ],
+      "radius_m": 24.0
+    },
+    {
+      "id": "Civic_D1_Helipad",
+      "kind": "helipad",
+      "center_xy": [
+        -375.0,
+        -530.0
+      ],
+      "radius_m": 16.0
+    },
+    {
+      "id": "Civic_D2_CivicFountain",
+      "kind": "fountain",
+      "center_xy": [
+        -330.0,
+        -365.0
+      ],
+      "radius_m": 32.0
+    },
+    {
+      "id": "ZoneD_D2_SteamTank1",
+      "kind": "utility_tank",
+      "center_xy": [
+        -195.0,
+        165.0
+      ],
+      "radius_m": 14.0
+    },
+    {
+      "id": "ZoneD_D2_SteamTank2",
+      "kind": "utility_tank",
+      "center_xy": [
+        -240.0,
+        165.0
+      ],
+      "radius_m": 14.0
+    },
+    {
+      "id": "Hwy_SW_CornerArc",
+      "kind": "highway_curve",
+      "center_xy": [
+        -480.0,
+        -480.0
+      ],
+      "radius_m": 200.0
+    },
+    {
+      "id": "Hwy_SE_CornerArc",
+      "kind": "highway_curve",
+      "center_xy": [
+        -480.0,
+        380.0
+      ],
+      "radius_m": 200.0
+    }
+  ]
+}
