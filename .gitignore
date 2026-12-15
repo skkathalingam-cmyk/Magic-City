@@ -10,7 +10,13 @@ Magic_City/*.sln
 Magic_City/*.slnx
 Build/
 *.log
+*.pdb
 *.tmp
+
+# Generated files inside Plugins
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
 
 # Visual Studio / IDE files
 .vs/
