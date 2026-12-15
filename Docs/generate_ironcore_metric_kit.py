@@ -3,7 +3,7 @@ import bmesh
 import math
 import os
 
-OUTPUT_FBX = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\IronCore_Metric_Kit.fbx"
+OUTPUT_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_Metric_Kit.fbx"
 
 def clear_scene():
     bpy.ops.wm.read_factory_settings(use_empty=True)

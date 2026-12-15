@@ -4,7 +4,7 @@ import json
 import math
 
 CAD_JSON = r"c:\Games\magic-city\Docs\IronCore_CAD_Paths.json"
-OUT_FBX = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\IronCore_CleanStreets.fbx"
+OUT_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_CleanStreets.fbx"
 
 
 def clear_scene():

@@ -1,7 +1,7 @@
 import unreal
 
-FBX_PATH = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\IronCore_CleanDualJunctions.fbx"
-SIGN_FBX = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\SM_UTurn_Signboard.fbx"
+FBX_PATH = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_CleanDualJunctions.fbx"
+SIGN_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\SM_UTurn_Signboard.fbx"
 DEST_PATH = "/Game/IronCore/Meshes/Roads/CleanJunctions_v4"
 SIGN_DEST = "/Game/IronCore/Meshes/Roads/CleanJunctions_v4/Signboard"
 REF_MAT_PATH = "/Game/IronCore/Meshes/Roads/road_complete/Materials/RoadAtlas.RoadAtlas"

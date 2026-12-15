@@ -15,17 +15,17 @@ REPORT_JSON_PATH = r"c:\Games\magic-city\Docs\bridges_props_import_report.json"
 IMPORT_SPECS = [
     (
         "bridge_roads",
-        r"C:\Games\magic-city\Asset_Library\Roads & Street Props\modular-bridge\source\bridge roads.glb",
+        r"C:\Games\magic-city\Asset_Library\01_Raw\Roads\modular-bridge\source\bridge roads.glb",
         "/Game/IronCore/Meshes/Roads/Bridges",
     ),
     (
         "road_props",
-        r"C:\Games\magic-city\Asset_Library\Roads & Street Props\road_props.glb",
+        r"C:\Games\magic-city\Asset_Library\01_Raw\Roads\street_props\road_props.glb",
         "/Game/IronCore/Meshes/Roads/Props",
     ),
     (
         "traffic__delineator__post_02",
-        r"C:\Games\magic-city\Asset_Library\Roads & Street Props\traffic__delineator__post_02.glb",
+        r"C:\Games\magic-city\Asset_Library\01_Raw\Roads\street_props\traffic__delineator__post_02.glb",
         "/Game/IronCore/Meshes/Roads/Props",
     ),
 ]

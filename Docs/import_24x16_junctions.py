@@ -1,6 +1,6 @@
 import unreal
 
-FBX_PATH = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\IronCore_24x16Junctions.fbx"
+FBX_PATH = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_24x16Junctions.fbx"
 DEST_PATH = "/Game/IronCore/Meshes/Roads/CleanJunctions_v7"
 REF_MAT_PATH = "/Game/IronCore/Meshes/Roads/road_complete/Materials/RoadAtlas.RoadAtlas"
 

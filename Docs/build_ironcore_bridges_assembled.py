@@ -3,8 +3,8 @@ import bmesh
 import math
 import os
 
-MOD_ROADS_GLB = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\modular-bridge\modular_roads.glb"
-OUT_FBX = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\IronCore_BridgeAssembled.fbx"
+MOD_ROADS_GLB = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads\modular_roads\modular_roads.glb"
+OUT_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_BridgeAssembled.fbx"
 
 
 def clear_scene():

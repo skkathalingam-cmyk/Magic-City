@@ -1,9 +1,9 @@
 r"""Import Bldg_10.glb, Bldg_11.glb, and Bldg_12.glb (via Blender-processed FBX) into UE 5.8 via unreal-mcp.
 
 Source GLBs:
-  C:\Games\magic-city\Asset_Library\New_Buildings\Bldg_10.glb -> Processed_FBX\Bldg_10_Bank.fbx
-  C:\Games\magic-city\Asset_Library\New_Buildings\Bldg_11.glb -> Processed_FBX\Bldg_11_Bank.fbx (0.01x unit fix)
-  C:\Games\magic-city\Asset_Library\New_Buildings\Bldg_12.glb -> Processed_FBX\Bldg_12_Apartments.fbx
+  C:\Games\magic-city\Asset_Library\01_Raw\Buildings\Bldg_10.glb -> Processed_FBX\Bldg_10_Bank.fbx
+  C:\Games\magic-city\Asset_Library\01_Raw\Buildings\Bldg_11.glb -> Processed_FBX\Bldg_11_Bank.fbx (0.01x unit fix)
+  C:\Games\magic-city\Asset_Library\01_Raw\Buildings\Bldg_12.glb -> Processed_FBX\Bldg_12_Apartments.fbx
 
 Destination folders:
   /Game/IronCore/Meshes/Buildings/Bldg_10_Bank
@@ -21,19 +21,19 @@ REPORT_PATH = r"c:\Games\magic-city\Docs\bldg10_12_import_report.json"
 IMPORT_SPECS = [
     {
         "label": "Bldg_10_Bank",
-        "source_file": r"C:\Games\magic-city\Asset_Library\New_Buildings\Processed_FBX\Bldg_10_Bank.fbx",
+        "source_file": r"C:\Games\magic-city\Asset_Library\01_Raw\Buildings\Processed_FBX\Bldg_10_Bank.fbx",
         "folder_path": "/Game/IronCore/Meshes/Buildings/Bldg_10_Bank",
         "asset_name": "Bldg_10_Bank",
     },
     {
         "label": "Bldg_11_Bank",
-        "source_file": r"C:\Games\magic-city\Asset_Library\New_Buildings\Processed_FBX\Bldg_11_Bank.fbx",
+        "source_file": r"C:\Games\magic-city\Asset_Library\01_Raw\Buildings\Processed_FBX\Bldg_11_Bank.fbx",
         "folder_path": "/Game/IronCore/Meshes/Buildings/Bldg_11_Bank",
         "asset_name": "Bldg_11_Bank",
     },
     {
         "label": "Bldg_12_Apartments",
-        "source_file": r"C:\Games\magic-city\Asset_Library\New_Buildings\Processed_FBX\Bldg_12_Apartments.fbx",
+        "source_file": r"C:\Games\magic-city\Asset_Library\01_Raw\Buildings\Processed_FBX\Bldg_12_Apartments.fbx",
         "folder_path": "/Game/IronCore/Meshes/Buildings/Bldg_12_Apartments",
         "asset_name": "Bldg_12_Apartments",
     },

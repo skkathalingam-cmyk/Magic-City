@@ -6,10 +6,10 @@ import os
 import struct
 import zlib
 
-GLB_PATH = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\road_complete.glb"
-OUT_FBX = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\IronCore_CleanDualJunctions.fbx"
-SIGN_FBX = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\SM_UTurn_Signboard.fbx"
-SIGN_PNG = r"C:\Games\magic-city\Asset_Library\Roads & Street Props\T_UTurn_Sign.png"
+GLB_PATH = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads\road_complete\road_complete.glb"
+OUT_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_CleanDualJunctions.fbx"
+SIGN_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\SM_UTurn_Signboard.fbx"
+SIGN_PNG = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\T_UTurn_Sign.png"
 
 ASPHALT_UV_MIN = (0.06, 0.06)
 ASPHALT_UV_MAX = (0.22, 0.22)

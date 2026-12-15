@@ -15,7 +15,7 @@ import json
 import os
 import sys
 
-SRC_DIR = r"C:\Games\magic-city\Asset_Library\Roads & Street Props"
+SRC_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads"
 TRAFFIC_DIR = "/Game/IronCore/Meshes/Props/Traffic/traffic_light"
 PED_DIR = "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light"
 REPORT_PATH = r"c:\Games\magic-city\Docs\traffic_import_report.json"

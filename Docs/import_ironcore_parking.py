@@ -19,7 +19,7 @@ import json
 import os
 import sys
 
-SRC_DIR = r"C:\Games\magic-city\Asset_Library\Roads & Street Props"
+SRC_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads"
 PARKING_FOLDER = "/Game/IronCore/Meshes/Props/Parking"
 GATE_FOLDER = "/Game/IronCore/Meshes/Props/Parking/Gate"
 GATE_STATIC_FOLDER = "/Game/IronCore/Meshes/Props/Parking/Gate/Static"

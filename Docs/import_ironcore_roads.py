@@ -1,7 +1,7 @@
 import os
 import unreal
 
-SRC_DIR = r"C:\Games\magic-city\Asset_Library\Roads & Street Props"
+SRC_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads"
 DEST_PATH = "/Game/IronCore/Meshes/Roads"
 
 GLB_FILES = [

@@ -3,8 +3,8 @@ import os
 import re
 import unreal
 
-PROCESSED_FBX_DIR = r"C:\Games\magic-city\Asset_Library\New_Buildings\Processed_FBX"
-RAW_GLB_DIR = r"C:\Games\magic-city\Asset_Library\New_Buildings"
+PROCESSED_FBX_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Buildings\Processed_FBX"
+RAW_GLB_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Buildings"
 DEST_ROOT = "/Game/IronCore/Meshes/Buildings"
 MASTER_MATERIAL_PATH = "/Game/IronCore/Materials/M_Master_Building"
 MI_DEST_DIR = "/Game/IronCore/Materials/Buildings"

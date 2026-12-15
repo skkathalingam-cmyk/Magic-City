@@ -20,7 +20,7 @@
 | **Characters (Animations)** | `Asset_Library/Characters/Animations/` | 296 | ~247.59 |
 | **Vehicles** | `Asset_Library/Vehicles/` | 26 | 319.86 |
 | **Industry Prop** | `Asset_Library/Industry Prop/` | 2 | 59.00 |
-| **Roads & Street Props** | `Asset_Library/Roads & Street Props/` | 4 | 57.82 |
+| **Roads & Street Props** | `Asset_Library/01_Raw/Roads/` | 4 | 57.82 |
 | **Vegetation & Mountains** | `Asset_Library/Vegetation & Mountains/` | 3 | 189.24 |
 | **TOTAL** | — | **341** | **889.63** |
 

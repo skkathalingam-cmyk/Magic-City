@@ -1,0 +1,388 @@
+asset_id,category,folder,filename,source_url_or_author,license,dimensions_m_if_known,ue_destination_if_known,status
+AST-0001,01_Raw,01_Raw\Buildings\Zone_A_Financial,Apex Capital Tower.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0002,01_Raw,01_Raw\Buildings\Zone_A_Financial,Bull & Commerce Bronze Statue.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0003,01_Raw,01_Raw\Buildings\Zone_A_Financial,Exchange Plaza East & West.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0004,01_Raw,01_Raw\Buildings\Zone_A_Financial,Federal Reserve & Vault Building.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0005,01_Raw,01_Raw\Buildings\Zone_A_Financial,First National Bank HQ.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0006,01_Raw,01_Raw\Buildings\Zone_A_Financial,Metropolis Stock Exchange.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0007,01_Raw,01_Raw\Buildings\Zone_A_Financial,Metropolis Trust Building.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0008,01_Raw,01_Raw\Buildings\Zone_A_Financial,Northwest Multi-Level Parking Garage.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0009,01_Raw,01_Raw\Buildings\Zone_A_Financial,The Atrium Commercial Arcade.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0010,01_Raw,01_Raw\Buildings\Zone_A_Financial,Vanguard Financial Center.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0011,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0012,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,cover to stand (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0013,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,cover to stand.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0014,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,crouched sneaking left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0015,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,crouched sneaking right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0016,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,falling idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0017,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,falling to roll.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0018,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,hard landing.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0019,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,idle (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0020,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,idle (3).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0021,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,idle (4).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0022,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,idle (5).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0023,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0024,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,jumping up.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0025,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,left cover sneak.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0026,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0027,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,right cover sneak.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0028,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0029,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,run to stop.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0030,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,running.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0031,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,stand to cover (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0032,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,stand to cover.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0033,01_Raw,01_Raw\Characters\Animations\Commons\Adventures,walking.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0034,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0035,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,acknowledging.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0036,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,angry gesture.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0037,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,annoyed head shake.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0038,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,being cocky.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0039,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,dismissing gesture.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0040,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,happy hand gesture.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0041,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,hard head nod.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0042,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,head nod yes.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0043,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,lengthy head nod.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0044,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,look away gesture.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0045,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,relieved sigh.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0046,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,sarcastic head nod.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0047,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,shaking head no.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0048,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,thoughtful head shake.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0049,01_Raw,01_Raw\Characters\Animations\Commons\Gestures,weight shift.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0050,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0051,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,firing rifle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0052,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,hit reaction.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0053,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,reloading.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0054,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,rifle aiming idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0055,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,rifle jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0056,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,rifle run.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0057,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,run backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0058,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,strafe (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0059,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,strafe left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0060,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,strafe right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0061,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,strafe.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0062,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,toss grenade.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0063,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,turn left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0064,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,turning right 45 degrees.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0065,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,walking backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0066,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Basic Shooter Pack,walking.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0067,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0068,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,death from front headshot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0069,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,idle aiming.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0070,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,idle crouching.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0071,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0072,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0073,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0074,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0075,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0076,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0077,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0078,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0079,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,run right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0080,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,turn 90 left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0081,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Lite Rifle Pack,turn 90 right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0082,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0083,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0084,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol jump (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0085,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0086,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol kneel to stand.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0087,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol kneeling idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0088,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol run arc (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0089,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol run arc.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0090,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol run backward arc (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0091,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol run backward arc.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0092,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol run backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0093,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol run.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0094,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol stand to kneel.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0095,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol strafe (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0096,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol strafe.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0097,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol walk arc (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0098,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol walk arc.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0099,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol walk backward arc (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0100,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol walk backward arc.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0101,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol walk backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0102,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pistol_Handgun Locomotion Pack,pistol walk.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0103,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0104,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,crouching turn 90 left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0105,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,crouching turn 90 right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0106,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,death crouching headshot front.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0107,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,death from back headshot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0108,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,death from front headshot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0109,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,death from right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0110,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,death from the back.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0111,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,death from the front.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0112,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,idle aiming.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0113,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,idle crouching aiming.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0114,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,idle crouching.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0115,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0116,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,jump down.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0117,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,jump loop.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0118,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,jump up.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0119,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0120,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0121,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0122,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0123,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0124,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0125,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0126,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,run right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0127,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0128,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0129,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0130,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0131,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0132,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0133,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0134,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,sprint right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0135,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,turn 90 left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0136,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,turn 90 right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0137,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0138,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0139,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0140,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0141,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0142,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0143,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0144,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0145,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0146,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0147,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk crouching right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0148,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0149,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0150,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0151,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0152,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Pro Rifle Pack,walk right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0153,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0154,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,crouching turn 90 left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0155,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,crouching turn 90 right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0156,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,death crouching headshot front.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0157,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,death from back headshot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0158,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,death from front headshot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0159,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,death from right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0160,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,death from the back.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0161,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,death from the front.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0162,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,idle aiming.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0163,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,idle crouching aiming.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0164,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,idle crouching.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0165,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0166,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,jump down.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0167,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,jump loop.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0168,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,jump up.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0169,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0170,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0171,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0172,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0173,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0174,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0175,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0176,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,run right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0177,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0178,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0179,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0180,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0181,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0182,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0183,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0184,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,sprint right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0185,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,turn 90 left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0186,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,turn 90 right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0187,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0188,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0189,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0190,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching backward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0191,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching backward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0192,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0193,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0194,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0195,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0196,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0197,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk crouching right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0198,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk forward left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0199,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk forward right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0200,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0201,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0202,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Rifle 8-Way Locomotion Pack,walk right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0203,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0204,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,firing rifle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0205,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,reloading.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0206,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,rifle aiming idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0207,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,rifle run.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0208,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,strafe (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0209,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,strafe.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0210,01_Raw,01_Raw\Characters\Animations\Commons\Shooting\Slim Shooter Pack,walking.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0211,01_Raw,01_Raw\Characters\Animations\Male\Driving,Male Driving.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0212,01_Raw,01_Raw\Characters\Animations\Male\Driving,Male Hit By Car.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0213,01_Raw,01_Raw\Characters\Animations\Male\Driving,Male Honking Horn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0214,01_Raw,01_Raw\Characters\Animations\Male\Drunk,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0215,01_Raw,01_Raw\Characters\Animations\Male\Drunk,backward walking turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0216,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk idle variation (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0217,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk idle variation.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0218,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0219,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk run backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0220,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk run forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0221,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk running left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0222,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0223,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk walk backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0224,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk walk.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0225,01_Raw,01_Raw\Characters\Animations\Male\Drunk,drunk walking turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0226,01_Raw,01_Raw\Characters\Animations\Male\Drunk,run backward arc right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0227,01_Raw,01_Raw\Characters\Animations\Male\Injured,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0228,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured backwards turn left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0229,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured backwards turn right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0230,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured hurting idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0231,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0232,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured run backwards left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0233,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured run backwards right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0234,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured run backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0235,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured run jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0236,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured run left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0237,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured run right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0238,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured run.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0239,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured standing jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0240,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured stumble idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0241,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured turn left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0242,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured turn right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0243,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured walk backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0244,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured walk left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0245,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured walk right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0246,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured walk.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0247,01_Raw,01_Raw\Characters\Animations\Male\Injured,injured wave idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0248,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,Y Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0249,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0250,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0251,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,left strafe walking.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0252,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,left strafe.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0253,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,left turn 90.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0254,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,right strafe walking.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0255,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,right strafe.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0256,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,right turn 90.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0257,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,standard run.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0258,01_Raw,01_Raw\Characters\Animations\Male\Locomotions,walking.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0259,01_Raw,01_Raw\Characters\Animations\Women\Driving,Female Driving.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0260,01_Raw,01_Raw\Characters\Animations\Women\Driving,Female Hit By Car.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0261,01_Raw,01_Raw\Characters\Animations\Women\Driving,Female Honking Horn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0262,01_Raw,01_Raw\Characters\Animations\Women\Drunk,X Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0263,01_Raw,01_Raw\Characters\Animations\Women\Drunk,backward walking turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0264,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk idle variation (2).fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0265,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk idle variation.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0266,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0267,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk run backward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0268,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk run forward.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0269,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk running left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0270,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0271,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk walk backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0272,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk walk.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0273,01_Raw,01_Raw\Characters\Animations\Women\Drunk,drunk walking turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0274,01_Raw,01_Raw\Characters\Animations\Women\Drunk,run backward arc right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0275,01_Raw,01_Raw\Characters\Animations\Women\Injured,X Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0276,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured backwards turn left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0277,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured backwards turn right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0278,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured hurting idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0279,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0280,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured run backwards left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0281,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured run backwards right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0282,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured run backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0283,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured run jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0284,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured run left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0285,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured run right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0286,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured run.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0287,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured standing jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0288,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured stumble idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0289,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured turn left.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0290,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured turn right.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0291,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured walk backwards.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0292,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured walk left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0293,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured walk right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0294,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured walk.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0295,01_Raw,01_Raw\Characters\Animations\Women\Injured,injured wave idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0296,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,X Bot.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0297,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,idle.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0298,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,jump.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0299,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,left strafe walk.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0300,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,left strafe.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0301,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,left turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0302,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,right strafe walk.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0303,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,right strafe.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0304,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,right turn.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0305,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,running.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0306,01_Raw,01_Raw\Characters\Animations\Women\Locomotions,walking.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0307,01_Raw,01_Raw\Characters\Enzo,Enzo.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0308,01_Raw,01_Raw\Characters\Enzo,Enzo_Security_Gaurd.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0309,01_Raw,01_Raw\Characters\Marcus,Marcus.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0310,01_Raw,01_Raw\Characters\Maya,Maya.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0311,01_Raw,01_Raw\Characters\Val,Val.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0312,01_Raw,01_Raw\Environment\Beach_Props,arabic_palmtree.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0313,01_Raw,01_Raw\Environment\Beach_Props,beach_cabin.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0314,01_Raw,01_Raw\Environment\Beach_Props,beach_chair.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0315,01_Raw,01_Raw\Environment\Beach_Props,beach_table.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0316,01_Raw,01_Raw\Environment\Beach_Props,tropical_coconut_palm.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0317,01_Raw,01_Raw\Environment\Beach_Props\realistic-palm-tree-mandatoryuse\source\Palm HP 3,A_Palm_Trunk_1.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0318,01_Raw,01_Raw\Environment\Beach_Props\realistic-palm-tree-mandatoryuse\source\Palm HP 3,Atlas_1.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0319,01_Raw,01_Raw\Environment\Beach_Props\realistic-palm-tree-mandatoryuse\source\Palm HP 3,Atlas_2.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0320,01_Raw,01_Raw\Environment\Beach_Props\realistic-palm-tree-mandatoryuse\source\Palm HP 3,HP_Palm3_1.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0321,01_Raw,01_Raw\Environment\Beach_Props\realistic-palm-tree-mandatoryuse\textures,A_Palm_Trunk_1.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0322,01_Raw,01_Raw\Environment\Beach_Props\realistic-palm-tree-mandatoryuse\textures,Atlas_1.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0323,01_Raw,01_Raw\Environment\Beach_Props\realistic-palm-tree-mandatoryuse\textures,Atlas_2.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0324,01_Raw,01_Raw\Environment\Industry_Props,industrial_buildings_set_-_low_poly_models.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0325,01_Raw,01_Raw\Roads\modular_bridge,modular_bridge.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0326,01_Raw,01_Raw\Roads\modular_roads,modular_roads.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0327,01_Raw,01_Raw\Roads\modular_roads,modular_roads.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0328,01_Raw,01_Raw\Roads\parking,Parking Garage Entry.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0329,01_Raw,01_Raw\Roads\parking,concrete_wall_protection.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0330,01_Raw,01_Raw\Roads\parking,modern_parking_area.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0331,01_Raw,01_Raw\Roads\parking,security_room__parking.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0332,01_Raw,01_Raw\Roads\road_complete,road_complete.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0333,01_Raw,01_Raw\Roads\street_asset_pack,street_asset_pack.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0334,01_Raw,01_Raw\Roads\street_props,road_closed_sign.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0335,01_Raw,01_Raw\Roads\street_props,road_props.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0336,01_Raw,01_Raw\Roads\street_props,traffic__delineator__post_02.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0337,01_Raw,01_Raw\Roads\traffic_lights,pedestrian_traffic_light.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0338,01_Raw,01_Raw\Roads\traffic_lights,traffic_light.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0339,01_Raw,01_Raw\Vehicles\Civilian\generic_npc_car_pack,generic_npc_car_pack.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0340,01_Raw,01_Raw\Vehicles\Civilian\vintage_npc_car_pack,vintage_npc_car_pack.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0341,01_Raw,01_Raw\Vehicles\Player\Enzo,enzo_helicopter.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0342,01_Raw,01_Raw\Vehicles\Player\Enzo,enzo_security_vehicle_pack.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0343,01_Raw,01_Raw\Vehicles\Player\Enzo,enzo_vehicle.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0344,01_Raw,01_Raw\Vehicles\Player\Marcus,marcus.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0345,01_Raw,01_Raw\Vehicles\Player\Val,Val_jeep.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0346,01_Raw,01_Raw\Vehicles\Police,80_cop_cruiser.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0347,01_Raw,01_Raw\Vehicles\Police,police_dodge_charger_srt.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0348,01_Raw,01_Raw\Vehicles\Police,police_ford_f150_raptor.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0349,01_Raw,01_Raw\Vehicles\Police,police_helicopter.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0350,01_Raw,01_Raw\Vehicles\Supercars,supercar1_1975_porsche_911_930_turbo.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0351,01_Raw,01_Raw\Vehicles\Supercars,supercar2_1972_datsun_240k_gt.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0352,01_Raw,01_Raw\Vehicles\Supercars,supercar3_porsche_911_carrera_4s.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0353,01_Raw,01_Raw\Vehicles\Supercars,supercar4_2021_lamborghini_countach_lpi_800-4.glb,Project/Sketchfab/Mixamo,See LICENSES.md,,,raw
+AST-0354,02_Working,02_Working\Roads,modular_ramps.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,working
+AST-0355,03_Exports,03_Exports\Roads\IronCore,IronCore_24x16Junctions.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0356,03_Exports,03_Exports\Roads\IronCore,IronCore_BridgeAssembled.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0357,03_Exports,03_Exports\Roads\IronCore,IronCore_CleanDualJunctions.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0358,03_Exports,03_Exports\Roads\IronCore,IronCore_CleanStreets.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0359,03_Exports,03_Exports\Roads\IronCore,IronCore_Phase3_Plots.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0360,03_Exports,03_Exports\Roads\IronCore,IronCore_Phase3_Roads.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0361,03_Exports,03_Exports\Roads\IronCore,SM_UTurn_Signboard.fbx,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0362,03_Exports,03_Exports\Roads\IronCore,T_UTurn_Sign.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,export
+AST-0363,04_References,04_References\Characters\Enzo,Enzo_Security_Gaurd_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0364,04_References,04_References\Characters\Enzo,Enzo_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0365,04_References,04_References\Characters\Marcus,Marcus_Lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0366,04_References,04_References\Characters\Maya,Maya_Lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0367,04_References,04_References\Characters\Val,Val_Lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0368,04_References,04_References\Environment\Beach_Props,arabic_palmtree_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0369,04_References,04_References\Environment\Beach_Props,beach_cabin_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0370,04_References,04_References\Environment\Beach_Props,beach_chair_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0371,04_References,04_References\Environment\Beach_Props,beach_table_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0372,04_References,04_References\Environment\Beach_Props,realistic-palm-tree-lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0373,04_References,04_References\Environment\Beach_Props,tropical_coconut_palm_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0374,04_References,04_References\Environment\Industry_Props,industrial_buildings_set_-_low_poly_models_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0375,04_References,04_References\Vehicles\Civilian,generic_npc_car_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0376,04_References,04_References\Vehicles\Civilian,vintage_npc_car_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0377,04_References,04_References\Vehicles\Player\Enzo,enzo_helicopter_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0378,04_References,04_References\Vehicles\Player\Enzo,enzo_security_vehicle_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0379,04_References,04_References\Vehicles\Player\Enzo,enzo_vehicle_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0380,04_References,04_References\Vehicles\Player\Marcus,marcus.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0381,04_References,04_References\Vehicles\Player\Val,Val_jeep_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0382,04_References,04_References\Vehicles\Police,police_dodge_charger_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0383,04_References,04_References\Vehicles\Police,police_ford_f150_raptor_lookout.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0384,04_References,04_References\Vehicles\Supercars,Supercar1.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0385,04_References,04_References\Vehicles\Supercars,Supercar2.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0386,04_References,04_References\Vehicles\Supercars,Supercar3.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
+AST-0387,04_References,04_References\Vehicles\Supercars,Supercar4.png,Project/Sketchfab/Mixamo,See LICENSES.md,,,reference
