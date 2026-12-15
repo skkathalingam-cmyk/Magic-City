@@ -2,8 +2,8 @@ import unreal
 
 FBX_PATH = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_CleanDualJunctions.fbx"
 SIGN_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\SM_UTurn_Signboard.fbx"
-DEST_PATH = "/Game/IronCore/Meshes/Roads/CleanJunctions_v4"
-SIGN_DEST = "/Game/IronCore/Meshes/Roads/CleanJunctions_v4/Signboard"
+DEST_PATH = "/Game/IronCore/Meshes/Roads/CleanJunctions_v7"
+SIGN_DEST = "/Game/IronCore/Meshes/Roads/CleanJunctions_v7/Signboard"
 REF_MAT_PATH = "/Game/IronCore/Meshes/Roads/road_complete/Materials/RoadAtlas.RoadAtlas"
 
 
@@ -40,7 +40,7 @@ def setup_mesh(mesh_path, road_mat=None):
         body.set_editor_property("collision_trace_flag", unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE)
     nanite_settings = sm.get_editor_property("nanite_settings")
     if nanite_settings:
-        nanite_settings.enabled = True
+        nanite_settings.enabled = False
         sm.set_editor_property("nanite_settings", nanite_settings)
     unreal.EditorAssetLibrary.save_asset(mesh_path)
 

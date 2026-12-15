@@ -298,8 +298,8 @@ def add_bullnose_median(bm, uv_layer, axis, sign, start_edge, nose_center,
         pts = ((a[0], a[1], z_bot), (b[0], b[1], z_bot), (b[0], b[1], z_top), (a[0], a[1], z_top))
         add_quad(bm, uv_layer, pts[0], pts[1], pts[2], pts[3], SIDEWALK_UV_MIN, SIDEWALK_UV_MAX)
 
-    # 3. Rounded 3D bullnose with beveled curb lip
-    lip_r = nose_r + 0.025  # beveled curb lip at Z_bot
+    # 3. Rounded 3D bullnose (flush with tapered neck at nose_r, zero step/gap)
+    lip_r = nose_r
     top_center = bm.verts.new((0.0, nose_center, z_top) if axis == 'y' else (nose_center, 0.0, z_top))
     ring_top, ring_bot, border_in, border_out = [], [], [], []
     border_w = 0.025
@@ -462,24 +462,27 @@ def build_dual_4way(src_obj):
             for f in src_bm.faces:
                 c = f.calc_center_median()
                 wx, wy = c.x + dx, c.y + dy
+                is_asphalt = max(v.co.z for v in f.verts) <= 0.0005
                 if wx * sx >= 2.25 and wy * sy >= 2.25:
                     copy_poly_with_uv(src_bm, f, dst_bm, dst_uv, dx, dy)
                     continue
                 if wx * sx > 2.61 and abs(wy) >= 0.305 and wy * sy >= 0.305:
-                    copy_poly_with_uv(src_bm, f, dst_bm, dst_uv, dx, dy)
+                    if is_asphalt or wy * sy >= 2.25:
+                        copy_poly_with_uv(src_bm, f, dst_bm, dst_uv, dx, dy)
                     continue
                 if wy * sy > 2.61 and abs(wx) >= 0.305 and wx * sx >= 0.305:
-                    copy_poly_with_uv(src_bm, f, dst_bm, dst_uv, dx, dy)
+                    if is_asphalt or wx * sx >= 2.25:
+                        copy_poly_with_uv(src_bm, f, dst_bm, dst_uv, dx, dy)
                     continue
     src_bm.free()
 
     add_tiled_asphalt(dst_bm, dst_uv, -2.6208, 2.6208, -2.3104, 2.3104, tile_size=0.9)
     add_tiled_asphalt(dst_bm, dst_uv, -2.3104, 2.3104, 2.3104, 2.6208, tile_size=0.9)
     add_tiled_asphalt(dst_bm, dst_uv, -2.3104, 2.3104, -2.6208, -2.3104, tile_size=0.9)
-    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, 2.6208, 3.35, tile_size=0.7)
-    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, -3.35, -2.6208, tile_size=0.7)
-    add_tiled_asphalt(dst_bm, dst_uv, 2.6208, 3.35, -0.3104, 0.3104, tile_size=0.7)
-    add_tiled_asphalt(dst_bm, dst_uv, -3.35, -2.6208, -0.3104, 0.3104, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, 2.6208, 4.2702, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, -4.2702, -2.6208, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, 2.6208, 4.2702, -0.3104, 0.3104, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -4.2702, -2.6208, -0.3104, 0.3104, tile_size=0.7)
 
     # Polished tapered 3D bullnose center medians (nose_center at +/-3.35, nose_r=0.24)
     add_bullnose_median(dst_bm, dst_uv, 'y',  1,  4.2702,  3.35)
@@ -530,14 +533,16 @@ def build_dual_tjunc_single(src_obj):
         for f in src_bm.faces:
             c = f.calc_center_median()
             wx, wy = c.x + dx, c.y
+            is_asphalt = max(v.co.z for v in f.verts) <= 0.0005
             if abs(wy) > 1.315 and (wx * sx >= 0.305) and abs(wx) <= 2.315:
-                copy_poly_with_uv(src_bm, f, dst_bm, dst_uv, dx, 0.0)
+                if is_asphalt or abs(wx) >= 2.25:
+                    copy_poly_with_uv(src_bm, f, dst_bm, dst_uv, dx, 0.0)
     src_bm.free()
 
     add_tiled_asphalt(dst_bm, dst_uv, -2.3104, 2.3104, -1.32, 1.32, tile_size=0.9)
     add_tiled_asphalt(dst_bm, dst_uv, 2.3104, 2.6208, -1.00, 1.00, tile_size=0.6)
-    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, 1.3104, 2.10, tile_size=0.7)
-    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, -2.10, -1.3104, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, 1.3104, 2.9598, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, -2.9598, -1.3104, tile_size=0.7)
 
     add_sidewalk_box_planar(dst_bm, dst_uv, -2.6208, -2.3104, -2.9598, 2.9598, cap_y0=False, cap_y1=False)
     add_marking_rect(dst_bm, dst_uv, -2.29, 0.0, 0.025, 5.80, yaw_deg=0.0, is_yellow=True)
@@ -591,9 +596,9 @@ def build_dual_t_dualarm(src_obj):
     add_tiled_asphalt(dst_bm, dst_uv, -2.6208, 2.3104, -2.3104, 2.3104, tile_size=0.9)
     add_tiled_asphalt(dst_bm, dst_uv, -2.3104, 2.3104, 2.3104, 2.6208, tile_size=0.9)
     add_tiled_asphalt(dst_bm, dst_uv, -2.3104, 2.3104, -2.6208, -2.3104, tile_size=0.9)
-    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, 2.6208, 3.35, tile_size=0.7)
-    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, -3.35, -2.6208, tile_size=0.7)
-    add_tiled_asphalt(dst_bm, dst_uv, -3.35, -2.6208, -0.3104, 0.3104, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, 2.6208, 4.2702, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -0.3104, 0.3104, -4.2702, -2.6208, tile_size=0.7)
+    add_tiled_asphalt(dst_bm, dst_uv, -4.2702, -2.6208, -0.3104, 0.3104, tile_size=0.7)
 
     add_bullnose_median(dst_bm, dst_uv, 'y',  1,  4.2702,  3.35)
     add_bullnose_median(dst_bm, dst_uv, 'y', -1, -4.2702, -3.35)
