@@ -3,14 +3,14 @@
 Run via UnrealEditor-Cmd.exe:
   "C:\\Users\\Sakthi Bala S K\\Epic Games\\UE_5.8\\Engine\\Binaries\\Win64\\UnrealEditor-Cmd.exe" ^
     "C:\\Games\\magic-city\\Magic_City\\Magic_City.uproject" ^
-    -run=pythonscript -script="c:\\Games\\magic-city\\Docs\\import_ironcore_bridges_props.py"
+    -run=pythonscript -script="c:\\Games\\magic-city\\Docs\\Scripts\\Roads\\import_ironcore_bridges_props.py"
 """
 
 import json
 import os
 import unreal
 
-REPORT_JSON_PATH = r"c:\Games\magic-city\Docs\bridges_props_import_report.json"
+REPORT_JSON_PATH = r"c:\Games\magic-city\Docs\Reports\bridges_props_import_report.json"
 
 IMPORT_SPECS = [
     (

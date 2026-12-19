@@ -8,7 +8,7 @@ RAW_GLB_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Buildings"
 DEST_ROOT = "/Game/IronCore/Meshes/Buildings"
 MASTER_MATERIAL_PATH = "/Game/IronCore/Materials/M_Master_Building"
 MI_DEST_DIR = "/Game/IronCore/Materials/Buildings"
-REPORT_JSON_PATH = r"C:\Games\magic-city\Docs\new_buildings_import_report.json"
+REPORT_JSON_PATH = r"C:\Games\magic-city\Docs\Reports\new_buildings_import_report.json"
 
 # (folder_name, source_path, is_fbx, combine_meshes)
 IMPORT_SPECS = [

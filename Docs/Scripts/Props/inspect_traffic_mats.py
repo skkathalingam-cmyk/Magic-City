@@ -32,5 +32,5 @@ for p in paths:
     else:
         out[p] = {"class": cls}
 
-with open(r"c:\Games\magic-city\Docs\_mat_inspect.json", "w", encoding="utf-8") as f:
+with open(r"c:\Games\magic-city\Docs\Reports\_mat_inspect.json", "w", encoding="utf-8") as f:
     json.dump(out, f, indent=2)

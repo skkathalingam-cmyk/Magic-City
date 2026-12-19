@@ -43,7 +43,7 @@ Importing a combined pack as one static mesh breaks culling, collision, material
 ## Master Material: `M_Master_Building`
 
 - **Asset Path:** `/Game/IronCore/Materials/M_Master_Building`
-- **Generator Script:** [create_master_building_material.py](file:///c:/Games/magic-city/Docs/create_master_building_material.py)
+- **Generator Script:** [create_master_building_material.py](file:///c:/Games/magic-city/Docs/Scripts/Buildings/create_master_building_material.py)
 
 ### Exposed Parameters
 

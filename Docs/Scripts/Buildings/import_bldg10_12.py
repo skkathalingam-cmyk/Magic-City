@@ -16,7 +16,7 @@ import os
 import urllib.request
 
 MCP_URL = "http://localhost:8000/mcp"
-REPORT_PATH = r"c:\Games\magic-city\Docs\bldg10_12_import_report.json"
+REPORT_PATH = r"c:\Games\magic-city\Docs\Reports\bldg10_12_import_report.json"
 
 IMPORT_SPECS = [
     {

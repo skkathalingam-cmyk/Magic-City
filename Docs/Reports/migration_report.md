@@ -10,7 +10,7 @@
 - **Skipped (Already Exists):** 0
 - **Failed:** 0
 - **Total Size Verified:** 932,836,362 bytes (~889.63 MB) — 100% byte-for-byte count/size match.
-- **Full File Manifest:** See [asset_inventory.csv](file:///c:/Games/magic-city/Docs/asset_inventory.csv).
+- **Full File Manifest:** See [asset_inventory.csv](file:///c:/Games/magic-city/Docs/Reports/asset_inventory.csv).
 
 ## 2. Category Breakdown
 

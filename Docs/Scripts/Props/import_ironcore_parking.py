@@ -7,12 +7,12 @@ Two-stage script:
     Command:
       "C:\Users\Sakthi Bala S K\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" ^
         "C:\Games\magic-city\Magic_City\Magic_City.uproject" ^
-        -run=pythonscript -script="c:\Games\magic-city\Docs\import_ironcore_parking.py"
+        -run=pythonscript -script="c:\Games\magic-city\Docs\Scripts\Props\import_ironcore_parking.py"
 
   Stage 2 (Standard Python via unreal-mcp at http://localhost:8000/mcp):
     Enables Nanite and generates convex collisions on the StaticMeshes, verifies
     SkeletalMesh + AnimSequences + bounds (size_cm, min_z, max_z, pivot), saves all
-    imported assets, and writes c:\Games\magic-city\Docs\parking_import_report.json.
+    imported assets, and writes c:\Games\magic-city\Docs\Reports\parking_import_report.json.
 """
 
 import json
@@ -23,7 +23,7 @@ SRC_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads"
 PARKING_FOLDER = "/Game/IronCore/Meshes/Props/Parking"
 GATE_FOLDER = "/Game/IronCore/Meshes/Props/Parking/Gate"
 GATE_STATIC_FOLDER = "/Game/IronCore/Meshes/Props/Parking/Gate/Static"
-REPORT_PATH = r"c:\Games\magic-city\Docs\parking_import_report.json"
+REPORT_PATH = r"c:\Games\magic-city\Docs\Reports\parking_import_report.json"
 MCP_URL = "http://localhost:8000/mcp"
 
 GLB_SPECS = [

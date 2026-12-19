@@ -4,7 +4,7 @@ import json
 import math
 import os
 
-CAD_JSON = r"c:\Games\magic-city\Docs\IronCore_CAD_Paths.json"
+CAD_JSON = r"c:\Games\magic-city\Docs\Data\IronCore_CAD_Paths.json"
 OUT_ROADS_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_Phase3_Roads.fbx"
 OUT_PLOTS_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Roads\IronCore\IronCore_Phase3_Plots.fbx"
 

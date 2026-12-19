@@ -2,7 +2,7 @@ import json
 import math
 import os
 
-OUT_DOCS = r"c:\Games\magic-city\Docs\IronCore_CAD_Paths.json"
+OUT_DOCS = r"c:\Games\magic-city\Docs\Data\IronCore_CAD_Paths.json"
 OUT_UE = r"c:\Games\magic-city\Magic_City\Content\IronCore\Docs\IronCore_CAD_Paths.json"
 
 

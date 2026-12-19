@@ -3,12 +3,12 @@ r"""Import IronCore traffic light & pedestrian traffic light GLB assets.
 Stage 1 (UE Python via UnrealEditor-Cmd.exe):
   "C:\Users\Sakthi Bala S K\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" ^
     "C:\Games\magic-city\Magic_City\Magic_City.uproject" ^
-    -run=pythonscript -script="c:\Games\magic-city\Docs\import_ironcore_traffic.py"
+    -run=pythonscript -script="c:\Games\magic-city\Docs\Scripts\Props\import_ironcore_traffic.py"
 
 Stage 2 (Standard Python via unreal-mcp at http://localhost:8000/mcp):
   Enables Nanite, generates convex collisions, inspects/configures Emissive glow
   materials, verifies bounds & front_axis, saves assets, and writes
-  c:\Games\magic-city\Docs\traffic_import_report.json.
+  c:\Games\magic-city\Docs\Reports\traffic_import_report.json.
 """
 
 import json
@@ -18,7 +18,7 @@ import sys
 SRC_DIR = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads"
 TRAFFIC_DIR = "/Game/IronCore/Meshes/Props/Traffic/traffic_light"
 PED_DIR = "/Game/IronCore/Meshes/Props/Traffic/pedestrian_traffic_light"
-REPORT_PATH = r"c:\Games\magic-city\Docs\traffic_import_report.json"
+REPORT_PATH = r"c:\Games\magic-city\Docs\Reports\traffic_import_report.json"
 MCP_URL = "http://localhost:8000/mcp"
 
 GLB_SPECS = [
