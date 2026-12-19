@@ -13,25 +13,27 @@
     "plot_slab_top": 50.0,
     "elevated_highway_deck": 700.0
   },
-  "total_plots": 48,
+  "total_plots": 45,
   "plots": [
     {
-      "id": "ZoneA_BankersRow_Block",
+      "id": "ZoneA_MainPlaza_Base",
       "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_BankersRow_Block",
-      "world_cm": {
-        "x": 29500.0,
-        "y": -54300.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 295.0,
-        "y": -543.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
+      "type": "plaza_podium",
+      "mesh": "SM_ZoneA_MainPlaza_Base",
+      "podium_height_m": 3.7,
+      "bounds_m": {
+        "x_min": 166,
+        "x_max": 424,
+        "y_min": -498,
+        "y_max": -330
+      }
+    },
+    {
+      "id": "ZoneA_BankersRow_Base",
+      "zone": "A",
+      "type": "podium",
+      "mesh": "SM_ZoneA_Podium_Block_C",
+      "podium_height_m": 3.5,
       "bounds_m": {
         "x_min": 166,
         "x_max": 424,
@@ -40,94 +42,11 @@
       }
     },
     {
-      "id": "ZoneA_CentralPlaza",
+      "id": "ZoneA_ExchangePlazaEast_Base",
       "zone": "A",
-      "type": "plaza",
-      "actor_name": "Plot3D_ZoneA_CentralPlaza",
-      "world_cm": {
-        "x": 29000.0,
-        "y": -41400.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 290.0,
-        "y": -414.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 235,
-        "x_max": 345,
-        "y_min": -498,
-        "y_max": -330
-      }
-    },
-    {
-      "id": "ZoneA_StockExchange_U",
-      "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_StockExchange_U",
-      "world_cm": {
-        "x": 38325.0,
-        "y": -40075.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 383.25,
-        "y": -400.75,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 352,
-        "x_max": 424,
-        "y_min": -498,
-        "y_max": -330
-      }
-    },
-    {
-      "id": "ZoneA_ExchangePlazaWest",
-      "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_ExchangePlazaWest",
-      "world_cm": {
-        "x": 19860.0,
-        "y": -40720.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 198.6,
-        "y": -407.2,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 166,
-        "x_max": 228,
-        "y_min": -498,
-        "y_max": -330
-      }
-    },
-    {
-      "id": "ZoneA_ExchangePlazaEast",
-      "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_ExchangePlazaEast",
-      "world_cm": {
-        "x": 20440.0,
-        "y": -24000.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 204.4,
-        "y": -240.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
+      "type": "podium",
+      "mesh": "SM_ZoneA_Podium_Block_A",
+      "podium_height_m": 3.5,
       "bounds_m": {
         "x_min": 166,
         "x_max": 240,
@@ -136,46 +55,11 @@
       }
     },
     {
-      "id": "ZoneA_ApexCapital_Octagon",
+      "id": "ZoneA_AtriumArcade_Base",
       "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_ApexCapital_Octagon",
-      "world_cm": {
-        "x": 36900.0,
-        "y": -24500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 369.0,
-        "y": -245.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 312,
-        "x_max": 424,
-        "y_min": -298,
-        "y_max": -192
-      }
-    },
-    {
-      "id": "ZoneA_AtriumArcade_Crescent",
-      "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_AtriumArcade_Crescent",
-      "world_cm": {
-        "x": 27250.0,
-        "y": -24500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 272.5,
-        "y": -245.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
+      "type": "podium",
+      "mesh": "SM_ZoneA_Podium_Block_A",
+      "podium_height_m": 3.5,
       "bounds_m": {
         "x_min": 255,
         "x_max": 290,
@@ -184,22 +68,24 @@
       }
     },
     {
-      "id": "ZoneA_VanguardFinancial",
+      "id": "ZoneA_ApexCapital_Base",
       "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_VanguardFinancial",
-      "world_cm": {
-        "x": 22800.0,
-        "y": -15000.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 228.0,
-        "y": -150.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
+      "type": "courtyard",
+      "mesh": "SM_ZoneA_Courtyard_U",
+      "podium_height_m": 3.5,
+      "bounds_m": {
+        "x_min": 312,
+        "x_max": 424,
+        "y_min": -298,
+        "y_max": -192
+      }
+    },
+    {
+      "id": "ZoneA_VanguardFinancial_Base",
+      "zone": "A",
+      "type": "courtyard",
+      "mesh": "SM_ZoneA_Courtyard_Square",
+      "podium_height_m": 3.5,
       "bounds_m": {
         "x_min": 166,
         "x_max": 290,
@@ -208,22 +94,11 @@
       }
     },
     {
-      "id": "ZoneA_NW_ParkingGarage",
+      "id": "ZoneA_NW_ParkingGarage_Base",
       "zone": "A",
       "type": "parking",
-      "actor_name": "Plot3D_ZoneA_NW_ParkingGarage",
-      "world_cm": {
-        "x": 36300.0,
-        "y": -15000.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 363.0,
-        "y": -150.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
+      "mesh": "SM_ZoneA_ParkingRamp_Block",
+      "podium_height_m": 2.9,
       "bounds_m": {
         "x_min": 302,
         "x_max": 424,
@@ -232,73 +107,27 @@
       }
     },
     {
-      "id": "ZoneA_FederalReserve_Vault",
+      "id": "ZoneA_Metropolis_FirstNat_Pair",
       "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_FederalReserve_Vault",
-      "world_cm": {
-        "x": 36300.0,
-        "y": -8600.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 363.0,
-        "y": -86.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
+      "type": "podium_pair",
+      "mesh": "SM_ZoneA_Podium_Pair",
+      "podium_height_m": 3.5,
       "bounds_m": {
-        "x_min": 302,
-        "x_max": 424,
-        "y_min": -108,
-        "y_max": -64
-      }
-    },
-    {
-      "id": "ZoneA_FirstNationalBankHQ",
-      "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_FirstNationalBankHQ",
-      "world_cm": {
-        "x": 25750.0,
-        "y": -8600.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 257.5,
-        "y": -86.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 225,
+        "x_min": 166,
         "x_max": 290,
         "y_min": -108,
         "y_max": -64
       }
     },
     {
-      "id": "ZoneA_MetropolisTrust",
+      "id": "ZoneA_FederalReserve_Base",
       "zone": "A",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneA_MetropolisTrust",
-      "world_cm": {
-        "x": 19200.0,
-        "y": -8600.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 192.0,
-        "y": -86.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
+      "type": "podium",
+      "mesh": "SM_ZoneA_Podium_Block_B",
+      "podium_height_m": 3.9,
       "bounds_m": {
-        "x_min": 166,
-        "x_max": 218,
+        "x_min": 302,
+        "x_max": 424,
         "y_min": -108,
         "y_max": -64
       }
