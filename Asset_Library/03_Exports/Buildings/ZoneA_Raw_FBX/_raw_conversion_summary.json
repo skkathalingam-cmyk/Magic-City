@@ -1,0 +1,226 @@
+[
+  {
+    "name": "ApexCapitalTower",
+    "glb": "Apex Capital Tower.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ApexCapitalTower\\ApexCapitalTower.fbx",
+    "fbx_size_mb": 6.07,
+    "mesh_objects": 1,
+    "triangles": 30180,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ApexCapitalTower\\textures\\Image_0.jpg"
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ApexCapitalTower\\textures\\Image_1.png"
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ApexCapitalTower\\textures\\Image_2.png"
+      }
+    ]
+  },
+  {
+    "name": "ExchangePlazaEW",
+    "glb": "Exchange Plaza East & West.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ExchangePlazaEW\\ExchangePlazaEW.fbx",
+    "fbx_size_mb": 12.05,
+    "mesh_objects": 1,
+    "triangles": 133294,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ExchangePlazaEW\\textures\\Image_0.jpg"
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ExchangePlazaEW\\textures\\Image_1.png"
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\ExchangePlazaEW\\textures\\Image_2.png"
+      }
+    ]
+  },
+  {
+    "name": "FederalReserveVault",
+    "glb": "Federal Reserve & Vault Building.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FederalReserveVault\\FederalReserveVault.fbx",
+    "fbx_size_mb": 25.44,
+    "mesh_objects": 1,
+    "triangles": 497084,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FederalReserveVault\\textures\\Image_0.jpg"
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FederalReserveVault\\textures\\Image_1.png"
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FederalReserveVault\\textures\\Image_2.png"
+      }
+    ]
+  },
+  {
+    "name": "FirstNationalBankHQ",
+    "glb": "First National Bank HQ.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FirstNationalBankHQ\\FirstNationalBankHQ.fbx",
+    "fbx_size_mb": 8.47,
+    "mesh_objects": 1,
+    "triangles": 251670,
+    "textures": [
+      {
+        "name": "fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_basecolor.jpg",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FirstNationalBankHQ\\textures\\fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_basecolor.jpg"
+      },
+      {
+        "name": "fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_normal.png",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FirstNationalBankHQ\\textures\\fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_normal.png"
+      },
+      {
+        "name": "fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_rm.jpg",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\FirstNationalBankHQ\\textures\\fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_rm.jpg"
+      }
+    ]
+  },
+  {
+    "name": "MetropolisStockExchange",
+    "glb": "Metropolis Stock Exchange.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisStockExchange\\MetropolisStockExchange.fbx",
+    "fbx_size_mb": 8.73,
+    "mesh_objects": 1,
+    "triangles": 252816,
+    "textures": [
+      {
+        "name": "Metropolis_Stock_Exchange_basecolor.jpg",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisStockExchange\\textures\\Metropolis_Stock_Exchange_basecolor.jpg"
+      },
+      {
+        "name": "Metropolis_Stock_Exchange_normal.png",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisStockExchange\\textures\\Metropolis_Stock_Exchange_normal.png"
+      },
+      {
+        "name": "Metropolis_Stock_Exchange_rm.jpg",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisStockExchange\\textures\\Metropolis_Stock_Exchange_rm.jpg"
+      }
+    ]
+  },
+  {
+    "name": "MetropolisTrustBuilding",
+    "glb": "Metropolis Trust Building.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisTrustBuilding\\MetropolisTrustBuilding.fbx",
+    "fbx_size_mb": 14.93,
+    "mesh_objects": 1,
+    "triangles": 217238,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisTrustBuilding\\textures\\Image_0.jpg"
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisTrustBuilding\\textures\\Image_1.png"
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\MetropolisTrustBuilding\\textures\\Image_2.png"
+      }
+    ]
+  },
+  {
+    "name": "AtriumCommercialArcade",
+    "glb": "The Atrium Commercial Arcade.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\AtriumCommercialArcade\\AtriumCommercialArcade.fbx",
+    "fbx_size_mb": 17.61,
+    "mesh_objects": 1,
+    "triangles": 316510,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\AtriumCommercialArcade\\textures\\Image_0.jpg"
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\AtriumCommercialArcade\\textures\\Image_1.png"
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\AtriumCommercialArcade\\textures\\Image_2.png"
+      }
+    ]
+  },
+  {
+    "name": "VanguardFinancialCenter",
+    "glb": "Vanguard Financial Center.glb",
+    "fbx_path": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\VanguardFinancialCenter\\VanguardFinancialCenter.fbx",
+    "fbx_size_mb": 18.62,
+    "mesh_objects": 1,
+    "triangles": 351284,
+    "textures": [
+      {
+        "name": "modern_skyscraper_3d_model_basecolor.jpg",
+        "width": 4096,
+        "height": 4096,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\VanguardFinancialCenter\\textures\\modern_skyscraper_3d_model_basecolor.jpg"
+      },
+      {
+        "name": "modern_skyscraper_3d_model_normal.png",
+        "width": 4096,
+        "height": 4096,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\VanguardFinancialCenter\\textures\\modern_skyscraper_3d_model_normal.png"
+      },
+      {
+        "name": "modern_skyscraper_3d_model_rm.jpg",
+        "width": 4096,
+        "height": 4096,
+        "filepath": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA_Raw_FBX\\VanguardFinancialCenter\\textures\\modern_skyscraper_3d_model_rm.jpg"
+      }
+    ]
+  }
+]

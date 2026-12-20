@@ -1008,124 +1008,124 @@
               ],
     "zonea_buildings":  [
                             {
-                                "podium_z_cm":  45,
+                                "base_z_cm":  6,
                                 "location_cm":  [
-                                                    36383,
-                                                    -24483,
-                                                    44.5
+                                                    38300,
+                                                    -42400,
+                                                    6
                                                 ],
-                                "actor":  "ZoneA_Bldg_ApexCapitalTower",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/ApexCapitalTower/SM_ApexCapitalTower",
+                                "actor":  "ZoneA_Raw_StockExchange_North",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/MetropolisStockExchange/SM_MetropolisStockExchange_Raw",
+                                "scale":  48,
+                                "yaw_deg":  90
+                            },
+                            {
+                                "base_z_cm":  6,
+                                "location_cm":  [
+                                                    21000,
+                                                    -54300,
+                                                    6
+                                                ],
+                                "actor":  "ZoneA_Raw_StockExchange_SW",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/MetropolisStockExchange/SM_MetropolisStockExchange_Raw",
+                                "scale":  42,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "base_z_cm":  6,
+                                "location_cm":  [
+                                                    37500,
+                                                    -35600,
+                                                    4577.33
+                                                ],
+                                "actor":  "ZoneA_Raw_ExchangePlaza_East",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/ExchangePlazaEW/SM_ExchangePlazaEW_Raw",
+                                "scale":  48,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "base_z_cm":  6,
+                                "location_cm":  [
+                                                    21500,
+                                                    -35600,
+                                                    4577.33
+                                                ],
+                                "actor":  "ZoneA_Raw_ExchangePlaza_West",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/ExchangePlazaEW/SM_ExchangePlazaEW_Raw",
+                                "scale":  48,
+                                "yaw_deg":  -90
+                            },
+                            {
+                                "base_z_cm":  6,
+                                "location_cm":  [
+                                                    37500,
+                                                    -24483,
+                                                    8097.91
+                                                ],
+                                "actor":  "ZoneA_Raw_ApexCapital",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/ApexCapitalTower/SM_ApexCapitalTower_Raw",
                                 "scale":  85,
                                 "yaw_deg":  0
                             },
                             {
-                                "podium_z_cm":  45,
+                                "base_z_cm":  6,
                                 "location_cm":  [
-                                                    20218,
+                                                    29500,
                                                     -24483,
-                                                    44.5
+                                                    1174.19
                                                 ],
-                                "actor":  "ZoneA_Bldg_ExchangePlazaEW",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/ExchangePlazaEW/SM_ExchangePlazaEW",
-                                "scale":  60,
-                                "yaw_deg":  0
-                            },
-                            {
-                                "podium_z_cm":  45,
-                                "location_cm":  [
-                                                    26850,
-                                                    -24483,
-                                                    44.5
-                                                ],
-                                "actor":  "ZoneA_Bldg_AtriumArcade",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/AtriumCommercialArcade/SM_AtriumCommercialArcade",
+                                "actor":  "ZoneA_Raw_AtriumArcade",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/AtriumCommercialArcade/SM_AtriumCommercialArcade_Raw",
                                 "scale":  32,
                                 "yaw_deg":  0
                             },
                             {
-                                "podium_z_cm":  40,
+                                "base_z_cm":  6,
                                 "location_cm":  [
-                                                    22818,
-                                                    -15000,
-                                                    39.5
+                                                    21500,
+                                                    -24483,
+                                                    6
                                                 ],
-                                "actor":  "ZoneA_Bldg_VanguardFinancial",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/VanguardFinancialCenter/SM_VanguardFinancialCenter",
+                                "actor":  "ZoneA_Raw_VanguardFinancial",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/VanguardFinancialCenter/SM_VanguardFinancialCenter_Raw",
                                 "scale":  110,
                                 "yaw_deg":  0
                             },
                             {
-                                "podium_z_cm":  45,
+                                "base_z_cm":  6,
                                 "location_cm":  [
-                                                    36383,
-                                                    -8768,
-                                                    44.5
+                                                    22818,
+                                                    -15000,
+                                                    1549.55
                                                 ],
-                                "actor":  "ZoneA_Bldg_FederalReserve",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/FederalReserveVault/SM_FederalReserveVault",
-                                "scale":  24,
+                                "actor":  "ZoneA_Raw_FederalReserve",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/FederalReserveVault/SM_FederalReserveVault_Raw",
+                                "scale":  28,
                                 "yaw_deg":  0
                             },
                             {
-                                "podium_z_cm":  45,
+                                "base_z_cm":  6,
                                 "location_cm":  [
-                                                    19800,
+                                                    36383,
                                                     -8768,
-                                                    44.5
+                                                    2670.28
                                                 ],
-                                "actor":  "ZoneA_Bldg_FirstNationalBank",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/FirstNationalBankHQ/SM_FirstNationalBankHQ",
-                                "scale":  40,
-                                "yaw_deg":  180
-                            },
-                            {
-                                "podium_z_cm":  45,
-                                "location_cm":  [
-                                                    25800,
-                                                    -8768,
-                                                    44.5
-                                                ],
-                                "actor":  "ZoneA_Bldg_MetropolisTrust",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/MetropolisTrustBuilding/SM_MetropolisTrustBuilding",
+                                "actor":  "ZoneA_Raw_MetropolisTrust",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/MetropolisTrustBuilding/SM_MetropolisTrustBuilding_Raw",
                                 "scale":  28,
                                 "yaw_deg":  180
                             },
                             {
-                                "podium_z_cm":  45,
+                                "base_z_cm":  6,
                                 "location_cm":  [
-                                                    38300,
-                                                    -41450,
-                                                    44.5
+                                                    22818,
+                                                    -8768,
+                                                    6
                                                 ],
-                                "actor":  "ZoneA_Bldg_StockExchange",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/MetropolisStockExchange/SM_MetropolisStockExchange",
-                                "scale":  52,
-                                "yaw_deg":  -90
-                            },
-                            {
-                                "podium_z_cm":  45,
-                                "location_cm":  [
-                                                    29500,
-                                                    -54300,
-                                                    44.5
-                                                ],
-                                "actor":  "ZoneA_Bldg_NW_ParkingGarage",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/NorthwestParkingGarage/SM_NorthwestParkingGarage",
-                                "scale":  32,
-                                "yaw_deg":  0
-                            },
-                            {
-                                "podium_z_cm":  112,
-                                "location_cm":  [
-                                                    29500,
-                                                    -41450,
-                                                    111.8
-                                                ],
-                                "actor":  "ZoneA_Bldg_BullStatue",
-                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/BullCommerceStatue/SM_BullCommerceStatue",
-                                "scale":  6,
-                                "yaw_deg":  -90
+                                "actor":  "ZoneA_Raw_FirstNationalBank",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/FirstNationalBankHQ/SM_FirstNationalBankHQ_Raw",
+                                "scale":  42,
+                                "yaw_deg":  180
                             }
                         ]
 }

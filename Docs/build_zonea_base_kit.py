@@ -293,34 +293,7 @@ def build_main_plaza(mats):
     add_stone_planter_arc(bm, 0.0, 0.0, Z_PLAZA, 19.2, 24.2, 174.0, 260.0, 0.34, 0.45, segs=14)
     add_stone_planter_arc(bm, 0.0, 0.0, Z_PLAZA, 19.2, 24.2, 280.0, 344.0, 0.34, 0.45, segs=12)
 
-    # 5 Architectural Podium Footprints (zero overlap, clean plinth + body + cap):
-    # 1) North centerpiece podium with entrance steps + cheek walls
-    add_rect_podium(bm, 88.0, 0.0, 48.0, 92.0, Z_PLAZA)
-    add_steps_with_cheeks(bm, 62.0, 0.0, Z_PLAZA, 36.0, 4.0, 0.39, axis='x', sign=-1, steps=4)
-    # 2) Upper-left podium
-    add_rect_podium(bm, 30.0, -60.0, 58.0, 36.0, Z_PLAZA)
-    # 3) Upper-right podium
-    add_rect_podium(bm, 30.0,  60.0, 58.0, 36.0, Z_PLAZA)
-    # 4) Lower-left L-shaped podium (SINGLE non-overlapping extruded polygon!)
-    l_left = [
-        (-111.0, -78.0),
-        (-33.0,  -78.0),
-        (-33.0,  -44.0),
-        (-61.0,  -44.0),
-        (-61.0,  -22.0),
-        (-111.0, -22.0),
-    ]
-    add_podium_poly(bm, l_left, Z_PLAZA)
-    # 5) Lower-right L-shaped podium (SINGLE non-overlapping extruded polygon!)
-    l_right = [
-        (-111.0, 22.0),
-        (-61.0,  22.0),
-        (-61.0,  44.0),
-        (-33.0,  44.0),
-        (-33.0,  78.0),
-        (-111.0, 78.0),
-    ]
-    add_podium_poly(bm, l_right, Z_PLAZA)
+    # Raised podiums removed: MainPlaza stays flat at Z_PLAZA (Z=6.0 cm in UE) with central fountain + subway kiosks.
 
     # 2 Clean Glass/Metal Subway Entrance Kiosks
     for sy in (-68.0, 68.0):
