@@ -1,0 +1,992 @@
+[
+  {
+    "file": "Apex Capital Tower.glb",
+    "size_mb": 7.45,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 20252,
+    "total_tris": 30180,
+    "integrity": {
+      "degen_faces": 0,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 9990
+    },
+    "bounds_total": {
+      "min": [
+        -0.371,
+        -0.324,
+        -0.952
+      ],
+      "max": [
+        0.367,
+        0.328,
+        0.947
+      ],
+      "size_xyz_m": [
+        0.737,
+        0.652,
+        1.899
+      ],
+      "footprint_m2": 0.5
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      0.737,
+      0.652,
+      1.899
+    ],
+    "body_min_z_m": -0.952,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "Material_0"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "Mesh_0",
+        "verts": 20252,
+        "tris": 30180,
+        "size_xyz": [
+          0.737,
+          0.652,
+          1.899
+        ],
+        "min_xyz": [
+          -0.371,
+          -0.324,
+          -0.952
+        ],
+        "max_xyz": [
+          0.367,
+          0.328,
+          0.947
+        ],
+        "is_base_candidate": false,
+        "degen": 0,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 9990
+      }
+    ]
+  },
+  {
+    "file": "Bull & Commerce Bronze Statue.glb",
+    "size_mb": 20.8,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 263768,
+    "total_tris": 501072,
+    "integrity": {
+      "degen_faces": 526,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 26092
+    },
+    "bounds_total": {
+      "min": [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      "max": [
+        0.5,
+        0.5,
+        0.562
+      ],
+      "size_xyz_m": [
+        1.0,
+        1.0,
+        0.562
+      ],
+      "footprint_m2": 1.0
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      1.0,
+      1.0,
+      0.562
+    ],
+    "body_min_z_m": 0.0,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "tripo_material_8ea3f992-1df3-4632-a630-416c6cb93b2c"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 192.0,
+    "textures": [
+      {
+        "name": "Bull_&_Commerce_Bronze_Statue_basecolor.jpg",
+        "width": 4096,
+        "height": 4096,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 64.0
+      },
+      {
+        "name": "Bull_&_Commerce_Bronze_Statue_normal.png",
+        "width": 4096,
+        "height": 4096,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 64.0
+      },
+      {
+        "name": "Bull_&_Commerce_Bronze_Statue_rm.jpg",
+        "width": 4096,
+        "height": 4096,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 64.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_8ea3f992-1df3-4632-a630-416c6cb93b2c",
+        "verts": 263768,
+        "tris": 501072,
+        "size_xyz": [
+          1.0,
+          1.0,
+          0.562
+        ],
+        "min_xyz": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max_xyz": [
+          0.5,
+          0.5,
+          0.562
+        ],
+        "is_base_candidate": false,
+        "degen": 526,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 26092
+      }
+    ]
+  },
+  {
+    "file": "Exchange Plaza East & West.glb",
+    "size_mb": 13.44,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 89432,
+    "total_tris": 133294,
+    "integrity": {
+      "degen_faces": 3,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 43874
+    },
+    "bounds_total": {
+      "min": [
+        -0.586,
+        -0.582,
+        -0.952
+      ],
+      "max": [
+        0.582,
+        0.585,
+        0.948
+      ],
+      "size_xyz_m": [
+        1.168,
+        1.167,
+        1.901
+      ],
+      "footprint_m2": 1.4
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      1.168,
+      1.167,
+      1.901
+    ],
+    "body_min_z_m": -0.952,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "Material_0"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "Mesh_0",
+        "verts": 89432,
+        "tris": 133294,
+        "size_xyz": [
+          1.168,
+          1.167,
+          1.901
+        ],
+        "min_xyz": [
+          -0.586,
+          -0.582,
+          -0.952
+        ],
+        "max_xyz": [
+          0.582,
+          0.585,
+          0.948
+        ],
+        "is_base_candidate": false,
+        "degen": 3,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 43874
+      }
+    ]
+  },
+  {
+    "file": "Federal Reserve & Vault Building.glb",
+    "size_mb": 23.7,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 326645,
+    "total_tris": 497084,
+    "integrity": {
+      "degen_faces": 1,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 150810
+    },
+    "bounds_total": {
+      "min": [
+        -0.952,
+        -0.948,
+        -0.551
+      ],
+      "max": [
+        0.948,
+        0.952,
+        0.547
+      ],
+      "size_xyz_m": [
+        1.9,
+        1.9,
+        1.098
+      ],
+      "footprint_m2": 3.6
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      1.9,
+      1.9,
+      1.098
+    ],
+    "body_min_z_m": -0.551,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "Material_0"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "Mesh_0",
+        "verts": 326645,
+        "tris": 497084,
+        "size_xyz": [
+          1.9,
+          1.9,
+          1.098
+        ],
+        "min_xyz": [
+          -0.952,
+          -0.948,
+          -0.551
+        ],
+        "max_xyz": [
+          0.948,
+          0.952,
+          0.547
+        ],
+        "is_base_candidate": false,
+        "degen": 1,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 150810
+      }
+    ]
+  },
+  {
+    "file": "First National Bank HQ.glb",
+    "size_mb": 9.85,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 136521,
+    "total_tris": 251670,
+    "integrity": {
+      "degen_faces": 74,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 20930
+    },
+    "bounds_total": {
+      "min": [
+        -0.5,
+        -0.493,
+        0.0
+      ],
+      "max": [
+        0.5,
+        0.493,
+        0.976
+      ],
+      "size_xyz_m": [
+        1.0,
+        0.985,
+        0.976
+      ],
+      "footprint_m2": 1.0
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      1.0,
+      0.985,
+      0.976
+    ],
+    "body_min_z_m": 0.0,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "tripo_material_da421179-40d8-4eb5-9f6d-73e10e920973"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_basecolor.jpg",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_normal.png",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "fdce32d5-5e34-4bde-a66e-b8ae79bde6a6_rm.jpg",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_da421179-40d8-4eb5-9f6d-73e10e920973",
+        "verts": 136521,
+        "tris": 251670,
+        "size_xyz": [
+          1.0,
+          0.985,
+          0.976
+        ],
+        "min_xyz": [
+          -0.5,
+          -0.493,
+          0.0
+        ],
+        "max_xyz": [
+          0.5,
+          0.493,
+          0.976
+        ],
+        "is_base_candidate": false,
+        "degen": 74,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 20930
+      }
+    ]
+  },
+  {
+    "file": "Metropolis Stock Exchange.glb",
+    "size_mb": 10.1,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 149015,
+    "total_tris": 252816,
+    "integrity": {
+      "degen_faces": 46,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 43224
+    },
+    "bounds_total": {
+      "min": [
+        -0.421,
+        -0.5,
+        0.0
+      ],
+      "max": [
+        0.421,
+        0.5,
+        0.569
+      ],
+      "size_xyz_m": [
+        0.842,
+        1.0,
+        0.569
+      ],
+      "footprint_m2": 0.8
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      0.842,
+      1.0,
+      0.569
+    ],
+    "body_min_z_m": 0.0,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "tripo_material_807bb506-9d44-4237-8ec7-c216d16158e2"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "Metropolis_Stock_Exchange_basecolor.jpg",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Metropolis_Stock_Exchange_normal.png",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Metropolis_Stock_Exchange_rm.jpg",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_807bb506-9d44-4237-8ec7-c216d16158e2",
+        "verts": 149015,
+        "tris": 252816,
+        "size_xyz": [
+          0.842,
+          1.0,
+          0.569
+        ],
+        "min_xyz": [
+          -0.421,
+          -0.5,
+          0.0
+        ],
+        "max_xyz": [
+          0.421,
+          0.5,
+          0.569
+        ],
+        "is_base_candidate": false,
+        "degen": 46,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 43224
+      }
+    ]
+  },
+  {
+    "file": "Metropolis Trust Building.glb",
+    "size_mb": 15.31,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 136930,
+    "total_tris": 217238,
+    "integrity": {
+      "degen_faces": 1,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 55092
+    },
+    "bounds_total": {
+      "min": [
+        -0.838,
+        -0.722,
+        -0.952
+      ],
+      "max": [
+        0.834,
+        0.725,
+        0.948
+      ],
+      "size_xyz_m": [
+        1.673,
+        1.446,
+        1.899
+      ],
+      "footprint_m2": 2.4
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      1.673,
+      1.446,
+      1.899
+    ],
+    "body_min_z_m": -0.952,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "Material_0"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "Mesh_0",
+        "verts": 136930,
+        "tris": 217238,
+        "size_xyz": [
+          1.673,
+          1.446,
+          1.899
+        ],
+        "min_xyz": [
+          -0.838,
+          -0.722,
+          -0.952
+        ],
+        "max_xyz": [
+          0.834,
+          0.725,
+          0.948
+        ],
+        "is_base_candidate": false,
+        "degen": 1,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 55092
+      }
+    ]
+  },
+  {
+    "file": "Northwest Multi-Level Parking Garage.glb",
+    "size_mb": 17.98,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 245419,
+    "total_tris": 362332,
+    "integrity": {
+      "degen_faces": 8,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 124714
+    },
+    "bounds_total": {
+      "min": [
+        -0.951,
+        -0.658,
+        -0.35
+      ],
+      "max": [
+        0.948,
+        0.661,
+        0.35
+      ],
+      "size_xyz_m": [
+        1.899,
+        1.318,
+        0.7
+      ],
+      "footprint_m2": 2.5
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      1.899,
+      1.318,
+      0.7
+    ],
+    "body_min_z_m": -0.35,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "Material_0"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "Mesh_0",
+        "verts": 245419,
+        "tris": 362332,
+        "size_xyz": [
+          1.899,
+          1.318,
+          0.7
+        ],
+        "min_xyz": [
+          -0.951,
+          -0.658,
+          -0.35
+        ],
+        "max_xyz": [
+          0.948,
+          0.661,
+          0.35
+        ],
+        "is_base_candidate": false,
+        "degen": 8,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 124714
+      }
+    ]
+  },
+  {
+    "file": "The Atrium Commercial Arcade.glb",
+    "size_mb": 17.29,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 197786,
+    "total_tris": 316510,
+    "integrity": {
+      "degen_faces": 7,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 77320
+    },
+    "bounds_total": {
+      "min": [
+        -0.949,
+        -0.948,
+        -0.365
+      ],
+      "max": [
+        0.945,
+        0.951,
+        0.359
+      ],
+      "size_xyz_m": [
+        1.894,
+        1.899,
+        0.724
+      ],
+      "footprint_m2": 3.6
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      1.894,
+      1.899,
+      0.724
+    ],
+    "body_min_z_m": -0.365,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "Material_0"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 48.0,
+    "textures": [
+      {
+        "name": "Image_0",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_1",
+        "width": 2048,
+        "height": 2048,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 16.0
+      },
+      {
+        "name": "Image_2",
+        "width": 2048,
+        "height": 2048,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 16.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "Mesh_0",
+        "verts": 197786,
+        "tris": 316510,
+        "size_xyz": [
+          1.894,
+          1.899,
+          0.724
+        ],
+        "min_xyz": [
+          -0.949,
+          -0.948,
+          -0.365
+        ],
+        "max_xyz": [
+          0.945,
+          0.951,
+          0.359
+        ],
+        "is_base_candidate": false,
+        "degen": 7,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 77320
+      }
+    ]
+  },
+  {
+    "file": "Vanguard Financial Center.glb",
+    "size_mb": 24.36,
+    "total_objects": 1,
+    "mesh_count": 1,
+    "armatures": [],
+    "animations": [],
+    "total_verts": 188494,
+    "total_tris": 351284,
+    "integrity": {
+      "degen_faces": 339,
+      "loose_verts": 0,
+      "loose_edges": 0,
+      "non_manifold_edges": 25122
+    },
+    "bounds_total": {
+      "min": [
+        -0.343,
+        -0.214,
+        0.0
+      ],
+      "max": [
+        0.343,
+        0.214,
+        1.0
+      ],
+      "size_xyz_m": [
+        0.686,
+        0.427,
+        1.0
+      ],
+      "footprint_m2": 0.3
+    },
+    "base_candidates": [],
+    "base_size_xyz_m": null,
+    "base_top_z_m": null,
+    "body_size_xyz_m": [
+      0.686,
+      0.427,
+      1.0
+    ],
+    "body_min_z_m": 0.0,
+    "material_count": 1,
+    "alpha_or_glass_materials": [
+      "tripo_material_1f300764-ae6a-4c02-8d41-8baa57281837"
+    ],
+    "texture_count": 3,
+    "estimated_vram_uncompressed_mb": 192.0,
+    "textures": [
+      {
+        "name": "modern_skyscraper_3d_model_basecolor.jpg",
+        "width": 4096,
+        "height": 4096,
+        "channel": "Base Color",
+        "mb_rgba_uncomp": 64.0
+      },
+      {
+        "name": "modern_skyscraper_3d_model_normal.png",
+        "width": 4096,
+        "height": 4096,
+        "channel": "Normal",
+        "mb_rgba_uncomp": 64.0
+      },
+      {
+        "name": "modern_skyscraper_3d_model_rm.jpg",
+        "width": 4096,
+        "height": 4096,
+        "channel": "ORM/MetalRough",
+        "mb_rgba_uncomp": 64.0
+      }
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_1f300764-ae6a-4c02-8d41-8baa57281837",
+        "verts": 188494,
+        "tris": 351284,
+        "size_xyz": [
+          0.686,
+          0.427,
+          1.0
+        ],
+        "min_xyz": [
+          -0.343,
+          -0.214,
+          0.0
+        ],
+        "max_xyz": [
+          0.343,
+          0.214,
+          1.0
+        ],
+        "is_base_candidate": false,
+        "degen": 339,
+        "loose_v": 0,
+        "loose_e": 0,
+        "non_manifold": 25122
+      }
+    ]
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_ApexCapitalTower",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_ApexCapitalTower.fbx",
+        "size_m": [
+          62.67,
+          55.41,
+          161.45
+        ],
+        "tris": 30180
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_BullStatue",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_BullStatue.fbx",
+        "size_m": [
+          6.0,
+          6.0,
+          3.37
+        ],
+        "tris": 40085
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_ExchangePlazaPair",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_ExchangePlazaPair.fbx",
+        "size_m": [
+          70.07,
+          70.04,
+          114.03
+        ],
+        "tris": 133294
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_FederalReserve",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_FederalReserve.fbx",
+        "size_m": [
+          45.6,
+          45.59,
+          26.36
+        ],
+        "tris": 497084
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_FirstNationalBank",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_FirstNationalBank.fbx",
+        "size_m": [
+          40.0,
+          39.41,
+          39.02
+        ],
+        "tris": 251670
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_StockExchange",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_StockExchange.fbx",
+        "size_m": [
+          43.77,
+          52.0,
+          29.57
+        ],
+        "tris": 252816
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_MetropolisTrust",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_MetropolisTrust.fbx",
+        "size_m": [
+          46.84,
+          40.49,
+          53.18
+        ],
+        "tris": 217238
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_NWParkingGarage",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_NWParkingGarage.fbx",
+        "size_m": [
+          60.77,
+          42.19,
+          22.39
+        ],
+        "tris": 362332
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_AtriumArcade",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_AtriumArcade.fbx",
+        "size_m": [
+          39.78,
+          39.88,
+          15.21
+        ],
+        "tris": 316510
+      }
+    ]
+  },
+  {
+    "split_succeeded": false,
+    "exports": [
+      {
+        "name": "SM_ZoneA_VanguardFinancial",
+        "fbx": "C:\\Games\\magic-city\\Asset_Library\\03_Exports\\Buildings\\ZoneA\\SM_ZoneA_VanguardFinancial.fbx",
+        "size_m": [
+          75.48,
+          46.99,
+          110.0
+        ],
+        "tris": 351284
+      }
+    ]
+  }
+]
