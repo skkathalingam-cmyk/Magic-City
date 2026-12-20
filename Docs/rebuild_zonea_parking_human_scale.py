@@ -6,15 +6,10 @@ import os
 SRC_GLB = r"C:\Games\magic-city\Asset_Library\01_Raw\Roads\parking\new_parking_lot.glb"
 OUT_FBX = r"C:\Games\magic-city\Asset_Library\03_Exports\Buildings\ZoneA\SM_ZoneA_NewParkingLot_HS.fbx"
 
-# Exact horizontal scale to fill the 127.65m x 62.0m Zone A parking parcel
 SX = 3.548
 SY = 3.548
-Z_ASPHALT = -0.0422  # Base_base_m_0 native Z
+Z_ASPHALT = -0.0422
 
-# Entrance opening half-width (total 12.0m unobstructed gap centered at Y=0 on +X gate edge)
-OPEN_Y_HALF = 6.0
-
-# Objects to DELETE completely (boom gate posts + arms)
 DELETE_NAMES = {
     "gate1_static_gate_m_0",
     "gate1_movable_gate_m_0",
@@ -22,15 +17,13 @@ DELETE_NAMES = {
     "gate2_movable_gate_m_0",
 }
 
-# Perimeter / ground layers stretched in XY to fill parcel, capped to human-scale Z
 GROUND_ONLY = {"Base_base_m_0", "Base_marks_m_0"}
 WALL_FENCE_Z = {
-    "Base_fencebase_mat_0":  1.20,  # ~0.83m tall concrete barrier wall
-    "Base_fenceframe_mat_0": 0.96,  # ~2.29m tall fence frame
-    "Base_fencemesh_mat_0":  0.96,  # ~2.20m tall chain-link mesh
+    "Base_fencebase_mat_0":  1.20,
+    "Base_fenceframe_mat_0": 0.96,
+    "Base_fencemesh_mat_0":  0.96,
     "Base_fencerings_mat_0": 0.96,
 }
-# Lamp posts: scale XY positions out to perimeter, keep Z height human-scale (~6.8m)
 LAMP_NAMES = {
     "Base_lampframe_m_0",
     "Base_lampgrill_m_0",
@@ -38,12 +31,11 @@ LAMP_NAMES = {
     "Base_fix_m_0",
     "Base_Lights_m_0",
 }
-# Guard booth + sign + chair: keep 1:1 REAL-WORLD HUMAN SCALE (~2.6m tall booth, ~4.3m sign),
-# anchor to the +X south-corner entrance next to the opening (NOT blocking the opening!)
+
 BOOTH_ANCHOR_X = 17.10
 BOOTH_ANCHOR_Y = -6.93
-BOOTH_TARGET_X = 17.10 * SX - 0.5   # ~60.17m (just inside +X edge)
-BOOTH_TARGET_Y = -10.5              # cleanly south of the Y=[-6..+6] opening!
+BOOTH_TARGET_X = 60.5
+BOOTH_TARGET_Y = -9.5
 
 
 def world_bbox(objs):
@@ -60,22 +52,20 @@ def world_bbox(objs):
     return mins, maxs
 
 
-def cut_opening_on_mesh(obj, x_min=55.0, y_half=OPEN_Y_HALF):
-    """Remove any wall/fence polygon crossing the unobstructed entrance opening on the +X side."""
-    bm = bmesh.new()
-    bm.from_mesh(obj.data)
-    bm.faces.ensure_lookup_table()
-    to_del = []
-    for f in bm.faces:
-        c = f.calc_center_median()
-        if c.x >= x_min and abs(c.y) < y_half:
-            to_del.append(f)
-    if to_del:
-        bmesh.ops.delete(bm, geom=to_del, context='FACES')
-    bm.to_mesh(obj.data)
+def add_box(bm, cx, cy, z0, sx, sy, sz):
+    m = mathutils.Matrix.Translation((cx, cy, z0 + sz * 0.5)) @ mathutils.Matrix.Diagonal((sx, sy, sz, 1.0))
+    bmesh.ops.create_cube(bm, size=1.0, matrix=m)
+
+
+def make_obj(name, bm, mat):
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
     bm.free()
-    obj.data.update()
-    return len(to_del)
+    if mat:
+        me.materials.append(mat)
+    o = bpy.data.objects.new(name, me)
+    bpy.context.collection.objects.link(o)
+    return o
 
 
 def main():
@@ -89,7 +79,6 @@ def main():
     bpy.ops.object.parent_clear(type='CLEAR_KEEP_TRANSFORM')
     bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
 
-    # Shift everything so asphalt surface sits at Z=0
     for o in meshes:
         o.location.z -= Z_ASPHALT
     bpy.ops.object.select_all(action='DESELECT')
@@ -98,16 +87,26 @@ def main():
     bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
 
     kept = []
+    frame_mat = None
+    wall_mat = None
+    mesh_mat = None
+    sign_obj = None
+
     for o in list(bpy.data.objects):
         if o.type != 'MESH':
             bpy.data.objects.remove(o, do_unlink=True)
             continue
         if o.name in DELETE_NAMES:
-            print(f"DELETED BOOM GATE: {o.name}")
             bpy.data.objects.remove(o, do_unlink=True)
             continue
 
-        # Scale vertices cleanly by category
+        if o.name == "Base_fenceframe_mat_0" and o.data.materials:
+            frame_mat = o.data.materials[0]
+        elif o.name == "Base_fencebase_mat_0" and o.data.materials:
+            wall_mat = o.data.materials[0]
+        elif o.name == "Base_fencemesh_mat_0" and o.data.materials:
+            mesh_mat = o.data.materials[0]
+
         if o.name in GROUND_ONLY:
             for v in o.data.vertices:
                 v.co.x *= SX
@@ -120,28 +119,61 @@ def main():
                 v.co.y *= SY
                 v.co.z = max(v.co.z * zs, -0.05)
             o.data.update()
-            removed = cut_opening_on_mesh(o, x_min=55.0, y_half=OPEN_Y_HALF)
-            if removed:
-                print(f"OPENED ENTRANCE on {o.name}: removed {removed} polys")
         elif o.name in LAMP_NAMES:
-            # Move lamp XY positions to scaled perimeter while keeping Z human-scale (~6.8m)
             for v in o.data.vertices:
                 v.co.x *= SX
                 v.co.y *= SY
-                v.co.z = v.co.z * 1.0
             o.data.update()
         else:
-            # Guard booth, chair, P 24h sign: keep 1:1 REAL-WORLD HUMAN SCALE!
-            # Translate cleanly to south side of entrance opening (outside the 12m gap)
             dx = BOOTH_TARGET_X - BOOTH_ANCHOR_X
             dy = BOOTH_TARGET_Y - BOOTH_ANCHOR_Y
             for v in o.data.vertices:
                 v.co.x += dx
                 v.co.y += dy
             o.data.update()
+            if o.name == "Base_atlas_mat_0":
+                sign_obj = o
         kept.append(o)
 
-    # Join into one clean multi-material mesh with bottom-center asphalt pivot
+    # 1. Add grounded steel pole right beneath the P 24h PARKING sign (eliminates floating sign!)
+    if sign_obj is not None:
+        mn_s, mx_s = world_bbox([sign_obj])
+        sx_c = (mn_s[0] + mx_s[0]) * 0.5
+        sy_c = (mn_s[1] + mx_s[1]) * 0.5
+        bm_pole = bmesh.new()
+        add_box(bm_pole, sx_c, sy_c, 0.0, 0.12, 0.12, mx_s[2] + 0.08)
+        kept.append(make_obj("FrontSignPole", bm_pole, frame_mat))
+
+    # 2. Build clean front (+X edge) compound fence panels, posts, top rail & concrete barrier ends
+    #    framing an unobstructed 12.0m wide entrance opening (Y = -6.0 .. +6.0)
+    x_front = 63.3
+    bm_wall = bmesh.new()
+    bm_frame = bmesh.new()
+    bm_fmesh = bmesh.new()
+    for y0, y1 in [(-30.3, -6.0), (6.0, 30.3)]:
+        span = y1 - y0
+        yc = (y0 + y1) * 0.5
+        # Solid concrete base barrier (0.82m tall)
+        add_box(bm_wall, x_front, yc, 0.0, 0.42, span, 0.82)
+        # Top rail & bottom rail for chain-link fence (0.82m .. 2.24m)
+        add_box(bm_frame, x_front, yc, 2.18, 0.09, span, 0.09)
+        add_box(bm_frame, x_front, yc, 0.86, 0.08, span, 0.08)
+        # Chain-link fence infill panel
+        add_box(bm_fmesh, x_front, yc, 0.88, 0.03, span - 0.16, 1.32)
+        # Vertical steel posts every ~4m + heavy end post at entrance edge
+        n_posts = max(2, int(round(span / 4.0)))
+        for i in range(n_posts + 1):
+            py = y0 + span * i / n_posts
+            is_end = (abs(py - (-6.0)) < 0.1 or abs(py - 6.0) < 0.1)
+            pw = 0.22 if is_end else 0.10
+            ph = 2.38 if is_end else 2.28
+            add_box(bm_frame, x_front, py, 0.0, pw, pw, ph)
+
+    kept.append(make_obj("FrontCompoundWall", bm_wall, wall_mat))
+    kept.append(make_obj("FrontCompoundFrame", bm_frame, frame_mat))
+    kept.append(make_obj("FrontCompoundMesh", bm_fmesh, mesh_mat))
+
+    # Join all into one clean multi-material static mesh
     bpy.ops.object.select_all(action='DESELECT')
     for o in kept:
         o.select_set(True)
@@ -152,7 +184,7 @@ def main():
     joined.data.name = "SM_ZoneA_NewParkingLot_HS"
 
     mn, mx = world_bbox([joined])
-    print(f"FINAL HUMAN-SCALE PARKING LOT: size={[round(mx[i]-mn[i],3) for i in range(3)]}, min={[round(v,3) for v in mn]}, max={[round(v,3) for v in mx]}, mats={len(joined.data.materials)}")
+    print(f"REBUILT WITH FRONT FENCE & SIGN POLE: size={[round(mx[i]-mn[i],3) for i in range(3)]}, mats={len(joined.data.materials)}")
 
     bpy.ops.object.select_all(action='DESELECT')
     joined.select_set(True)
