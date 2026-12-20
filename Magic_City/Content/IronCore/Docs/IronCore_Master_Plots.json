@@ -20,12 +20,13 @@
       "zone": "A",
       "type": "plaza_podium",
       "mesh": "SM_ZoneA_MainPlaza_Base",
-      "podium_height_m": 3.7,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 166,
-        "x_max": 424,
-        "y_min": -498,
-        "y_max": -330
+        "x_min": 162.35,
+        "x_max": 427.65,
+        "y_min": -501.65,
+        "y_max": -327.35
       }
     },
     {
@@ -33,12 +34,13 @@
       "zone": "A",
       "type": "podium",
       "mesh": "SM_ZoneA_Podium_Block_C",
-      "podium_height_m": 3.5,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 166,
-        "x_max": 424,
-        "y_min": -566,
-        "y_max": -520
+        "x_min": 162.35,
+        "x_max": 427.65,
+        "y_min": -567.65,
+        "y_max": -518.35
       }
     },
     {
@@ -46,12 +48,13 @@
       "zone": "A",
       "type": "podium",
       "mesh": "SM_ZoneA_Podium_Block_A",
-      "podium_height_m": 3.5,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 166,
-        "x_max": 240,
-        "y_min": -298,
-        "y_max": -192
+        "x_min": 162.35,
+        "x_max": 242.0,
+        "y_min": -302.65,
+        "y_max": -187.0
       }
     },
     {
@@ -59,12 +62,13 @@
       "zone": "A",
       "type": "podium",
       "mesh": "SM_ZoneA_Podium_Block_A",
-      "podium_height_m": 3.5,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 255,
-        "x_max": 290,
-        "y_min": -298,
-        "y_max": -192
+        "x_min": 247.0,
+        "x_max": 290.0,
+        "y_min": -302.65,
+        "y_max": -187.0
       }
     },
     {
@@ -72,12 +76,13 @@
       "zone": "A",
       "type": "courtyard",
       "mesh": "SM_ZoneA_Courtyard_U",
-      "podium_height_m": 3.5,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 312,
-        "x_max": 424,
-        "y_min": -298,
-        "y_max": -192
+        "x_min": 300.0,
+        "x_max": 427.65,
+        "y_min": -302.65,
+        "y_max": -187.0
       }
     },
     {
@@ -85,12 +90,13 @@
       "zone": "A",
       "type": "courtyard",
       "mesh": "SM_ZoneA_Courtyard_Square",
-      "podium_height_m": 3.5,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 166,
-        "x_max": 290,
-        "y_min": -178,
-        "y_max": -122
+        "x_min": 162.35,
+        "x_max": 294.0,
+        "y_min": -181.0,
+        "y_max": -119.0
       }
     },
     {
@@ -98,12 +104,13 @@
       "zone": "A",
       "type": "parking",
       "mesh": "SM_ZoneA_ParkingRamp_Block",
-      "podium_height_m": 2.9,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 302,
-        "x_max": 424,
-        "y_min": -178,
-        "y_max": -122
+        "x_min": 300.0,
+        "x_max": 427.65,
+        "y_min": -181.0,
+        "y_max": -119.0
       }
     },
     {
@@ -111,12 +118,13 @@
       "zone": "A",
       "type": "podium_pair",
       "mesh": "SM_ZoneA_Podium_Pair",
-      "podium_height_m": 3.5,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 166,
-        "x_max": 290,
-        "y_min": -108,
-        "y_max": -64
+        "x_min": 162.35,
+        "x_max": 294.0,
+        "y_min": -113.0,
+        "y_max": -62.35
       }
     },
     {
@@ -124,12 +132,13 @@
       "zone": "A",
       "type": "podium",
       "mesh": "SM_ZoneA_Podium_Block_B",
-      "podium_height_m": 3.9,
+      "plaza_top_m": 0.16,
+      "podium_height_m": 0.24,
       "bounds_m": {
-        "x_min": 302,
-        "x_max": 424,
-        "y_min": -108,
-        "y_max": -64
+        "x_min": 300.0,
+        "x_max": 427.65,
+        "y_min": -113.0,
+        "y_max": -62.35
       }
     },
     {
