@@ -901,71 +901,6 @@
       ],
       "is_external_approach": false,
       "is_elevated_overpass": false
-    },
-    {
-      "id": "Rail_West_Bridge_Approach",
-      "name": "West Railway Bridge Approach",
-      "class": "rail",
-      "width_m": 12.17,
-      "track_count": 2,
-      "track_spacing_m": 4.0,
-      "points_xy": [
-        [
-          -55.0,
-          -950.0
-        ],
-        [
-          -55.0,
-          -765.0
-        ]
-      ],
-      "start_xy": [
-        -55.0,
-        -950.0
-      ],
-      "end_xy": [
-        -55.0,
-        -765.0
-      ],
-      "is_external_approach": true,
-      "is_elevated_overpass": false
-    },
-    {
-      "id": "Rail_West_Bay_Corridor",
-      "name": "West Rail Bay Corridor",
-      "class": "rail",
-      "width_m": 9.54,
-      "track_count": 2,
-      "track_spacing_m": 4.0,
-      "curve_radius_m": 60.0,
-      "points_xy": [
-        [
-          -55.0,
-          -765.0
-        ],
-        [
-          220.0,
-          -765.0
-        ],
-        [
-          360.0,
-          -765.0
-        ]
-      ],
-      "start_xy": [
-        -55.0,
-        -765.0
-      ],
-      "end_xy": [
-        360.0,
-        -765.0
-      ],
-      "terminus_x_range_m": [
-        220.0,
-        360.0
-      ],
-      "is_external_approach": false,
-      "is_elevated_overpass": false
     }
   ],
   "plots": [
@@ -2606,33 +2541,33 @@
       "type": "transit",
       "vertices_xy": [
         [
-          220.0,
-          -805.0
+          162.35,
+          -655.65
         ],
         [
-          380.0,
-          -805.0
+          427.65,
+          -655.65
         ],
         [
-          380.0,
-          -725.0
+          427.65,
+          -592.35
         ],
         [
-          220.0,
-          -725.0
+          162.35,
+          -592.35
         ]
       ],
       "centroid_xy": [
-        300.0,
-        -765.0
+        295.0,
+        -624.0
       ],
       "bounds_m": {
-        "x_min": 220.0,
-        "x_max": 380.0,
-        "y_min": -805.0,
-        "y_max": -725.0
+        "x_min": 162.35,
+        "x_max": 427.65,
+        "y_min": -655.65,
+        "y_max": -592.35
       },
-      "z_base_cm": 6.0,
+      "z_base_cm": -24.0,
       "z_top_cm": 6.0,
       "size_m": "160x80"
     },
