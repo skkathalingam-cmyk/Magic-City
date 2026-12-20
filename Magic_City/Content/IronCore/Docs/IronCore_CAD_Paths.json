@@ -903,107 +903,68 @@
       "is_elevated_overpass": false
     },
     {
-      "id": "Rail_Track_0",
-      "name": "Bay Rail Tunnel Track 1",
+      "id": "Rail_West_Bridge_Approach",
+      "name": "West Railway Bridge Approach",
       "class": "rail",
-      "width_m": 6.0,
+      "width_m": 12.17,
+      "track_count": 2,
+      "track_spacing_m": 4.0,
       "points_xy": [
         [
-          260.0,
-          180.0
+          -55.0,
+          -950.0
         ],
         [
-          260.0,
-          750.0
+          -55.0,
+          -765.0
         ]
       ],
       "start_xy": [
-        260.0,
-        180.0
+        -55.0,
+        -950.0
       ],
       "end_xy": [
-        260.0,
-        750.0
+        -55.0,
+        -765.0
       ],
       "is_external_approach": true,
       "is_elevated_overpass": false
     },
     {
-      "id": "Rail_Track_1",
-      "name": "Bay Rail Tunnel Track 2",
+      "id": "Rail_West_Bay_Corridor",
+      "name": "West Rail Bay Corridor",
       "class": "rail",
-      "width_m": 6.0,
+      "width_m": 9.54,
+      "track_count": 2,
+      "track_spacing_m": 4.0,
+      "curve_radius_m": 60.0,
       "points_xy": [
         [
-          280.0,
-          180.0
+          -55.0,
+          -765.0
         ],
         [
-          280.0,
-          750.0
+          220.0,
+          -765.0
+        ],
+        [
+          360.0,
+          -765.0
         ]
       ],
       "start_xy": [
-        280.0,
-        180.0
+        -55.0,
+        -765.0
       ],
       "end_xy": [
-        280.0,
-        750.0
+        360.0,
+        -765.0
       ],
-      "is_external_approach": true,
-      "is_elevated_overpass": false
-    },
-    {
-      "id": "Rail_Track_2",
-      "name": "Bay Rail Tunnel Track 3",
-      "class": "rail",
-      "width_m": 6.0,
-      "points_xy": [
-        [
-          300.0,
-          180.0
-        ],
-        [
-          300.0,
-          750.0
-        ]
+      "terminus_x_range_m": [
+        220.0,
+        360.0
       ],
-      "start_xy": [
-        300.0,
-        180.0
-      ],
-      "end_xy": [
-        300.0,
-        750.0
-      ],
-      "is_external_approach": true,
-      "is_elevated_overpass": false
-    },
-    {
-      "id": "Rail_Track_3",
-      "name": "Bay Rail Tunnel Track 4",
-      "class": "rail",
-      "width_m": 6.0,
-      "points_xy": [
-        [
-          320.0,
-          180.0
-        ],
-        [
-          320.0,
-          750.0
-        ]
-      ],
-      "start_xy": [
-        320.0,
-        180.0
-      ],
-      "end_xy": [
-        320.0,
-        750.0
-      ],
-      "is_external_approach": true,
+      "is_external_approach": false,
       "is_elevated_overpass": false
     }
   ],
@@ -2211,39 +2172,6 @@
       }
     },
     {
-      "id": "ZoneC_GrandCentral_100x80",
-      "zone": "C",
-      "type": "transit",
-      "vertices_xy": [
-        [
-          210,
-          20
-        ],
-        [
-          370,
-          20
-        ],
-        [
-          370,
-          200
-        ],
-        [
-          210,
-          200
-        ]
-      ],
-      "centroid_xy": [
-        290.0,
-        110.0
-      ],
-      "bounds_m": {
-        "x_min": 210,
-        "x_max": 370,
-        "y_min": 20,
-        "y_max": 200
-      }
-    },
-    {
       "id": "Parking_ModernLot_50x50",
       "zone": "Parking",
       "type": "parking",
@@ -2671,6 +2599,247 @@
         "y_min": 20,
         "y_max": 220
       }
+    },
+    {
+      "id": "ZoneC_GrandCentral",
+      "zone": "C",
+      "type": "transit",
+      "vertices_xy": [
+        [
+          220.0,
+          -805.0
+        ],
+        [
+          380.0,
+          -805.0
+        ],
+        [
+          380.0,
+          -725.0
+        ],
+        [
+          220.0,
+          -725.0
+        ]
+      ],
+      "centroid_xy": [
+        300.0,
+        -765.0
+      ],
+      "bounds_m": {
+        "x_min": 220.0,
+        "x_max": 380.0,
+        "y_min": -805.0,
+        "y_max": -725.0
+      },
+      "z_base_cm": 6.0,
+      "z_top_cm": 6.0,
+      "size_m": "160x80"
+    },
+    {
+      "id": "Plot_NE_C01",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          300.0,
+          -32.0
+        ],
+        [
+          405.0,
+          -32.0
+        ],
+        [
+          405.0,
+          217.0
+        ],
+        [
+          300.0,
+          217.0
+        ]
+      ],
+      "centroid_xy": [
+        352.5,
+        92.5
+      ],
+      "bounds_m": {
+        "x_min": 300.0,
+        "x_max": 405.0,
+        "y_min": -32.0,
+        "y_max": 217.0
+      },
+      "z_top_cm": 35.0
+    },
+    {
+      "id": "Plot_NE_C02",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          300.0,
+          253.0
+        ],
+        [
+          405.0,
+          253.0
+        ],
+        [
+          405.0,
+          502.0
+        ],
+        [
+          300.0,
+          502.0
+        ]
+      ],
+      "centroid_xy": [
+        352.5,
+        377.5
+      ],
+      "bounds_m": {
+        "x_min": 300.0,
+        "x_max": 405.0,
+        "y_min": 253.0,
+        "y_max": 502.0
+      },
+      "z_top_cm": 35.0
+    },
+    {
+      "id": "Plot_NE_C03",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          170.0,
+          -32.0
+        ],
+        [
+          275.0,
+          -32.0
+        ],
+        [
+          275.0,
+          217.0
+        ],
+        [
+          170.0,
+          217.0
+        ]
+      ],
+      "centroid_xy": [
+        222.5,
+        92.5
+      ],
+      "bounds_m": {
+        "x_min": 170.0,
+        "x_max": 275.0,
+        "y_min": -32.0,
+        "y_max": 217.0
+      },
+      "z_top_cm": 35.0
+    },
+    {
+      "id": "Plot_NE_C04",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          170.0,
+          253.0
+        ],
+        [
+          275.0,
+          253.0
+        ],
+        [
+          275.0,
+          502.0
+        ],
+        [
+          170.0,
+          502.0
+        ]
+      ],
+      "centroid_xy": [
+        222.5,
+        377.5
+      ],
+      "bounds_m": {
+        "x_min": 170.0,
+        "x_max": 275.0,
+        "y_min": 253.0,
+        "y_max": 502.0
+      },
+      "z_top_cm": 35.0,
+      "lot": "LOT C-04"
+    },
+    {
+      "id": "Plot_NE_C8",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          300.0,
+          760.0
+        ],
+        [
+          405.0,
+          760.0
+        ],
+        [
+          405.0,
+          920.0
+        ],
+        [
+          300.0,
+          920.0
+        ]
+      ],
+      "centroid_xy": [
+        352.5,
+        840.0
+      ],
+      "bounds_m": {
+        "x_min": 300.0,
+        "x_max": 405.0,
+        "y_min": 760.0,
+        "y_max": 920.0
+      },
+      "z_top_cm": 35.0
+    },
+    {
+      "id": "Plot_NE_D0",
+      "zone": "Vacant",
+      "type": "vacant",
+      "vertices_xy": [
+        [
+          170.0,
+          760.0
+        ],
+        [
+          275.0,
+          760.0
+        ],
+        [
+          275.0,
+          920.0
+        ],
+        [
+          170.0,
+          920.0
+        ]
+      ],
+      "centroid_xy": [
+        222.5,
+        840.0
+      ],
+      "bounds_m": {
+        "x_min": 170.0,
+        "x_max": 275.0,
+        "y_min": 760.0,
+        "y_max": 920.0
+      },
+      "z_top_cm": 35.0
     }
   ],
   "fountains_and_curves": [
