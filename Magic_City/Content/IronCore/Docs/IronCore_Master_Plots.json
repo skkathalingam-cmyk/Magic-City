@@ -1,1009 +1,1131 @@
 {
-  "project": "Magic City - The Iron Core (Phase 3)",
-  "coordinate_system": {
-    "unit": "1 m = 100 cm",
-    "north": "+X (Up)",
-    "east": "+Y (Right)",
-    "grid": "1600m x 1500m (X in [-800, 800], Y in [-750, 750])"
-  },
-  "elevations_cm": {
-    "road_asphalt_top": 15.0,
-    "sidewalk_top": 20.0,
-    "plot_slab_base": 20.0,
-    "plot_slab_top": 50.0,
-    "elevated_highway_deck": 700.0
-  },
-  "total_plots": 45,
-  "plots": [
-    {
-      "id": "ZoneA_MainPlaza_Base",
-      "zone": "A",
-      "type": "plaza_podium",
-      "mesh": "SM_ZoneA_MainPlaza_Base",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 162.35,
-        "x_max": 427.65,
-        "y_min": -501.65,
-        "y_max": -327.35
-      }
-    },
-    {
-      "id": "ZoneA_BankersRow_Base",
-      "zone": "A",
-      "type": "podium",
-      "mesh": "SM_ZoneA_Podium_Block_C",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 162.35,
-        "x_max": 427.65,
-        "y_min": -567.65,
-        "y_max": -518.35
-      }
-    },
-    {
-      "id": "ZoneA_ExchangePlazaEast_Base",
-      "zone": "A",
-      "type": "podium",
-      "mesh": "SM_ZoneA_Podium_Block_A",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 162.35,
-        "x_max": 242.0,
-        "y_min": -302.65,
-        "y_max": -187.0
-      }
-    },
-    {
-      "id": "ZoneA_AtriumArcade_Base",
-      "zone": "A",
-      "type": "podium",
-      "mesh": "SM_ZoneA_Podium_Block_A",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 247.0,
-        "x_max": 290.0,
-        "y_min": -302.65,
-        "y_max": -187.0
-      }
-    },
-    {
-      "id": "ZoneA_ApexCapital_Base",
-      "zone": "A",
-      "type": "courtyard",
-      "mesh": "SM_ZoneA_Courtyard_U",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 300.0,
-        "x_max": 427.65,
-        "y_min": -302.65,
-        "y_max": -187.0
-      }
-    },
-    {
-      "id": "ZoneA_VanguardFinancial_Base",
-      "zone": "A",
-      "type": "courtyard",
-      "mesh": "SM_ZoneA_Courtyard_Square",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 162.35,
-        "x_max": 294.0,
-        "y_min": -181.0,
-        "y_max": -119.0
-      }
-    },
-    {
-      "id": "ZoneA_NW_ParkingGarage_Base",
-      "zone": "A",
-      "type": "parking",
-      "mesh": "SM_ZoneA_ParkingRamp_Block",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 300.0,
-        "x_max": 427.65,
-        "y_min": -181.0,
-        "y_max": -119.0
-      }
-    },
-    {
-      "id": "ZoneA_Metropolis_FirstNat_Pair",
-      "zone": "A",
-      "type": "podium_pair",
-      "mesh": "SM_ZoneA_Podium_Pair",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 162.35,
-        "x_max": 294.0,
-        "y_min": -113.0,
-        "y_max": -62.35
-      }
-    },
-    {
-      "id": "ZoneA_FederalReserve_Base",
-      "zone": "A",
-      "type": "podium",
-      "mesh": "SM_ZoneA_Podium_Block_B",
-      "plaza_top_m": 0.1516,
-      "podium_height_m": 0.5416,
-      "bounds_m": {
-        "x_min": 300.0,
-        "x_max": 427.65,
-        "y_min": -113.0,
-        "y_max": -62.35
-      }
-    },
-    {
-      "id": "ZoneB_B1_TheaterDistrict",
-      "zone": "B",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneB_B1_TheaterDistrict",
-      "world_cm": {
-        "x": 500.0,
-        "y": -49400.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 5.0,
-        "y": -494.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 134,
-        "y_min": -566,
-        "y_max": -422
-      }
-    },
-    {
-      "id": "ZoneB_B2_TimesSquareBowtie",
-      "zone": "B",
-      "type": "plaza",
-      "actor_name": "Plot3D_ZoneB_B2_TimesSquareBowtie",
-      "world_cm": {
-        "x": 500.0,
-        "y": -36433.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 5.0,
-        "y": -364.33,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -120,
-        "x_max": 130,
-        "y_min": -398,
-        "y_max": -330
-      }
-    },
-    {
-      "id": "ZoneB_B3_MidtownCommercial",
-      "zone": "B",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneB_B3_MidtownCommercial",
-      "world_cm": {
-        "x": 500.0,
-        "y": -24400.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 5.0,
-        "y": -244.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 134,
-        "y_min": -298,
-        "y_max": -190
-      }
-    },
-    {
-      "id": "ZoneB_B4_GrandTowerPlaza",
-      "zone": "B",
-      "type": "plaza",
-      "actor_name": "Plot3D_ZoneB_B4_GrandTowerPlaza",
-      "world_cm": {
-        "x": 500.0,
-        "y": -12300.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 5.0,
-        "y": -123.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 134,
-        "y_min": -182,
-        "y_max": -64
-      }
-    },
-    {
-      "id": "GT1_GrandTower_Octagon",
-      "zone": "GrandTower",
-      "type": "building",
-      "actor_name": "Plot3D_GT1_GrandTower_Octagon",
-      "world_cm": {
-        "x": 450.0,
-        "y": 2950.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 4.5,
-        "y": 29.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -120,
-        "x_max": 128,
-        "y_min": -34,
-        "y_max": 90
-      }
-    },
-    {
-      "id": "GT2_Plaza",
-      "zone": "GrandTower",
-      "type": "plaza",
-      "actor_name": "Plot3D_GT2_Plaza",
-      "world_cm": {
-        "x": 500.0,
-        "y": 16500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 5.0,
-        "y": 165.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 134,
-        "y_min": 110,
-        "y_max": 220
-      }
-    },
-    {
-      "id": "GT3_Galleria",
-      "zone": "GrandTower",
-      "type": "building",
-      "actor_name": "Plot3D_GT3_Galleria",
-      "world_cm": {
-        "x": 500.0,
-        "y": 31150.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 5.0,
-        "y": 311.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 134,
-        "y_min": 248,
-        "y_max": 375
-      }
-    },
-    {
-      "id": "GT4_HotelMedia_Parking",
-      "zone": "GrandTower",
-      "type": "parking",
-      "actor_name": "Plot3D_GT4_HotelMedia_Parking",
-      "world_cm": {
-        "x": 500.0,
-        "y": 44500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 5.0,
-        "y": 445.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 134,
-        "y_min": 385,
-        "y_max": 505
-      }
-    },
-    {
-      "id": "Civic_D1_PoliceHQ",
-      "zone": "Civic",
-      "type": "building",
-      "actor_name": "Plot3D_Civic_D1_PoliceHQ",
-      "world_cm": {
-        "x": -28525.0,
-        "y": -52200.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -285.25,
-        "y": -522.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -156,
-        "y_min": -566,
-        "y_max": -496
-      }
-    },
-    {
-      "id": "Civic_D2_CivicPlaza",
-      "zone": "Civic",
-      "type": "plaza",
-      "actor_name": "Plot3D_Civic_D2_CivicPlaza",
-      "world_cm": {
-        "x": -33000.0,
-        "y": -36500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -330.0,
-        "y": -365.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -245,
-        "y_min": -400,
-        "y_max": -330
-      }
-    },
-    {
-      "id": "Civic_D2_CityHall",
-      "zone": "Civic",
-      "type": "building",
-      "actor_name": "Plot3D_Civic_D2_CityHall",
-      "world_cm": {
-        "x": -19550.0,
-        "y": -36500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -195.5,
-        "y": -365.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -235,
-        "x_max": -156,
-        "y_min": -400,
-        "y_max": -330
-      }
-    },
-    {
-      "id": "Civic_D3_Courthouse",
-      "zone": "Civic",
-      "type": "building",
-      "actor_name": "Plot3D_Civic_D3_Courthouse",
-      "world_cm": {
-        "x": -21700.0,
-        "y": -24600.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -217.0,
-        "y": -246.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -278,
-        "x_max": -156,
-        "y_min": -300,
-        "y_max": -192
-      }
-    },
-    {
-      "id": "Civic_D3_JailAnnex",
-      "zone": "Civic",
-      "type": "transit",
-      "actor_name": "Plot3D_Civic_D3_JailAnnex",
-      "world_cm": {
-        "x": -35350.0,
-        "y": -24600.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -353.5,
-        "y": -246.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -292,
-        "y_min": -300,
-        "y_max": -192
-      }
-    },
-    {
-      "id": "Civic_D4_LegalRow",
-      "zone": "Civic",
-      "type": "building",
-      "actor_name": "Plot3D_Civic_D4_LegalRow",
-      "world_cm": {
-        "x": -21700.0,
-        "y": -12100.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -217.0,
-        "y": -121.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -278,
-        "x_max": -156,
-        "y_min": -178,
-        "y_max": -64
-      }
-    },
-    {
-      "id": "Civic_D4_CivicGarage",
-      "zone": "Civic",
-      "type": "parking",
-      "actor_name": "Plot3D_Civic_D4_CivicGarage",
-      "world_cm": {
-        "x": -35350.0,
-        "y": -12100.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -353.5,
-        "y": -121.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -292,
-        "y_min": -178,
-        "y_max": -64
-      }
-    },
-    {
-      "id": "ZoneD_D1_DiamondExchange",
-      "zone": "D",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneD_D1_DiamondExchange",
-      "world_cm": {
-        "x": -28550.0,
-        "y": 2800.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -285.5,
-        "y": 28.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -156,
-        "y_min": -34,
-        "y_max": 90
-      }
-    },
-    {
-      "id": "ZoneD_D2_SteamPlant",
-      "zone": "D",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneD_D2_SteamPlant",
-      "world_cm": {
-        "x": -21700.0,
-        "y": 16500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -217.0,
-        "y": 165.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -278,
-        "x_max": -156,
-        "y_min": 110,
-        "y_max": 220
-      }
-    },
-    {
-      "id": "ZoneD_D2_SteamWarehouse",
-      "zone": "D",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneD_D2_SteamWarehouse",
-      "world_cm": {
-        "x": -35350.0,
-        "y": 16500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -353.5,
-        "y": 165.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -292,
-        "y_min": 110,
-        "y_max": 220
-      }
-    },
-    {
-      "id": "ZoneD_D3_PostalHub",
-      "zone": "D",
-      "type": "building",
-      "actor_name": "Plot3D_ZoneD_D3_PostalHub",
-      "world_cm": {
-        "x": -21700.0,
-        "y": 30800.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -217.0,
-        "y": 308.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -278,
-        "x_max": -156,
-        "y_min": 248,
-        "y_max": 368
-      }
-    },
-    {
-      "id": "ZoneD_D3_Substation",
-      "zone": "D",
-      "type": "transit",
-      "actor_name": "Plot3D_ZoneD_D3_Substation",
-      "world_cm": {
-        "x": -35350.0,
-        "y": 30800.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -353.5,
-        "y": 308.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -292,
-        "y_min": 248,
-        "y_max": 368
-      }
-    },
-    {
-      "id": "ZoneD_D4_MetroPortal",
-      "zone": "D",
-      "type": "transit",
-      "actor_name": "Plot3D_ZoneD_D4_MetroPortal",
-      "world_cm": {
-        "x": -28550.0,
-        "y": 44350.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -285.5,
-        "y": 443.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -156,
-        "y_min": 382,
-        "y_max": 505
-      }
-    },
-    {
-      "id": "ZoneD_D4_DistrictGarage",
-      "zone": "D",
-      "type": "parking",
-      "actor_name": "Plot3D_ZoneD_D4_DistrictGarage",
-      "world_cm": {
-        "x": -28550.0,
-        "y": 65750.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -285.5,
-        "y": 657.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -156,
-        "y_min": 610,
-        "y_max": 705
-      }
-    },
-    {
-      "id": "ZoneC_GrandCentral_100x80",
-      "zone": "C",
-      "type": "transit",
-      "actor_name": "Plot3D_ZoneC_GrandCentral_100x80",
-      "world_cm": {
-        "x": 29000.0,
-        "y": 11000.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 290.0,
-        "y": 110.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 210,
-        "x_max": 370,
-        "y_min": 20,
-        "y_max": 200
-      }
-    },
-    {
-      "id": "Parking_ModernLot_50x50",
-      "zone": "Parking",
-      "type": "parking",
-      "actor_name": "Plot3D_Parking_ModernLot_50x50",
-      "world_cm": {
-        "x": 48500.0,
-        "y": -9000.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 485.0,
-        "y": -90.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 460,
-        "x_max": 510,
-        "y_min": -115,
-        "y_max": -65
-      }
-    },
-    {
-      "id": "Vacant_A1",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_A1",
-      "world_cm": {
-        "x": 55500.0,
-        "y": -44800.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 555.0,
-        "y": -448.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 460,
-        "x_max": 650,
-        "y_min": -566,
-        "y_max": -330
-      }
-    },
-    {
-      "id": "Vacant_A2_100x80",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_A2_100x80",
-      "world_cm": {
-        "x": 55500.0,
-        "y": -20900.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 555.0,
-        "y": -209.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 460,
-        "x_max": 650,
-        "y_min": -298,
-        "y_max": -120
-      }
-    },
-    {
-      "id": "Vacant_B3",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_B3",
-      "world_cm": {
-        "x": 55500.0,
-        "y": 8800.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 555.0,
-        "y": 88.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 460,
-        "x_max": 650,
-        "y_min": -34,
-        "y_max": 210
-      }
-    },
-    {
-      "id": "Vacant_B4",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_B4",
-      "world_cm": {
-        "x": 55500.0,
-        "y": 37750.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 555.0,
-        "y": 377.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 460,
-        "x_max": 650,
-        "y_min": 250,
-        "y_max": 505
-      }
-    },
-    {
-      "id": "Vacant_C5",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_C5",
-      "world_cm": {
-        "x": 55500.0,
-        "y": 65750.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 555.0,
-        "y": 657.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 460,
-        "x_max": 650,
-        "y_min": 610,
-        "y_max": 705
-      }
-    },
-    {
-      "id": "Vacant_C7",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_C7",
-      "world_cm": {
-        "x": 28000.0,
-        "y": 65750.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 280.0,
-        "y": 657.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": 170,
-        "x_max": 390,
-        "y_min": 610,
-        "y_max": 705
-      }
-    },
-    {
-      "id": "Vacant_D9",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_D9",
-      "world_cm": {
-        "x": 300.0,
-        "y": 65750.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 3.0,
-        "y": 657.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 130,
-        "y_min": 610,
-        "y_max": 705
-      }
-    },
-    {
-      "id": "Vacant_D12",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_D12",
-      "world_cm": {
-        "x": -28750.0,
-        "y": 65750.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -287.5,
-        "y": 657.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -160,
-        "y_min": 610,
-        "y_max": 705
-      }
-    },
-    {
-      "id": "Vacant_C2",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_C2",
-      "world_cm": {
-        "x": 300.0,
-        "y": -62250.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 3.0,
-        "y": -622.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 130,
-        "y_min": -650,
-        "y_max": -595
-      }
-    },
-    {
-      "id": "Vacant_D1_W",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_D1_W",
-      "world_cm": {
-        "x": -28750.0,
-        "y": -62250.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -287.5,
-        "y": -622.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -160,
-        "y_min": -650,
-        "y_max": -595
-      }
-    },
-    {
-      "id": "Vacant_E1",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_E1",
-      "world_cm": {
-        "x": -55000.0,
-        "y": -18500.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -550.0,
-        "y": -185.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -645,
-        "x_max": -455,
-        "y_min": -300,
-        "y_max": -70
-      }
-    },
-    {
-      "id": "Vacant_Southpoint",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_Southpoint",
-      "world_cm": {
-        "x": -55000.0,
-        "y": 12000.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -550.0,
-        "y": 120.0,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -645,
-        "x_max": -455,
-        "y_min": 20,
-        "y_max": 220
-      }
-    }
-  ]
+    "project":  "Magic City - The Iron Core (Phase 3)",
+    "coordinate_system":  {
+                              "unit":  "1 m = 100 cm",
+                              "north":  "+X (Up)",
+                              "east":  "+Y (Right)",
+                              "grid":  "1600m x 1500m (X in [-800, 800], Y in [-750, 750])"
+                          },
+    "elevations_cm":  {
+                          "road_asphalt_top":  15.0,
+                          "sidewalk_top":  20.0,
+                          "plot_slab_base":  20.0,
+                          "plot_slab_top":  50.0,
+                          "elevated_highway_deck":  700.0
+                      },
+    "total_plots":  45,
+    "plots":  [
+                  {
+                      "id":  "ZoneA_MainPlaza_Base",
+                      "zone":  "A",
+                      "type":  "plaza_podium",
+                      "mesh":  "SM_ZoneA_MainPlaza_Base",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  162.35,
+                                       "x_max":  427.65,
+                                       "y_min":  -501.65,
+                                       "y_max":  -327.35
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_BankersRow_Base",
+                      "zone":  "A",
+                      "type":  "podium",
+                      "mesh":  "SM_ZoneA_Podium_Block_C",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  162.35,
+                                       "x_max":  427.65,
+                                       "y_min":  -567.65,
+                                       "y_max":  -518.35
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_ExchangePlazaEast_Base",
+                      "zone":  "A",
+                      "type":  "podium",
+                      "mesh":  "SM_ZoneA_Podium_Block_A",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  162.35,
+                                       "x_max":  242.0,
+                                       "y_min":  -302.65,
+                                       "y_max":  -187.0
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_AtriumArcade_Base",
+                      "zone":  "A",
+                      "type":  "podium",
+                      "mesh":  "SM_ZoneA_Podium_Block_A",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  247.0,
+                                       "x_max":  290.0,
+                                       "y_min":  -302.65,
+                                       "y_max":  -187.0
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_ApexCapital_Base",
+                      "zone":  "A",
+                      "type":  "courtyard",
+                      "mesh":  "SM_ZoneA_Courtyard_U",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  300.0,
+                                       "x_max":  427.65,
+                                       "y_min":  -302.65,
+                                       "y_max":  -187.0
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_VanguardFinancial_Base",
+                      "zone":  "A",
+                      "type":  "courtyard",
+                      "mesh":  "SM_ZoneA_Courtyard_Square",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  162.35,
+                                       "x_max":  294.0,
+                                       "y_min":  -181.0,
+                                       "y_max":  -119.0
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_NW_ParkingGarage_Base",
+                      "zone":  "A",
+                      "type":  "parking",
+                      "mesh":  "SM_ZoneA_ParkingRamp_Block",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  300.0,
+                                       "x_max":  427.65,
+                                       "y_min":  -181.0,
+                                       "y_max":  -119.0
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_Metropolis_FirstNat_Pair",
+                      "zone":  "A",
+                      "type":  "podium_pair",
+                      "mesh":  "SM_ZoneA_Podium_Pair",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  162.35,
+                                       "x_max":  294.0,
+                                       "y_min":  -113.0,
+                                       "y_max":  -62.35
+                                   }
+                  },
+                  {
+                      "id":  "ZoneA_FederalReserve_Base",
+                      "zone":  "A",
+                      "type":  "podium",
+                      "mesh":  "SM_ZoneA_Podium_Block_B",
+                      "plaza_top_m":  0.1516,
+                      "podium_height_m":  0.5416,
+                      "bounds_m":  {
+                                       "x_min":  300.0,
+                                       "x_max":  427.65,
+                                       "y_min":  -113.0,
+                                       "y_max":  -62.35
+                                   }
+                  },
+                  {
+                      "id":  "ZoneB_B1_TheaterDistrict",
+                      "zone":  "B",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_ZoneB_B1_TheaterDistrict",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  -49400.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  -494.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  134,
+                                       "y_min":  -566,
+                                       "y_max":  -422
+                                   }
+                  },
+                  {
+                      "id":  "ZoneB_B2_TimesSquareBowtie",
+                      "zone":  "B",
+                      "type":  "plaza",
+                      "actor_name":  "Plot3D_ZoneB_B2_TimesSquareBowtie",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  -36433.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  -364.33,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -120,
+                                       "x_max":  130,
+                                       "y_min":  -398,
+                                       "y_max":  -330
+                                   }
+                  },
+                  {
+                      "id":  "ZoneB_B3_MidtownCommercial",
+                      "zone":  "B",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_ZoneB_B3_MidtownCommercial",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  -24400.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  -244.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  134,
+                                       "y_min":  -298,
+                                       "y_max":  -190
+                                   }
+                  },
+                  {
+                      "id":  "ZoneB_B4_GrandTowerPlaza",
+                      "zone":  "B",
+                      "type":  "plaza",
+                      "actor_name":  "Plot3D_ZoneB_B4_GrandTowerPlaza",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  -12300.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  -123.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  134,
+                                       "y_min":  -182,
+                                       "y_max":  -64
+                                   }
+                  },
+                  {
+                      "id":  "GT1_GrandTower_Octagon",
+                      "zone":  "GrandTower",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_GT1_GrandTower_Octagon",
+                      "world_cm":  {
+                                       "x":  450.0,
+                                       "y":  2950.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  4.5,
+                                      "y":  29.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -120,
+                                       "x_max":  128,
+                                       "y_min":  -34,
+                                       "y_max":  90
+                                   }
+                  },
+                  {
+                      "id":  "GT2_Plaza",
+                      "zone":  "GrandTower",
+                      "type":  "plaza",
+                      "actor_name":  "Plot3D_GT2_Plaza",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  16500.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  165.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  134,
+                                       "y_min":  110,
+                                       "y_max":  220
+                                   }
+                  },
+                  {
+                      "id":  "GT3_Galleria",
+                      "zone":  "GrandTower",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_GT3_Galleria",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  31150.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  311.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  134,
+                                       "y_min":  248,
+                                       "y_max":  375
+                                   }
+                  },
+                  {
+                      "id":  "GT4_HotelMedia_Parking",
+                      "zone":  "GrandTower",
+                      "type":  "parking",
+                      "actor_name":  "Plot3D_GT4_HotelMedia_Parking",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  44500.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  445.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  134,
+                                       "y_min":  385,
+                                       "y_max":  505
+                                   }
+                  },
+                  {
+                      "id":  "Civic_D1_PoliceHQ",
+                      "zone":  "Civic",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_Civic_D1_PoliceHQ",
+                      "world_cm":  {
+                                       "x":  -28525.0,
+                                       "y":  -52200.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -285.25,
+                                      "y":  -522.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -156,
+                                       "y_min":  -566,
+                                       "y_max":  -496
+                                   }
+                  },
+                  {
+                      "id":  "Civic_D2_CivicPlaza",
+                      "zone":  "Civic",
+                      "type":  "plaza",
+                      "actor_name":  "Plot3D_Civic_D2_CivicPlaza",
+                      "world_cm":  {
+                                       "x":  -33000.0,
+                                       "y":  -36500.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -330.0,
+                                      "y":  -365.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -245,
+                                       "y_min":  -400,
+                                       "y_max":  -330
+                                   }
+                  },
+                  {
+                      "id":  "Civic_D2_CityHall",
+                      "zone":  "Civic",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_Civic_D2_CityHall",
+                      "world_cm":  {
+                                       "x":  -19550.0,
+                                       "y":  -36500.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -195.5,
+                                      "y":  -365.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -235,
+                                       "x_max":  -156,
+                                       "y_min":  -400,
+                                       "y_max":  -330
+                                   }
+                  },
+                  {
+                      "id":  "Civic_D3_Courthouse",
+                      "zone":  "Civic",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_Civic_D3_Courthouse",
+                      "world_cm":  {
+                                       "x":  -21700.0,
+                                       "y":  -24600.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -217.0,
+                                      "y":  -246.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -278,
+                                       "x_max":  -156,
+                                       "y_min":  -300,
+                                       "y_max":  -192
+                                   }
+                  },
+                  {
+                      "id":  "Civic_D3_JailAnnex",
+                      "zone":  "Civic",
+                      "type":  "transit",
+                      "actor_name":  "Plot3D_Civic_D3_JailAnnex",
+                      "world_cm":  {
+                                       "x":  -35350.0,
+                                       "y":  -24600.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -353.5,
+                                      "y":  -246.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -292,
+                                       "y_min":  -300,
+                                       "y_max":  -192
+                                   }
+                  },
+                  {
+                      "id":  "Civic_D4_LegalRow",
+                      "zone":  "Civic",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_Civic_D4_LegalRow",
+                      "world_cm":  {
+                                       "x":  -21700.0,
+                                       "y":  -12100.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -217.0,
+                                      "y":  -121.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -278,
+                                       "x_max":  -156,
+                                       "y_min":  -178,
+                                       "y_max":  -64
+                                   }
+                  },
+                  {
+                      "id":  "Civic_D4_CivicGarage",
+                      "zone":  "Civic",
+                      "type":  "parking",
+                      "actor_name":  "Plot3D_Civic_D4_CivicGarage",
+                      "world_cm":  {
+                                       "x":  -35350.0,
+                                       "y":  -12100.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -353.5,
+                                      "y":  -121.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -292,
+                                       "y_min":  -178,
+                                       "y_max":  -64
+                                   }
+                  },
+                  {
+                      "id":  "ZoneD_D1_DiamondExchange",
+                      "zone":  "D",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_ZoneD_D1_DiamondExchange",
+                      "world_cm":  {
+                                       "x":  -28550.0,
+                                       "y":  2800.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -285.5,
+                                      "y":  28.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -156,
+                                       "y_min":  -34,
+                                       "y_max":  90
+                                   }
+                  },
+                  {
+                      "id":  "ZoneD_D2_SteamPlant",
+                      "zone":  "D",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_ZoneD_D2_SteamPlant",
+                      "world_cm":  {
+                                       "x":  -21700.0,
+                                       "y":  16500.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -217.0,
+                                      "y":  165.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -278,
+                                       "x_max":  -156,
+                                       "y_min":  110,
+                                       "y_max":  220
+                                   }
+                  },
+                  {
+                      "id":  "ZoneD_D2_SteamWarehouse",
+                      "zone":  "D",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_ZoneD_D2_SteamWarehouse",
+                      "world_cm":  {
+                                       "x":  -35350.0,
+                                       "y":  16500.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -353.5,
+                                      "y":  165.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -292,
+                                       "y_min":  110,
+                                       "y_max":  220
+                                   }
+                  },
+                  {
+                      "id":  "ZoneD_D3_PostalHub",
+                      "zone":  "D",
+                      "type":  "building",
+                      "actor_name":  "Plot3D_ZoneD_D3_PostalHub",
+                      "world_cm":  {
+                                       "x":  -21700.0,
+                                       "y":  30800.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -217.0,
+                                      "y":  308.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -278,
+                                       "x_max":  -156,
+                                       "y_min":  248,
+                                       "y_max":  368
+                                   }
+                  },
+                  {
+                      "id":  "ZoneD_D3_Substation",
+                      "zone":  "D",
+                      "type":  "transit",
+                      "actor_name":  "Plot3D_ZoneD_D3_Substation",
+                      "world_cm":  {
+                                       "x":  -35350.0,
+                                       "y":  30800.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -353.5,
+                                      "y":  308.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -292,
+                                       "y_min":  248,
+                                       "y_max":  368
+                                   }
+                  },
+                  {
+                      "id":  "ZoneD_D4_MetroPortal",
+                      "zone":  "D",
+                      "type":  "transit",
+                      "actor_name":  "Plot3D_ZoneD_D4_MetroPortal",
+                      "world_cm":  {
+                                       "x":  -28550.0,
+                                       "y":  44350.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -285.5,
+                                      "y":  443.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -156,
+                                       "y_min":  382,
+                                       "y_max":  505
+                                   }
+                  },
+                  {
+                      "id":  "ZoneD_D4_DistrictGarage",
+                      "zone":  "D",
+                      "type":  "parking",
+                      "actor_name":  "Plot3D_ZoneD_D4_DistrictGarage",
+                      "world_cm":  {
+                                       "x":  -28550.0,
+                                       "y":  65750.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -285.5,
+                                      "y":  657.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -156,
+                                       "y_min":  610,
+                                       "y_max":  705
+                                   }
+                  },
+                  {
+                      "id":  "ZoneC_GrandCentral_100x80",
+                      "zone":  "C",
+                      "type":  "transit",
+                      "actor_name":  "Plot3D_ZoneC_GrandCentral_100x80",
+                      "world_cm":  {
+                                       "x":  29000.0,
+                                       "y":  11000.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  290.0,
+                                      "y":  110.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  210,
+                                       "x_max":  370,
+                                       "y_min":  20,
+                                       "y_max":  200
+                                   }
+                  },
+                  {
+                      "id":  "Parking_ModernLot_50x50",
+                      "zone":  "Parking",
+                      "type":  "parking",
+                      "actor_name":  "Plot3D_Parking_ModernLot_50x50",
+                      "world_cm":  {
+                                       "x":  48500.0,
+                                       "y":  -9000.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  485.0,
+                                      "y":  -90.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  460,
+                                       "x_max":  510,
+                                       "y_min":  -115,
+                                       "y_max":  -65
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_A1",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_A1",
+                      "world_cm":  {
+                                       "x":  55500.0,
+                                       "y":  -44800.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  555.0,
+                                      "y":  -448.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  460,
+                                       "x_max":  650,
+                                       "y_min":  -566,
+                                       "y_max":  -330
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_A2_100x80",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_A2_100x80",
+                      "world_cm":  {
+                                       "x":  55500.0,
+                                       "y":  -20900.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  555.0,
+                                      "y":  -209.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  460,
+                                       "x_max":  650,
+                                       "y_min":  -298,
+                                       "y_max":  -120
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_B3",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_B3",
+                      "world_cm":  {
+                                       "x":  55500.0,
+                                       "y":  8800.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  555.0,
+                                      "y":  88.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  460,
+                                       "x_max":  650,
+                                       "y_min":  -34,
+                                       "y_max":  210
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_B4",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_B4",
+                      "world_cm":  {
+                                       "x":  55500.0,
+                                       "y":  37750.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  555.0,
+                                      "y":  377.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  460,
+                                       "x_max":  650,
+                                       "y_min":  250,
+                                       "y_max":  505
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_C5",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_C5",
+                      "world_cm":  {
+                                       "x":  55500.0,
+                                       "y":  65750.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  555.0,
+                                      "y":  657.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  460,
+                                       "x_max":  650,
+                                       "y_min":  610,
+                                       "y_max":  705
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_C7",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_C7",
+                      "world_cm":  {
+                                       "x":  28000.0,
+                                       "y":  65750.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  280.0,
+                                      "y":  657.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  170,
+                                       "x_max":  390,
+                                       "y_min":  610,
+                                       "y_max":  705
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_D9",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_D9",
+                      "world_cm":  {
+                                       "x":  300.0,
+                                       "y":  65750.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  3.0,
+                                      "y":  657.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  130,
+                                       "y_min":  610,
+                                       "y_max":  705
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_D12",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_D12",
+                      "world_cm":  {
+                                       "x":  -28750.0,
+                                       "y":  65750.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -287.5,
+                                      "y":  657.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -160,
+                                       "y_min":  610,
+                                       "y_max":  705
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_C2",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_C2",
+                      "world_cm":  {
+                                       "x":  300.0,
+                                       "y":  -62250.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  3.0,
+                                      "y":  -622.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -124,
+                                       "x_max":  130,
+                                       "y_min":  -650,
+                                       "y_max":  -595
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_D1_W",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_D1_W",
+                      "world_cm":  {
+                                       "x":  -28750.0,
+                                       "y":  -62250.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -287.5,
+                                      "y":  -622.5,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -415,
+                                       "x_max":  -160,
+                                       "y_min":  -650,
+                                       "y_max":  -595
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_E1",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_E1",
+                      "world_cm":  {
+                                       "x":  -55000.0,
+                                       "y":  -18500.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -550.0,
+                                      "y":  -185.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -645,
+                                       "x_max":  -455,
+                                       "y_min":  -300,
+                                       "y_max":  -70
+                                   }
+                  },
+                  {
+                      "id":  "Vacant_Southpoint",
+                      "zone":  "Vacant",
+                      "type":  "vacant",
+                      "actor_name":  "Plot3D_Vacant_Southpoint",
+                      "world_cm":  {
+                                       "x":  -55000.0,
+                                       "y":  12000.0,
+                                       "z_base":  20.0,
+                                       "z_top":  50.0
+                                   },
+                      "world_m":  {
+                                      "x":  -550.0,
+                                      "y":  120.0,
+                                      "z_base":  0.2,
+                                      "z_top":  0.5
+                                  },
+                      "bounds_m":  {
+                                       "x_min":  -645,
+                                       "x_max":  -455,
+                                       "y_min":  20,
+                                       "y_max":  220
+                                   }
+                  }
+              ],
+    "zonea_buildings":  [
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    36383,
+                                                    -24483,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_ApexCapitalTower",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/ApexCapitalTower/SM_ApexCapitalTower",
+                                "scale":  85,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    20218,
+                                                    -24483,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_ExchangePlazaEW",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/ExchangePlazaEW/SM_ExchangePlazaEW",
+                                "scale":  60,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    26850,
+                                                    -24483,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_AtriumArcade",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/AtriumCommercialArcade/SM_AtriumCommercialArcade",
+                                "scale":  32,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "podium_z_cm":  40,
+                                "location_cm":  [
+                                                    22818,
+                                                    -15000,
+                                                    39.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_VanguardFinancial",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/VanguardFinancialCenter/SM_VanguardFinancialCenter",
+                                "scale":  110,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    36383,
+                                                    -8768,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_FederalReserve",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/FederalReserveVault/SM_FederalReserveVault",
+                                "scale":  24,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    19800,
+                                                    -8768,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_FirstNationalBank",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/FirstNationalBankHQ/SM_FirstNationalBankHQ",
+                                "scale":  40,
+                                "yaw_deg":  180
+                            },
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    25800,
+                                                    -8768,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_MetropolisTrust",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/MetropolisTrustBuilding/SM_MetropolisTrustBuilding",
+                                "scale":  28,
+                                "yaw_deg":  180
+                            },
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    38300,
+                                                    -41450,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_StockExchange",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/MetropolisStockExchange/SM_MetropolisStockExchange",
+                                "scale":  52,
+                                "yaw_deg":  -90
+                            },
+                            {
+                                "podium_z_cm":  45,
+                                "location_cm":  [
+                                                    29500,
+                                                    -54300,
+                                                    44.5
+                                                ],
+                                "actor":  "ZoneA_Bldg_NW_ParkingGarage",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/NorthwestParkingGarage/SM_NorthwestParkingGarage",
+                                "scale":  32,
+                                "yaw_deg":  0
+                            },
+                            {
+                                "podium_z_cm":  112,
+                                "location_cm":  [
+                                                    29500,
+                                                    -41450,
+                                                    111.8
+                                                ],
+                                "actor":  "ZoneA_Bldg_BullStatue",
+                                "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings/BullCommerceStatue/SM_BullCommerceStatue",
+                                "scale":  6,
+                                "yaw_deg":  -90
+                            }
+                        ]
 }
