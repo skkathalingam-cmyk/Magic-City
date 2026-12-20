@@ -1022,13 +1022,13 @@
                             {
                                 "base_z_cm":  6,
                                 "location_cm":  [
-                                                    21000,
-                                                    -54300,
+                                                    21500,
+                                                    -46800,
                                                     6
                                                 ],
                                 "actor":  "ZoneA_Raw_StockExchange_SW",
                                 "mesh":  "/Game/IronCore/Meshes/ZoneA/Buildings_Raw/MetropolisStockExchange/SM_MetropolisStockExchange_Raw",
-                                "scale":  42,
+                                "scale":  48,
                                 "yaw_deg":  0
                             },
                             {
