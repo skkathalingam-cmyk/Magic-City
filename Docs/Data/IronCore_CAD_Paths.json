@@ -901,6 +901,108 @@
       ],
       "is_external_approach": false,
       "is_elevated_overpass": false
+    },
+    {
+      "id": "ZoneC_Track_Spine",
+      "name": "Zone C Track Spine (Blocks A -> B -> C)",
+      "class": "rail",
+      "width_m": 9.54,
+      "track_count": 2,
+      "track_spacing_m": 4.0,
+      "tracks_y": [
+        -644.0,
+        -640.0
+      ],
+      "points_xy": [
+        [
+          -400.0,
+          -642.0
+        ],
+        [
+          412.0,
+          -642.0
+        ]
+      ],
+      "start_xy": [
+        -400.0,
+        -642.0
+      ],
+      "end_xy": [
+        412.0,
+        -642.0
+      ],
+      "is_external_approach": false,
+      "is_elevated_overpass": false
+    },
+    {
+      "id": "Rail_WestState_Bridge",
+      "name": "West State Railway Bridge (Curving into Block B)",
+      "class": "rail",
+      "width_m": 12.17,
+      "track_count": 2,
+      "track_spacing_m": 4.0,
+      "points_xy": [
+        [
+          60.0,
+          -1098.5
+        ],
+        [
+          60.0,
+          -750.0
+        ],
+        [
+          50.0,
+          -715.0
+        ],
+        [
+          30.0,
+          -680.0
+        ],
+        [
+          10.0,
+          -655.0
+        ],
+        [
+          3.0,
+          -644.0
+        ]
+      ],
+      "start_xy": [
+        60.0,
+        -1098.5
+      ],
+      "end_xy": [
+        3.0,
+        -644.0
+      ],
+      "is_external_approach": true,
+      "is_elevated_overpass": true
+    },
+    {
+      "id": "GrandCrossing_Highway_Bridge",
+      "name": "Grand Crossing Highway Bridge (West Approach)",
+      "class": "highway_bridge",
+      "width_m": 48.0,
+      "points_xy": [
+        [
+          5.0,
+          -2540.0
+        ],
+        [
+          5.0,
+          -950.0
+        ]
+      ],
+      "start_xy": [
+        5.0,
+        -2540.0
+      ],
+      "end_xy": [
+        5.0,
+        -950.0
+      ],
+      "is_external_approach": true,
+      "is_elevated_overpass": true
     }
   ],
   "plots": [
@@ -2404,72 +2506,6 @@
       }
     },
     {
-      "id": "Vacant_C2",
-      "zone": "Vacant",
-      "type": "vacant",
-      "vertices_xy": [
-        [
-          -124,
-          -650
-        ],
-        [
-          130,
-          -650
-        ],
-        [
-          130,
-          -595
-        ],
-        [
-          -124,
-          -595
-        ]
-      ],
-      "centroid_xy": [
-        3.0,
-        -622.5
-      ],
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 130,
-        "y_min": -650,
-        "y_max": -595
-      }
-    },
-    {
-      "id": "Vacant_D1_W",
-      "zone": "Vacant",
-      "type": "vacant",
-      "vertices_xy": [
-        [
-          -415,
-          -650
-        ],
-        [
-          -160,
-          -650
-        ],
-        [
-          -160,
-          -595
-        ],
-        [
-          -415,
-          -595
-        ]
-      ],
-      "centroid_xy": [
-        -287.5,
-        -622.5
-      ],
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -160,
-        "y_min": -650,
-        "y_max": -595
-      }
-    },
-    {
       "id": "Vacant_E1",
       "zone": "Vacant",
       "type": "vacant",
@@ -2536,9 +2572,84 @@
       }
     },
     {
-      "id": "ZoneC_GrandCentral",
+      "id": "ZoneC_BlockA_Terminal_East",
       "zone": "C",
       "type": "transit",
+      "role": "East terminal end",
+      "vertices_xy": [
+        [
+          -415.0,
+          -655.65
+        ],
+        [
+          -160.0,
+          -655.65
+        ],
+        [
+          -160.0,
+          -592.35
+        ],
+        [
+          -415.0,
+          -592.35
+        ]
+      ],
+      "centroid_xy": [
+        -287.5,
+        -624.0
+      ],
+      "bounds_m": {
+        "x_min": -415.0,
+        "x_max": -160.0,
+        "y_min": -655.65,
+        "y_max": -592.35
+      },
+      "z_base_cm": -24.0,
+      "z_top_cm": 6.0,
+      "size_m": "255.0x63.3"
+    },
+    {
+      "id": "ZoneC_BlockB_Central_Junction",
+      "zone": "C",
+      "type": "transit",
+      "role": "Central junction",
+      "vertices_xy": [
+        [
+          -124.0,
+          -655.65
+        ],
+        [
+          130.0,
+          -655.65
+        ],
+        [
+          130.0,
+          -592.35
+        ],
+        [
+          -124.0,
+          -592.35
+        ]
+      ],
+      "centroid_xy": [
+        3.0,
+        -624.0
+      ],
+      "bounds_m": {
+        "x_min": -124.0,
+        "x_max": 130.0,
+        "y_min": -655.65,
+        "y_max": -592.35
+      },
+      "z_base_cm": -24.0,
+      "z_top_cm": 6.0,
+      "size_m": "254.0x63.3"
+    },
+    {
+      "id": "ZoneC_BlockC_Terminal_West",
+      "zone": "C",
+      "type": "transit",
+      "role": "West terminal end",
       "vertices_xy": [
         [
           162.35,
@@ -2569,7 +2680,7 @@
       },
       "z_base_cm": -24.0,
       "z_top_cm": 6.0,
-      "size_m": "160x80"
+      "size_m": "265.3x63.3"
     },
     {
       "id": "Plot_NE_C01",

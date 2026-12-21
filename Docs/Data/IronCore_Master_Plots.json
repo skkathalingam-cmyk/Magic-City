@@ -886,54 +886,6 @@
       }
     },
     {
-      "id": "Vacant_C2",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_C2",
-      "world_cm": {
-        "x": 300.0,
-        "y": -62250.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": 3.0,
-        "y": -622.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -124,
-        "x_max": 130,
-        "y_min": -650,
-        "y_max": -595
-      }
-    },
-    {
-      "id": "Vacant_D1_W",
-      "zone": "Vacant",
-      "type": "vacant",
-      "actor_name": "Plot3D_Vacant_D1_W",
-      "world_cm": {
-        "x": -28750.0,
-        "y": -62250.0,
-        "z_base": 20.0,
-        "z_top": 50.0
-      },
-      "world_m": {
-        "x": -287.5,
-        "y": -622.5,
-        "z_base": 0.2,
-        "z_top": 0.5
-      },
-      "bounds_m": {
-        "x_min": -415,
-        "x_max": -160,
-        "y_min": -650,
-        "y_max": -595
-      }
-    },
-    {
       "id": "Vacant_E1",
       "zone": "Vacant",
       "type": "vacant",
@@ -982,20 +934,121 @@
       }
     },
     {
-      "id": "ZoneC_GrandCentral",
+      "id": "ZoneC_BlockA_Terminal_East",
       "zone": "C",
       "type": "transit",
-      "actor_name": "Plot3D_ZoneC_GrandCentral",
+      "role": "East terminal end",
+      "actor_name": "Plot3D_ZoneC_BlockA_Terminal_East",
       "world_cm": {
-        "x": 30000.0,
-        "y": -76500.0,
-        "z_base": 6.0,
+        "x": -28750.0,
+        "y": -62400.0,
+        "z_base": -24.0,
         "z_top": 6.0
       },
       "world_m": {
+        "x": -287.5,
+        "y": -624.0,
+        "z_base": -0.24,
+        "z_top": 0.06
+      },
+      "centroid_xy": [
+        -287.5,
+        -624.0
+      ],
+      "bounds_m": {
+        "x_min": -415.0,
+        "x_max": -160.0,
+        "y_min": -655.65,
+        "y_max": -592.35
+      },
+      "z_base_cm": -24.0,
+      "z_top_cm": 6.0,
+      "size_m": "255.0x63.3",
+      "vertices_xy": [
+        [
+          -415.0,
+          -655.65
+        ],
+        [
+          -160.0,
+          -655.65
+        ],
+        [
+          -160.0,
+          -592.35
+        ],
+        [
+          -415.0,
+          -592.35
+        ]
+      ]
+    },
+    {
+      "id": "ZoneC_BlockB_Central_Junction",
+      "zone": "C",
+      "type": "transit",
+      "role": "Central junction",
+      "actor_name": "Plot3D_ZoneC_BlockB_Central_Junction",
+      "world_cm": {
         "x": 300.0,
-        "y": -765.0,
-        "z_base": 0.06,
+        "y": -62400.0,
+        "z_base": -24.0,
+        "z_top": 6.0
+      },
+      "world_m": {
+        "x": 3.0,
+        "y": -624.0,
+        "z_base": -0.24,
+        "z_top": 0.06
+      },
+      "centroid_xy": [
+        3.0,
+        -624.0
+      ],
+      "bounds_m": {
+        "x_min": -124.0,
+        "x_max": 130.0,
+        "y_min": -655.65,
+        "y_max": -592.35
+      },
+      "z_base_cm": -24.0,
+      "z_top_cm": 6.0,
+      "size_m": "254.0x63.3",
+      "vertices_xy": [
+        [
+          -124.0,
+          -655.65
+        ],
+        [
+          130.0,
+          -655.65
+        ],
+        [
+          130.0,
+          -592.35
+        ],
+        [
+          -124.0,
+          -592.35
+        ]
+      ]
+    },
+    {
+      "id": "ZoneC_BlockC_Terminal_West",
+      "zone": "C",
+      "type": "transit",
+      "role": "West terminal end",
+      "actor_name": "Plot3D_ZoneC_BlockC_Terminal_West",
+      "world_cm": {
+        "x": 29500.0,
+        "y": -62400.0,
+        "z_base": -24.0,
+        "z_top": 6.0
+      },
+      "world_m": {
+        "x": 295.0,
+        "y": -624.0,
+        "z_base": -0.24,
         "z_top": 0.06
       },
       "centroid_xy": [
@@ -1010,7 +1063,7 @@
       },
       "z_base_cm": -24.0,
       "z_top_cm": 6.0,
-      "size_m": "160x80",
+      "size_m": "265.3x63.3",
       "vertices_xy": [
         [
           162.35,
