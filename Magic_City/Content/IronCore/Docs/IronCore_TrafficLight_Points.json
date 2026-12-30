@@ -20,7 +20,7 @@
     "total_vehicle_signal_points": 214,
     "total_pedestrian_signal_points": 373,
     "total_points": 587,
-    "duplicates_lt_150cm": 2
+    "duplicates_lt_150cm": 0
   },
   "vehicle_signal_points": [
     {
@@ -6848,7 +6848,7 @@
       "side": "W",
       "xyz_cm": [
         2750.0,
-        -70430.0,
+        -70610.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
@@ -6858,7 +6858,7 @@
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB +Y/-X corrected (-135 deg); offset 180cm west to resolve duplicate with V_RC_Clean_GrandCross_T_GC_A/B"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_N_E",
@@ -6905,7 +6905,7 @@
       "side": "W",
       "xyz_cm": [
         -1750.0,
-        -70430.0,
+        -70610.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
@@ -6915,7 +6915,7 @@
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB +Y/-X corrected (-135 deg); offset 180cm west to resolve duplicate with V_RC_Clean_GrandCross_T_GC_A/B"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_S_E",
