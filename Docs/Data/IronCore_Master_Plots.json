@@ -886,54 +886,6 @@
                                    }
                   },
                   {
-                      "id":  "Vacant_C2",
-                      "zone":  "Vacant",
-                      "type":  "vacant",
-                      "actor_name":  "Plot3D_Vacant_C2",
-                      "world_cm":  {
-                                       "x":  300.0,
-                                       "y":  -62250.0,
-                                       "z_base":  20.0,
-                                       "z_top":  50.0
-                                   },
-                      "world_m":  {
-                                      "x":  3.0,
-                                      "y":  -622.5,
-                                      "z_base":  0.2,
-                                      "z_top":  0.5
-                                  },
-                      "bounds_m":  {
-                                       "x_min":  -124,
-                                       "x_max":  130,
-                                       "y_min":  -650,
-                                       "y_max":  -595
-                                   }
-                  },
-                  {
-                      "id":  "Vacant_D1_W",
-                      "zone":  "Vacant",
-                      "type":  "vacant",
-                      "actor_name":  "Plot3D_Vacant_D1_W",
-                      "world_cm":  {
-                                       "x":  -28750.0,
-                                       "y":  -62250.0,
-                                       "z_base":  20.0,
-                                       "z_top":  50.0
-                                   },
-                      "world_m":  {
-                                      "x":  -287.5,
-                                      "y":  -622.5,
-                                      "z_base":  0.2,
-                                      "z_top":  0.5
-                                  },
-                      "bounds_m":  {
-                                       "x_min":  -415,
-                                       "x_max":  -160,
-                                       "y_min":  -650,
-                                       "y_max":  -595
-                                   }
-                  },
-                  {
                       "id":  "Vacant_E1",
                       "zone":  "Vacant",
                       "type":  "vacant",
@@ -982,36 +934,107 @@
                                    }
                   },
                   {
-                      "id":  "ZoneC_GrandCentral",
+                      "id":  "ZoneC_Station_Block_C",
                       "zone":  "C",
                       "type":  "transit",
-                      "actor_name":  "Plot3D_ZoneC_GrandCentral",
+                      "label":  "Station C — West End (Rail Bridge Approach) [placeholder]",
+                      "actor_name":  "Plot3D_ZoneC_Station_Block_C",
                       "world_cm":  {
-                                       "x":  30000.0,
-                                       "y":  -76500.0,
-                                       "z_base":  6.0,
-                                       "z_top":  6.0
+                                       "x":  29500.0,
+                                       "y":  -62400.0,
+                                       "z_base":  -24.1,
+                                       "z_top":  5.9
                                    },
                       "world_m":  {
-                                      "x":  300.0,
-                                      "y":  -765.0,
-                                      "z_base":  0.06,
-                                      "z_top":  0.06
+                                      "x":  295.0,
+                                      "y":  -624.0,
+                                      "z_base":  -0.241,
+                                      "z_top":  0.059
                                   },
                       "centroid_xy":  [
-                                          295,
-                                          -624
+                                          295.0,
+                                          -624.0
                                       ],
                       "bounds_m":  {
-                                       "y_max":  -592.35,
-                                       "y_min":  -655.65,
+                                       "x_min":  162.35,
                                        "x_max":  427.65,
-                                       "x_min":  162.35
+                                       "y_min":  -655.65,
+                                       "y_max":  -592.35
                                    },
                       "z_base_cm":  -24.1,
                       "z_top_cm":  5.9,
                       "size_m":  [
                                      265.3,
+                                     63.3
+                                 ]
+                  },
+                  {
+                      "id":  "ZoneC_Station_Block_B",
+                      "zone":  "C",
+                      "type":  "transit",
+                      "label":  "Station B — Central (Grand Crossing Crossing) [placeholder]",
+                      "actor_name":  "Plot3D_ZoneC_Station_Block_B",
+                      "world_cm":  {
+                                       "x":  500.0,
+                                       "y":  -62400.0,
+                                       "z_base":  -24.1,
+                                       "z_top":  5.9
+                                   },
+                      "world_m":  {
+                                      "x":  5.0,
+                                      "y":  -624.0,
+                                      "z_base":  -0.241,
+                                      "z_top":  0.059
+                                  },
+                      "centroid_xy":  [
+                                          5.0,
+                                          -624.0
+                                      ],
+                      "bounds_m":  {
+                                       "x_min":  -127.65,
+                                       "x_max":  137.65,
+                                       "y_min":  -655.65,
+                                       "y_max":  -592.35
+                                   },
+                      "z_base_cm":  -24.1,
+                      "z_top_cm":  5.9,
+                      "size_m":  [
+                                     265.3,
+                                     63.3
+                                 ]
+                  },
+                  {
+                      "id":  "ZoneC_Station_Block_A",
+                      "zone":  "C",
+                      "type":  "transit",
+                      "label":  "Station A — East End [placeholder]",
+                      "actor_name":  "Plot3D_ZoneC_Station_Block_A",
+                      "world_cm":  {
+                                       "x":  -28600.0,
+                                       "y":  -62400.0,
+                                       "z_base":  -24.1,
+                                       "z_top":  5.9
+                                   },
+                      "world_m":  {
+                                      "x":  -286.0,
+                                      "y":  -624.0,
+                                      "z_base":  -0.241,
+                                      "z_top":  0.059
+                                  },
+                      "centroid_xy":  [
+                                          -286.0,
+                                          -624.0
+                                      ],
+                      "bounds_m":  {
+                                       "x_min":  -419.65,
+                                       "x_max":  -152.35,
+                                       "y_min":  -655.65,
+                                       "y_max":  -592.35
+                                   },
+                      "z_base_cm":  -24.1,
+                      "z_top_cm":  5.9,
+                      "size_m":  [
+                                     267.3,
                                      63.3
                                  ]
                   },

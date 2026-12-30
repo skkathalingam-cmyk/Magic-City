@@ -2406,72 +2406,6 @@
                                    }
                   },
                   {
-                      "id":  "Vacant_C2",
-                      "zone":  "Vacant",
-                      "type":  "vacant",
-                      "vertices_xy":  [
-                                          [
-                                              -124,
-                                              -650
-                                          ],
-                                          [
-                                              130,
-                                              -650
-                                          ],
-                                          [
-                                              130,
-                                              -595
-                                          ],
-                                          [
-                                              -124,
-                                              -595
-                                          ]
-                                      ],
-                      "centroid_xy":  [
-                                          3.0,
-                                          -622.5
-                                      ],
-                      "bounds_m":  {
-                                       "x_min":  -124,
-                                       "x_max":  130,
-                                       "y_min":  -650,
-                                       "y_max":  -595
-                                   }
-                  },
-                  {
-                      "id":  "Vacant_D1_W",
-                      "zone":  "Vacant",
-                      "type":  "vacant",
-                      "vertices_xy":  [
-                                          [
-                                              -415,
-                                              -650
-                                          ],
-                                          [
-                                              -160,
-                                              -650
-                                          ],
-                                          [
-                                              -160,
-                                              -595
-                                          ],
-                                          [
-                                              -415,
-                                              -595
-                                          ]
-                                      ],
-                      "centroid_xy":  [
-                                          -287.5,
-                                          -622.5
-                                      ],
-                      "bounds_m":  {
-                                       "x_min":  -415,
-                                       "x_max":  -160,
-                                       "y_min":  -650,
-                                       "y_max":  -595
-                                   }
-                  },
-                  {
                       "id":  "Vacant_E1",
                       "zone":  "Vacant",
                       "type":  "vacant",
@@ -2538,9 +2472,10 @@
                                    }
                   },
                   {
-                      "id":  "ZoneC_GrandCentral",
+                      "id":  "ZoneC_Station_Block_C",
                       "zone":  "C",
                       "type":  "transit",
+                      "label":  "Station C — West End (Rail Bridge Approach) [placeholder]",
                       "vertices_xy":  [
                                           [
                                               162.35,
@@ -2560,18 +2495,92 @@
                                           ]
                                       ],
                       "centroid_xy":  [
-                                          295,
-                                          -624
+                                          295.0,
+                                          -624.0
                                       ],
                       "bounds_m":  {
-                                       "y_max":  -592.35,
-                                       "y_min":  -655.65,
+                                       "x_min":  162.35,
                                        "x_max":  427.65,
-                                       "x_min":  162.35
+                                       "y_min":  -655.65,
+                                       "y_max":  -592.35
                                    },
-                      "z_base_cm":  6.0,
-                      "z_top_cm":  6.0,
-                      "size_m":  "160x80"
+                      "z_base_cm":  -24.1,
+                      "z_top_cm":  5.9,
+                      "size_m":  "265.3x63.3"
+                  },
+                  {
+                      "id":  "ZoneC_Station_Block_B",
+                      "zone":  "C",
+                      "type":  "transit",
+                      "label":  "Station B — Central (Grand Crossing Crossing) [placeholder]",
+                      "vertices_xy":  [
+                                          [
+                                              -127.65,
+                                              -655.65
+                                          ],
+                                          [
+                                              137.65,
+                                              -655.65
+                                          ],
+                                          [
+                                              137.65,
+                                              -592.35
+                                          ],
+                                          [
+                                              -127.65,
+                                              -592.35
+                                          ]
+                                      ],
+                      "centroid_xy":  [
+                                          5.0,
+                                          -624.0
+                                      ],
+                      "bounds_m":  {
+                                       "x_min":  -127.65,
+                                       "x_max":  137.65,
+                                       "y_min":  -655.65,
+                                       "y_max":  -592.35
+                                   },
+                      "z_base_cm":  -24.1,
+                      "z_top_cm":  5.9,
+                      "size_m":  "265.3x63.3"
+                  },
+                  {
+                      "id":  "ZoneC_Station_Block_A",
+                      "zone":  "C",
+                      "type":  "transit",
+                      "label":  "Station A — East End [placeholder]",
+                      "vertices_xy":  [
+                                          [
+                                              -419.65,
+                                              -655.65
+                                          ],
+                                          [
+                                              -152.35,
+                                              -655.65
+                                          ],
+                                          [
+                                              -152.35,
+                                              -592.35
+                                          ],
+                                          [
+                                              -419.65,
+                                              -592.35
+                                          ]
+                                      ],
+                      "centroid_xy":  [
+                                          -286.0,
+                                          -624.0
+                                      ],
+                      "bounds_m":  {
+                                       "x_min":  -419.65,
+                                       "x_max":  -152.35,
+                                       "y_min":  -655.65,
+                                       "y_max":  -592.35
+                                   },
+                      "z_base_cm":  -24.1,
+                      "z_top_cm":  5.9,
+                      "size_m":  "267.3x63.3"
                   },
                   {
                       "id":  "Plot_NE_C01",
