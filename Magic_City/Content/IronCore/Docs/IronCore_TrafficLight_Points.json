@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-31T00:08:53",
   "map": "/Game/IronCore/Maps/L_IronCore_Main",
-  "revision": "v2_inner_curb_corrected",
+  "revision": "v3_yaw_and_sidewalk_fixed",
   "curb_geometry_cm": {
     "single_24m_sidewalk_center": 1050.0,
     "local_16m_sidewalk_center": 700.0,
@@ -13,7 +13,7 @@
   },
   "facing_rules": {
     "vehicle_glb_native_axis": "+X (0 deg)",
-    "pedestrian_glb_native_axis": "+Y/-X diagonal (135 deg) -> yaw_deg = target_facing_yaw_deg - 135 deg"
+    "pedestrian_glb_native_axis": "Unreal +Y (+90 deg) -> yaw_deg = target_facing_yaw_deg - 90 deg"
   },
   "counts": {
     "total_intersections": 51,
@@ -3883,18 +3883,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        -65750.0,
-        -70430.0,
+        -65400.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_N_E",
@@ -3902,18 +3902,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
+        -65400.0,
         -65750.0,
-        -65570.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_N_Med",
@@ -3926,13 +3926,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_S_W",
@@ -3940,18 +3940,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
+        -70600.0,
         -70250.0,
-        -70430.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_S_E",
@@ -3959,18 +3959,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        -70250.0,
-        -65570.0,
+        -70600.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_S_Med",
@@ -3983,13 +3983,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_E_S",
@@ -3997,18 +3997,18 @@
       "crosswalk_arm": "E",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        -65750.0,
+        -70250.0,
+        -65400.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_E_N",
@@ -4016,18 +4016,18 @@
       "crosswalk_arm": "E",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
         -65750.0,
+        -65400.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_E_Med",
@@ -4040,13 +4040,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_W_S",
@@ -4054,18 +4054,18 @@
       "crosswalk_arm": "W",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
         -70250.0,
+        -70600.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_W_N",
@@ -4073,18 +4073,18 @@
       "crosswalk_arm": "W",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        -70250.0,
+        -65750.0,
+        -70600.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_0_W_Med",
@@ -4097,13 +4097,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_N_W",
@@ -4111,18 +4111,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        -65750.0,
-        70570.0,
+        -65400.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_N_E",
@@ -4130,18 +4130,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        -65750.0,
-        75430.0,
+        -65400.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_N_Med",
@@ -4154,13 +4154,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_S_W",
@@ -4168,18 +4168,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        -70250.0,
-        70570.0,
+        -70600.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_S_E",
@@ -4187,18 +4187,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        -70250.0,
-        75430.0,
+        -70600.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_S_Med",
@@ -4211,13 +4211,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_E_S",
@@ -4225,18 +4225,18 @@
       "crosswalk_arm": "E",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        75250.0,
+        -70250.0,
+        75600.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_E_N",
@@ -4244,18 +4244,18 @@
       "crosswalk_arm": "E",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        75250.0,
+        -65750.0,
+        75600.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_E_Med",
@@ -4268,13 +4268,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_W_S",
@@ -4282,18 +4282,18 @@
       "crosswalk_arm": "W",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        70750.0,
+        -70250.0,
+        70400.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_W_N",
@@ -4301,18 +4301,18 @@
       "crosswalk_arm": "W",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        70750.0,
+        -65750.0,
+        70400.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_0_1_W_Med",
@@ -4325,13 +4325,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_N_W",
@@ -4339,18 +4339,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        70250.0,
-        -70430.0,
+        70600.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_N_E",
@@ -4358,18 +4358,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        70250.0,
-        -65570.0,
+        70600.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_N_Med",
@@ -4382,13 +4382,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_S_W",
@@ -4396,18 +4396,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        65750.0,
-        -70430.0,
+        65400.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_S_E",
@@ -4415,18 +4415,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        65750.0,
-        -65570.0,
+        65400.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_S_Med",
@@ -4439,13 +4439,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_E_S",
@@ -4453,18 +4453,18 @@
       "crosswalk_arm": "E",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        -65750.0,
+        65750.0,
+        -65400.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_E_N",
@@ -4472,18 +4472,18 @@
       "crosswalk_arm": "E",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        -65750.0,
+        70250.0,
+        -65400.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_E_Med",
@@ -4496,13 +4496,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_W_S",
@@ -4510,18 +4510,18 @@
       "crosswalk_arm": "W",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        -70250.0,
+        65750.0,
+        -70600.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_W_N",
@@ -4529,18 +4529,18 @@
       "crosswalk_arm": "W",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        -70250.0,
+        70250.0,
+        -70600.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_0_W_Med",
@@ -4553,13 +4553,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_N_W",
@@ -4567,18 +4567,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        70250.0,
-        70570.0,
+        70600.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_N_E",
@@ -4586,18 +4586,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        70250.0,
-        75430.0,
+        70600.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_N_Med",
@@ -4610,13 +4610,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_S_W",
@@ -4624,18 +4624,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        65750.0,
-        70570.0,
+        65400.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_S_E",
@@ -4643,18 +4643,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        65750.0,
-        75430.0,
+        65400.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_S_Med",
@@ -4667,13 +4667,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_E_S",
@@ -4681,18 +4681,18 @@
       "crosswalk_arm": "E",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        75250.0,
+        65750.0,
+        75600.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_E_N",
@@ -4700,18 +4700,18 @@
       "crosswalk_arm": "E",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        75250.0,
+        70250.0,
+        75600.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_E_Med",
@@ -4724,13 +4724,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_W_S",
@@ -4738,18 +4738,18 @@
       "crosswalk_arm": "W",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        70750.0,
+        65750.0,
+        70400.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_W_N",
@@ -4757,18 +4757,18 @@
       "crosswalk_arm": "W",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        70750.0,
+        70250.0,
+        70400.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_Dual4Way_1_1_W_Med",
@@ -4781,13 +4781,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_0_N_W",
@@ -4800,13 +4800,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_0_N_E",
@@ -4819,13 +4819,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_0_S_W",
@@ -4838,13 +4838,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_0_S_E",
@@ -4857,13 +4857,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_0_Stem_S",
@@ -4871,18 +4871,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        -56950.0,
+        -70250.0,
+        -56650.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_0_Stem_N",
@@ -4890,18 +4890,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        -56950.0,
+        -65750.0,
+        -56650.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_1_N_W",
@@ -4914,13 +4914,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_1_N_E",
@@ -4933,13 +4933,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_1_S_W",
@@ -4952,13 +4952,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_1_S_E",
@@ -4971,13 +4971,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_1_Stem_S",
@@ -4985,18 +4985,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        -30450.0,
+        -70250.0,
+        -30150.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_1_Stem_N",
@@ -5004,18 +5004,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        -30450.0,
+        -65750.0,
+        -30150.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_2_N_W",
@@ -5028,13 +5028,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_2_N_E",
@@ -5047,13 +5047,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_2_S_W",
@@ -5066,13 +5066,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_2_S_E",
@@ -5085,13 +5085,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_2_Stem_S",
@@ -5099,18 +5099,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        -3950.0,
+        -70250.0,
+        -3650.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_2_Stem_N",
@@ -5118,18 +5118,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        -3950.0,
+        -65750.0,
+        -3650.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_3_N_W",
@@ -5142,13 +5142,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_3_N_E",
@@ -5161,13 +5161,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_3_S_W",
@@ -5180,13 +5180,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_3_S_E",
@@ -5199,13 +5199,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_3_Stem_S",
@@ -5213,18 +5213,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        24550.0,
+        -70250.0,
+        24850.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_3_Stem_N",
@@ -5232,18 +5232,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        24550.0,
+        -65750.0,
+        24850.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_4_N_W",
@@ -5256,13 +5256,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_4_N_E",
@@ -5275,13 +5275,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_4_S_W",
@@ -5294,13 +5294,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_4_S_E",
@@ -5313,13 +5313,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_4_Stem_S",
@@ -5327,18 +5327,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        -70430.0,
-        53050.0,
+        -70250.0,
+        53350.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_0_4_Stem_N",
@@ -5346,18 +5346,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        -65570.0,
-        53050.0,
+        -65750.0,
+        53350.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_0_N_W",
@@ -5370,13 +5370,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_0_N_E",
@@ -5389,13 +5389,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_0_S_W",
@@ -5408,13 +5408,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_0_S_E",
@@ -5427,13 +5427,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_0_Stem_S",
@@ -5441,18 +5441,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        -56950.0,
+        65750.0,
+        -56650.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_0_Stem_N",
@@ -5460,18 +5460,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        -56950.0,
+        70250.0,
+        -56650.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_1_N_W",
@@ -5484,13 +5484,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_1_N_E",
@@ -5503,13 +5503,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_1_S_W",
@@ -5522,13 +5522,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_1_S_E",
@@ -5541,13 +5541,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_1_Stem_S",
@@ -5555,18 +5555,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        -30450.0,
+        65750.0,
+        -30150.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_1_Stem_N",
@@ -5574,18 +5574,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        -30450.0,
+        70250.0,
+        -30150.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_2_N_W",
@@ -5598,13 +5598,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_2_N_E",
@@ -5617,13 +5617,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_2_S_W",
@@ -5636,13 +5636,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_2_S_E",
@@ -5655,13 +5655,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_2_Stem_S",
@@ -5669,18 +5669,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        -3950.0,
+        65750.0,
+        -3650.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_2_Stem_N",
@@ -5688,18 +5688,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        -3950.0,
+        70250.0,
+        -3650.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_3_N_W",
@@ -5712,13 +5712,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_3_N_E",
@@ -5731,13 +5731,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_3_S_W",
@@ -5750,13 +5750,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_3_S_E",
@@ -5769,13 +5769,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_3_Stem_S",
@@ -5783,18 +5783,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        24550.0,
+        65750.0,
+        24850.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_3_Stem_N",
@@ -5802,18 +5802,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        24550.0,
+        70250.0,
+        24850.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_4_N_W",
@@ -5826,13 +5826,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_4_N_E",
@@ -5845,13 +5845,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_4_S_W",
@@ -5864,13 +5864,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_4_S_E",
@@ -5883,13 +5883,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_4_Stem_S",
@@ -5897,18 +5897,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        65570.0,
-        53050.0,
+        65750.0,
+        53350.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualEW_T_1_4_Stem_N",
@@ -5916,18 +5916,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        70430.0,
-        53050.0,
+        70250.0,
+        53350.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_0_N_W",
@@ -5935,18 +5935,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        -41950.0,
-        -70430.0,
+        -41650.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_0_N_E",
@@ -5954,18 +5954,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        -41950.0,
-        -65570.0,
+        -41650.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_0_S_W",
@@ -5973,18 +5973,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        -44050.0,
-        -70430.0,
+        -44350.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_0_S_E",
@@ -5992,18 +5992,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        -44050.0,
-        -65570.0,
+        -44350.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_0_Stem_S",
@@ -6016,13 +6016,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_0_Stem_N",
@@ -6035,13 +6035,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_1_N_W",
@@ -6049,18 +6049,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        -12950.0,
-        -70430.0,
+        -12650.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_1_N_E",
@@ -6068,18 +6068,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        -12950.0,
-        -65570.0,
+        -12650.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_1_S_W",
@@ -6087,18 +6087,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        -15050.0,
-        -70430.0,
+        -15350.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_1_S_E",
@@ -6106,18 +6106,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        -15050.0,
-        -65570.0,
+        -15350.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_1_Stem_S",
@@ -6130,13 +6130,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_1_Stem_N",
@@ -6149,13 +6149,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_2_N_W",
@@ -6163,18 +6163,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        16050.0,
-        -70430.0,
+        16350.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_2_N_E",
@@ -6182,18 +6182,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        16050.0,
-        -65570.0,
+        16350.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_2_S_W",
@@ -6201,18 +6201,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        13950.0,
-        -70430.0,
+        13650.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_2_S_E",
@@ -6220,18 +6220,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        13950.0,
-        -65570.0,
+        13650.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_2_Stem_S",
@@ -6244,13 +6244,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_2_Stem_N",
@@ -6263,13 +6263,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_3_N_W",
@@ -6277,18 +6277,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        45050.0,
-        -70430.0,
+        45350.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_3_N_E",
@@ -6296,18 +6296,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        45050.0,
-        -65570.0,
+        45350.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_3_S_W",
@@ -6315,18 +6315,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        42950.0,
-        -70430.0,
+        42650.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_3_S_E",
@@ -6334,18 +6334,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        42950.0,
-        -65570.0,
+        42650.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_3_Stem_S",
@@ -6358,13 +6358,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_0_3_Stem_N",
@@ -6377,13 +6377,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_0_N_W",
@@ -6391,18 +6391,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        -41950.0,
-        70570.0,
+        -41650.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_0_N_E",
@@ -6410,18 +6410,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        -41950.0,
-        75430.0,
+        -41650.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_0_S_W",
@@ -6429,18 +6429,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        -44050.0,
-        70570.0,
+        -44350.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_0_S_E",
@@ -6448,18 +6448,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        -44050.0,
-        75430.0,
+        -44350.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_0_Stem_S",
@@ -6472,13 +6472,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_0_Stem_N",
@@ -6491,13 +6491,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_1_N_W",
@@ -6505,18 +6505,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        -12950.0,
-        70570.0,
+        -12650.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_1_N_E",
@@ -6524,18 +6524,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        -12950.0,
-        75430.0,
+        -12650.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_1_S_W",
@@ -6543,18 +6543,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        -15050.0,
-        70570.0,
+        -15350.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_1_S_E",
@@ -6562,18 +6562,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        -15050.0,
-        75430.0,
+        -15350.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_1_Stem_S",
@@ -6586,13 +6586,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_1_Stem_N",
@@ -6605,13 +6605,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_2_N_W",
@@ -6619,18 +6619,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        16050.0,
-        70570.0,
+        16350.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_2_N_E",
@@ -6638,18 +6638,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        16050.0,
-        75430.0,
+        16350.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_2_S_W",
@@ -6657,18 +6657,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        13950.0,
-        70570.0,
+        13650.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_2_S_E",
@@ -6676,18 +6676,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        13950.0,
-        75430.0,
+        13650.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_2_Stem_S",
@@ -6700,13 +6700,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_2_Stem_N",
@@ -6719,13 +6719,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_3_N_W",
@@ -6733,18 +6733,18 @@
       "crosswalk_arm": "N",
       "side": "W",
       "xyz_cm": [
-        45050.0,
-        70570.0,
+        45350.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_3_N_E",
@@ -6752,18 +6752,18 @@
       "crosswalk_arm": "N",
       "side": "E",
       "xyz_cm": [
-        45050.0,
-        75430.0,
+        45350.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_3_S_W",
@@ -6771,18 +6771,18 @@
       "crosswalk_arm": "S",
       "side": "W",
       "xyz_cm": [
-        42950.0,
-        70570.0,
+        42650.0,
+        70750.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_3_S_E",
@@ -6790,18 +6790,18 @@
       "crosswalk_arm": "S",
       "side": "E",
       "xyz_cm": [
-        42950.0,
-        75430.0,
+        42650.0,
+        75250.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_3_Stem_S",
@@ -6814,13 +6814,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_DualNS_T_1_3_Stem_N",
@@ -6833,13 +6833,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_N_W",
@@ -6848,17 +6848,17 @@
       "side": "W",
       "xyz_cm": [
         2750.0,
-        -70610.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg); offset 180cm west to resolve duplicate with V_RC_Clean_GrandCross_T_GC_A/B"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_N_E",
@@ -6867,17 +6867,17 @@
       "side": "E",
       "xyz_cm": [
         2750.0,
-        -65570.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_N_Med",
@@ -6885,18 +6885,18 @@
       "crosswalk_arm": "N",
       "side": "Med",
       "xyz_cm": [
-        4030.0,
+        2750.0,
         -68000.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_S_W",
@@ -6905,17 +6905,17 @@
       "side": "W",
       "xyz_cm": [
         -1750.0,
-        -70610.0,
+        -70250.0,
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg); offset 180cm west to resolve duplicate with V_RC_Clean_GrandCross_T_GC_A/B"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_S_E",
@@ -6924,17 +6924,17 @@
       "side": "E",
       "xyz_cm": [
         -1750.0,
-        -65570.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_S_Med",
@@ -6942,18 +6942,18 @@
       "crosswalk_arm": "S",
       "side": "Med",
       "xyz_cm": [
-        -3030.0,
+        -1750.0,
         -68000.0,
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_Stem_S",
@@ -6961,18 +6961,18 @@
       "crosswalk_arm": "Stem",
       "side": "S",
       "xyz_cm": [
-        -1930.0,
+        -1750.0,
         -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_Stem_N",
@@ -6980,18 +6980,18 @@
       "crosswalk_arm": "Stem",
       "side": "N",
       "xyz_cm": [
-        2930.0,
+        2750.0,
         -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_Clean_GrandCross_T_Stem_Med",
@@ -7000,17 +7000,17 @@
       "side": "Med",
       "xyz_cm": [
         500.0,
-        -64470.0,
+        -65750.0,
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_N_W",
@@ -7023,13 +7023,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_N_E",
@@ -7042,13 +7042,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_S_W",
@@ -7061,13 +7061,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_S_E",
@@ -7080,13 +7080,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_E_S",
@@ -7099,13 +7099,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_E_N",
@@ -7118,13 +7118,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_W_S",
@@ -7137,13 +7137,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_0_W_N",
@@ -7156,13 +7156,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_N_W",
@@ -7175,13 +7175,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_N_E",
@@ -7194,13 +7194,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_S_W",
@@ -7213,13 +7213,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_S_E",
@@ -7232,13 +7232,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_E_S",
@@ -7251,13 +7251,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_E_N",
@@ -7270,13 +7270,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_W_S",
@@ -7289,13 +7289,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_1_W_N",
@@ -7308,13 +7308,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_N_W",
@@ -7327,13 +7327,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_N_E",
@@ -7346,13 +7346,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_S_W",
@@ -7365,13 +7365,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_S_E",
@@ -7384,13 +7384,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_E_S",
@@ -7403,13 +7403,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_E_N",
@@ -7422,13 +7422,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_W_S",
@@ -7441,13 +7441,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_2_W_N",
@@ -7460,13 +7460,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_N_W",
@@ -7479,13 +7479,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_N_E",
@@ -7498,13 +7498,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_S_W",
@@ -7517,13 +7517,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_S_E",
@@ -7536,13 +7536,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_E_S",
@@ -7555,13 +7555,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_E_N",
@@ -7574,13 +7574,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_W_S",
@@ -7593,13 +7593,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_3_W_N",
@@ -7612,13 +7612,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_N_W",
@@ -7631,13 +7631,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_N_E",
@@ -7650,13 +7650,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_S_W",
@@ -7669,13 +7669,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_S_E",
@@ -7688,13 +7688,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_E_S",
@@ -7707,13 +7707,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_E_N",
@@ -7726,13 +7726,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_W_S",
@@ -7745,13 +7745,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_0_4_W_N",
@@ -7764,13 +7764,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_N_W",
@@ -7783,13 +7783,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_N_E",
@@ -7802,13 +7802,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_S_W",
@@ -7821,13 +7821,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_S_E",
@@ -7840,13 +7840,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_E_S",
@@ -7859,13 +7859,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_E_N",
@@ -7878,13 +7878,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_W_S",
@@ -7897,13 +7897,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_0_W_N",
@@ -7916,13 +7916,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_N_W",
@@ -7935,13 +7935,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_N_E",
@@ -7954,13 +7954,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_S_W",
@@ -7973,13 +7973,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_S_E",
@@ -7992,13 +7992,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_E_S",
@@ -8011,13 +8011,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_E_N",
@@ -8030,13 +8030,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_W_S",
@@ -8049,13 +8049,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_1_W_N",
@@ -8068,13 +8068,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_N_W",
@@ -8087,13 +8087,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_N_E",
@@ -8106,13 +8106,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_S_W",
@@ -8125,13 +8125,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_S_E",
@@ -8144,13 +8144,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_E_S",
@@ -8163,13 +8163,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_E_N",
@@ -8182,13 +8182,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_W_S",
@@ -8201,13 +8201,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_2_W_N",
@@ -8220,13 +8220,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_N_W",
@@ -8239,13 +8239,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_N_E",
@@ -8258,13 +8258,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_S_W",
@@ -8277,13 +8277,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_S_E",
@@ -8296,13 +8296,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_E_S",
@@ -8315,13 +8315,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_E_N",
@@ -8334,13 +8334,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_W_S",
@@ -8353,13 +8353,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_3_W_N",
@@ -8372,13 +8372,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_N_W",
@@ -8391,13 +8391,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_N_E",
@@ -8410,13 +8410,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_S_W",
@@ -8429,13 +8429,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_S_E",
@@ -8448,13 +8448,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_E_S",
@@ -8467,13 +8467,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_E_N",
@@ -8486,13 +8486,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_W_S",
@@ -8505,13 +8505,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_1_4_W_N",
@@ -8524,13 +8524,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_N_W",
@@ -8543,13 +8543,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_N_E",
@@ -8562,13 +8562,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_S_W",
@@ -8581,13 +8581,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_S_E",
@@ -8600,13 +8600,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_E_S",
@@ -8619,13 +8619,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_E_N",
@@ -8638,13 +8638,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_W_S",
@@ -8657,13 +8657,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_0_W_N",
@@ -8676,13 +8676,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_N_W",
@@ -8695,13 +8695,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_N_E",
@@ -8714,13 +8714,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_S_W",
@@ -8733,13 +8733,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_S_E",
@@ -8752,13 +8752,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_E_S",
@@ -8771,13 +8771,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_E_N",
@@ -8790,13 +8790,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_W_S",
@@ -8809,13 +8809,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_1_W_N",
@@ -8828,13 +8828,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_N_W",
@@ -8847,13 +8847,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_N_E",
@@ -8866,13 +8866,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_S_W",
@@ -8885,13 +8885,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_S_E",
@@ -8904,13 +8904,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_E_S",
@@ -8923,13 +8923,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_E_N",
@@ -8942,13 +8942,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_W_S",
@@ -8961,13 +8961,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_2_W_N",
@@ -8980,13 +8980,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_N_W",
@@ -8999,13 +8999,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_N_E",
@@ -9018,13 +9018,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_S_W",
@@ -9037,13 +9037,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_S_E",
@@ -9056,13 +9056,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_E_S",
@@ -9075,13 +9075,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_E_N",
@@ -9094,13 +9094,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_W_S",
@@ -9113,13 +9113,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_3_W_N",
@@ -9132,13 +9132,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_N_W",
@@ -9151,13 +9151,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_N_E",
@@ -9170,13 +9170,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_S_W",
@@ -9189,13 +9189,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_S_E",
@@ -9208,13 +9208,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_E_S",
@@ -9227,13 +9227,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_E_N",
@@ -9246,13 +9246,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_W_S",
@@ -9265,13 +9265,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_2_4_W_N",
@@ -9284,13 +9284,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_N_W",
@@ -9303,13 +9303,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_N_E",
@@ -9322,13 +9322,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_S_W",
@@ -9341,13 +9341,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_S_E",
@@ -9360,13 +9360,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_E_S",
@@ -9379,13 +9379,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_E_N",
@@ -9398,13 +9398,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_W_S",
@@ -9417,13 +9417,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_0_W_N",
@@ -9436,13 +9436,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_N_W",
@@ -9455,13 +9455,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_N_E",
@@ -9474,13 +9474,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_S_W",
@@ -9493,13 +9493,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_S_E",
@@ -9512,13 +9512,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_E_S",
@@ -9531,13 +9531,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_E_N",
@@ -9550,13 +9550,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_W_S",
@@ -9569,13 +9569,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_1_W_N",
@@ -9588,13 +9588,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_N_W",
@@ -9607,13 +9607,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_N_E",
@@ -9626,13 +9626,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_S_W",
@@ -9645,13 +9645,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_S_E",
@@ -9664,13 +9664,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_E_S",
@@ -9683,13 +9683,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_E_N",
@@ -9702,13 +9702,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_W_S",
@@ -9721,13 +9721,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_2_W_N",
@@ -9740,13 +9740,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_N_W",
@@ -9759,13 +9759,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_N_E",
@@ -9778,13 +9778,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_S_W",
@@ -9797,13 +9797,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_S_E",
@@ -9816,13 +9816,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_E_S",
@@ -9835,13 +9835,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_E_N",
@@ -9854,13 +9854,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_W_S",
@@ -9873,13 +9873,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_3_W_N",
@@ -9892,13 +9892,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_N_W",
@@ -9911,13 +9911,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_N_E",
@@ -9930,13 +9930,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_S_W",
@@ -9949,13 +9949,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_S_E",
@@ -9968,13 +9968,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_E_S",
@@ -9987,13 +9987,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_E_N",
@@ -10006,13 +10006,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_W_S",
@@ -10025,13 +10025,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_IntCross_3_4_W_N",
@@ -10044,13 +10044,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_1_1_N_W",
@@ -10063,13 +10063,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_1_1_N_E",
@@ -10082,13 +10082,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_1_1_S_W",
@@ -10101,13 +10101,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_1_1_S_E",
@@ -10120,13 +10120,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_1_1_Stem_S",
@@ -10139,13 +10139,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_1_1_Stem_N",
@@ -10158,13 +10158,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_3_1_N_W",
@@ -10177,13 +10177,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_3_1_N_E",
@@ -10196,13 +10196,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_3_1_S_W",
@@ -10215,13 +10215,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_3_1_S_E",
@@ -10234,13 +10234,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_3_1_Stem_S",
@@ -10253,13 +10253,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_0_3_1_Stem_N",
@@ -10272,13 +10272,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_1_1_N_W",
@@ -10291,13 +10291,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_1_1_N_E",
@@ -10310,13 +10310,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_1_1_S_W",
@@ -10329,13 +10329,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_1_1_S_E",
@@ -10348,13 +10348,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_1_1_Stem_S",
@@ -10367,13 +10367,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_1_1_Stem_N",
@@ -10386,13 +10386,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_3_1_N_W",
@@ -10405,13 +10405,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_3_1_N_E",
@@ -10424,13 +10424,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_3_1_S_W",
@@ -10443,13 +10443,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_3_1_S_E",
@@ -10462,13 +10462,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_3_1_Stem_S",
@@ -10481,13 +10481,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_1_3_1_Stem_N",
@@ -10500,13 +10500,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_0_N_W",
@@ -10519,13 +10519,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_0_N_E",
@@ -10538,13 +10538,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_0_S_W",
@@ -10557,13 +10557,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_0_S_E",
@@ -10576,13 +10576,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_0_Stem_S",
@@ -10595,13 +10595,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_0_Stem_N",
@@ -10614,13 +10614,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_1_N_W",
@@ -10633,13 +10633,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_1_N_E",
@@ -10652,13 +10652,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_1_S_W",
@@ -10671,13 +10671,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_1_S_E",
@@ -10690,13 +10690,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_1_Stem_S",
@@ -10709,13 +10709,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_1_1_Stem_N",
@@ -10728,13 +10728,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_3_1_N_W",
@@ -10747,13 +10747,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_3_1_N_E",
@@ -10766,13 +10766,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_3_1_S_W",
@@ -10785,13 +10785,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_3_1_S_E",
@@ -10804,13 +10804,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_3_1_Stem_S",
@@ -10823,13 +10823,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_2_3_1_Stem_N",
@@ -10842,13 +10842,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_3_1_0_N_W",
@@ -10861,13 +10861,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_3_1_0_N_E",
@@ -10880,13 +10880,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_3_1_0_S_W",
@@ -10899,13 +10899,13 @@
         15.158
       ],
       "target_facing_yaw_deg": -90,
-      "yaw_deg": 135.0,
+      "yaw_deg": 180.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_3_1_0_S_E",
@@ -10918,13 +10918,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 90,
-      "yaw_deg": -45.0,
+      "yaw_deg": 0.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_3_1_0_Stem_S",
@@ -10937,13 +10937,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 0,
-      "yaw_deg": -135.0,
+      "yaw_deg": -90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     },
     {
       "point_id": "P_RC_24x16_RC_SingleEW_3_1_0_Stem_N",
@@ -10956,13 +10956,13 @@
         15.158
       ],
       "target_facing_yaw_deg": 180,
-      "yaw_deg": 45.0,
+      "yaw_deg": 90.0,
       "anchor_offset": [
         0,
         0,
         0
       ],
-      "notes": "GLB +Y/-X corrected (-135 deg)"
+      "notes": "GLB Unreal +Y corrected (-90 deg)"
     }
   ]
 }
